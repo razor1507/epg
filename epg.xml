@@ -1141,6 +1141,48 @@
     <desc>Phil ist total begeistert: Bei einer Einladung des Lokalsenders lernt er seinen "Wettermann"-Helden Rainer Shine kennen. Dass er ihm auch Haley vorstellt, bereut er allerdings bald, als er die beiden beim Küssen ertappt.</desc>
     <episode-num system="xmltv_ns">7.3.</episode-num>
   </programme>
+  <programme start="20261201172627 +0000" stop="20261201175100 +0000" channel="ComedyCentral.de">
+    <title>Malcolm mittendrin</title>
+    <sub-title>Ein Urlaub mit Mädchen und Fischen</sub-title>
+    <desc>Malcoms und Stevies Familien fahren gemeinsam in den Urlaub. Von Entspannung ist auf dem Hausboot aber keine Rede, da die Verwandtschaft sich dauernd streitet. Malcolm ärgert sich am Angeln, und Steve und Reese besuchen täglich ein Cheerlader-Camp.</desc>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+  </programme>
+  <programme start="20261201175100 +0000" stop="20261201181500 +0000" channel="ComedyCentral.de">
+    <title>Malcolm mittendrin</title>
+    <sub-title>Rebellion gegen das System</sub-title>
+    <desc>Francis will die Akademie hinter sich lassen, um nach Alaska abzureisen, bekommt es jedoch mit einer wütenden Lois zu tun. Malcolms neuer Lehrer verursacht heftigen Konkurrenzkampf zwischen den Schülern, doch das lässt Malcolm sich nicht gefallen.</desc>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+  </programme>
+  <programme start="20261201181500 +0000" stop="20261201183839 +0000" channel="ComedyCentral.de">
+    <title>Ghosts (US)</title>
+    <sub-title>Die Geister, die keiner rief - Teil 2</sub-title>
+    <desc>Jay wurde von seinem Körper getrennt. In seinem geisterhaften Zustand kann er zum ersten Mal die Geister sehen - und heimlich seine Eltern belauschen. Pete besucht Jay in Sams Körper.</desc>
+    <episode-num system="xmltv_ns">3.8.</episode-num>
+  </programme>
+  <programme start="20261201183839 +0000" stop="20261201190126 +0000" channel="ComedyCentral.de">
+    <title>Bob's Burgers</title>
+    <sub-title>Magische Tina</sub-title>
+    <desc>Bob fällt dem Fluch eines Magiers zum Opfer. Tina wird unterdessen die Assistentin eines Zauberers.</desc>
+    <episode-num system="xmltv_ns">3.9.</episode-num>
+  </programme>
+  <programme start="20261201190126 +0000" stop="20261201192628 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Katzenjammer</sub-title>
+    <desc>Auf der Erde tauchen plötzlich Katzen auf, die Menschen und Tiere zu hypnotisieren scheinen. Ihr Planet ist unbewohnbar, weil er sich nicht mehr dreht, doch Amys Erfindung könnte das ändern. Das würde allerdings das Ende der Erde bedeuten.</desc>
+    <episode-num system="xmltv_ns">6.7.</episode-num>
+  </programme>
+  <programme start="20261201192628 +0000" stop="20261201195159 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Uhrwerk Original</sub-title>
+    <desc>Weil Evolutionsverfechter Farnsworth sich mit Kreationisten anlegt, muss die Crew auf einen Asteroiden fliehen. Dort setzt er Miniroboter aus, die sich tatsächlich entwickeln. Der Professor stellt sich als ihr Schöpfer vor und landet vor Gericht.</desc>
+    <episode-num system="xmltv_ns">6.8.</episode-num>
+  </programme>
+  <programme start="20261201195159 +0000" stop="20261201201725 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Auf nach Korea</sub-title>
+    <desc>Stan will Steve die Bibel näherbringen und ihm Respekt vor den darin geschriebenen Geschichten lehren. Doch als Steve ihn auf unlogische Passagen aufmerksam macht, verliert Stan schließlich seinen Glauben.</desc>
+    <episode-num system="xmltv_ns">10.14.</episode-num>
+  </programme>
   <programme start="20261129060000 +0000" stop="20261129074959 +0000" channel="Digi4K.ro">
     <title>Real Madrid vs Real Sociedad</title>
   </programme>
@@ -1759,6 +1801,16 @@
     <desc>In der Sendung treten wöchentlich fünf Restaurantchefs gegeneinander an. Es gilt zu beweisen, welches Lokal das beste ist. Kriterien sind unter anderem das Essen, die Atmosphäre und der Service. Dem Gewinner winken 5.000 Euro Preisgeld.</desc>
     <episode-num system="xmltv_ns">.1904.</episode-num>
   </programme>
+  <programme start="20261201175738 +0000" stop="20261201191420 +0000" channel="KabelEins.de">
+    <title>Achtung Kontrolle! Wir kümmern uns drum</title>
+    <sub-title>Thema u.a.: Original oder Fälschung?</sub-title>
+    <desc>Polizisten und andere Ermittler werfen einen Blick zurück auf Ereignisse in ihrem Berufsleben. Unter anderem erzählen sie von spektakulären Verfolgungsjagden, sprechen über unvorhergesehene Geständnisse und dreiste Betrugsfälle.</desc>
+    <episode-num system="xmltv_ns">.28.</episode-num>
+  </programme>
+  <programme start="20261201191420 +0000" stop="20261201212955 +0000" channel="KabelEins.de">
+    <title>Meg</title>
+    <desc>Jonas Taylor ist ein erfahrener Tiefseetaucher, der auf Bergungen spezialisiert ist. Als ein U-Boot nach dem Angriff eines 20 Meter langen Riesenhais sinkt, wird Jonas gerufen. Gemeinsam mit der Tochter eines Meeresforschers wagt er sich in die Tiefe und muss dabei sein Trauma überwinden, denn er hatte es bereits einmal mit dem urzeitlichen Monster zu tun. Doch um die eingeschlossenen Menschen zu retten, nimmt er es erneut mit ihm auf.</desc>
+  </programme>
   <programme start="20261128230000 +0000" stop="20261128234500 +0000" channel="KabelEinsDoku.de">
     <title>Wettkampf der Waffenschmiede</title>
     <desc>Wettkampf der Waffenschmiede San-Mai-Klingenkunst, Wettbewerb, USA 2025</desc>
@@ -2114,6 +2166,22 @@
   <programme start="20261201165500 +0000" stop="20261201174000 +0000" channel="KabelEinsDoku.de">
     <title>Wettkampf der Waffenschmiede</title>
     <desc>Wettkampf der Waffenschmiede Der Stachelschild, Wettbewerb, USA 2016</desc>
+  </programme>
+  <programme start="20261201174000 +0000" stop="20261201183000 +0000" channel="KabelEinsDoku.de">
+    <title>Pawn Stars – Die drei vom Pfandhaus</title>
+    <desc>Pawn Stars – Die drei vom Pfandhaus Swiftie-Hype, Dokusoap, USA</desc>
+  </programme>
+  <programme start="20261201183000 +0000" stop="20261201191500 +0000" channel="KabelEinsDoku.de">
+    <title>Pawn Stars – Die drei vom Pfandhaus</title>
+    <desc>Pawn Stars – Die drei vom Pfandhaus Pinkys kleines Universum, Dokusoap, USA</desc>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201200000 +0000" channel="KabelEinsDoku.de">
+    <title>Expedition Unknown – Mythen auf der Spur</title>
+    <desc>Expedition Unknown – Mythen auf der Spur Schatzsuche in Ecuador, Dokureihe, USA 2018</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201205000 +0000" channel="KabelEinsDoku.de">
+    <title>Expedition Unknown – Mythen auf der Spur</title>
+    <desc>Expedition Unknown – Mythen auf der Spur Die Nazi-Verstecke von Argentinien, Dokureihe, USA 2018</desc>
   </programme>
   <programme start="20261129050000 +0000" stop="20261129052459 +0000" channel="LoveNature.ro">
     <title>Bătălia animalelor alfa</title>
@@ -2924,6 +2992,30 @@
     <title>ProSieben :newstime</title>
     <desc>Die Show berichtet über aktuelle Nachrichten und interessante Ereignisse aus aller Welt.</desc>
   </programme>
+  <programme start="20261201171243 +0000" stop="20261201173914 +0000" channel="ProSieben.de">
+    <title>Die Simpsons</title>
+    <sub-title>Der Vater, der Sohn und der heilige Gaststar</sub-title>
+    <desc>Bart wird der Schule verwiesen und muss von nun an in ein katholisches Internat. Dort beschließt er katholisch zu werden, sehr zum Entsetzen seiner Eltern. Doch auch Homer kann der Versuchung nicht widerstehen und konvertiert ebenfalls.</desc>
+    <episode-num system="xmltv_ns">15.20.</episode-num>
+  </programme>
+  <programme start="20261201173914 +0000" stop="20261201180536 +0000" channel="ProSieben.de">
+    <title>Die Simpsons</title>
+    <sub-title>B.I.: Bartificial Intelligence</sub-title>
+    <desc>Zu Halloween passieren mal wieder unheimliche Dinge in Springfield. Bart verschwindet und wird von einem Roboter-Bart ersetzt. Die Familie ist zunächst begeistert, aber dann kommt es zu einem Streit zwischen dem Roboter und dem echten Bart.</desc>
+    <episode-num system="xmltv_ns">16.3.</episode-num>
+  </programme>
+  <programme start="20261201180536 +0000" stop="20261201191453 +0000" channel="ProSieben.de">
+    <title>Galileo</title>
+    <sub-title>Thema u. a.: Pay-Check Malaysia - Was bleibt vom Gehalt im Tropenparadies?</sub-title>
+    <desc>Sowohl unterhaltsam als auch informativ geht das Magazin aktuellen, skurrilen und alltäglichen Phänomenen auf den Grund. Unter anderem werden Menschen mit besonderen Fähigkeiten und Orte mit mysteriöser Bedeutung vorgestellt.</desc>
+    <episode-num system="xmltv_ns">.8003.</episode-num>
+  </programme>
+  <programme start="20261201191453 +0000" stop="20261201202523 +0000" channel="ProSieben.de">
+    <title>TV total</title>
+    <sub-title>Folge 211</sub-title>
+    <desc>Gutes Fernsehen für alle. TV total - mit Nippelboard und fahrbarem Pult. Gastgeber ist Grimme-Preisträger Sebastian Pufpaff.</desc>
+    <episode-num system="xmltv_ns">.210.</episode-num>
+  </programme>
   <programme start="20261128081700 +0000" stop="20261128084400 +0000" channel="ProSiebenMAXX.de">
     <title>She-Ra: Prinzessin der Macht</title>
     <desc>S1 E64 — Kind der WildnisAls She-Ra einige Wölfe einfängt, findet sie eine Prinzessin, die seit Jahren verschwunden ist.</desc>
@@ -3475,6 +3567,30 @@
   <programme start="20261201170200 +0000" stop="20261201172900 +0000" channel="ProSiebenMAXX.de">
     <title>Detektiv Conan</title>
     <desc>S5 E8 — Spiel mir das Lied vom TodConan findet heraus, dass der Tote nicht von Hand ermordet wurde, sondern durch eine Falle starb. Nachdem Conan die Funktionsweise der Falle entschlüsselt hat, ist es nur noch eine Frage der Zeit, bis er auch dem Mörder auf die Schliche kommt.</desc>
+  </programme>
+  <programme start="20261201172900 +0000" stop="20261201175600 +0000" channel="ProSiebenMAXX.de">
+    <title>Yaiba: Samurai Legend</title>
+    <desc>S1 E16 — Giganten-ShowdownIm Kampf gegen Goemon setzt Yaiba die Kugel der Giganten ein. Dennoch gelingt es Onimarus Handlangern, die anderen zwei Kugeln in ihren Besitz zu bringen.</desc>
+  </programme>
+  <programme start="20261201175600 +0000" stop="20261201182300 +0000" channel="ProSiebenMAXX.de">
+    <title>One Piece</title>
+    <desc>S19 E13 — Ein gigantisches Vorhaben - Big Mom und CaesarBrook und Pedro finden heraus, dass Jimbei seinen Antrag, die Big Mom Piraten zu verlassen, zurückgezogen hat. Währenddessen enthüllt Tamago, dass die Big Mom Piraten Bescheid wissen, wo sich das Sanji-Rettungsteam aufhält.</desc>
+  </programme>
+  <programme start="20261201182300 +0000" stop="20261201184800 +0000" channel="ProSiebenMAXX.de">
+    <title>Futurama</title>
+    <desc>S6 E13 — Into the Wild Green Yonder (1)Fry erlangt die Fähigkeit, Gedanken zu lesen, und nimmt prompt an einem Pokerturnier teil. Bender lässt sich unterdessen auf eine Affäre mit einem Showgirl ein, bei dem es sich um Donbots Frau handelt.</desc>
+  </programme>
+  <programme start="20261201184800 +0000" stop="20261201191400 +0000" channel="ProSiebenMAXX.de">
+    <title>Family Guy</title>
+    <desc>S6 E13 — Das frühere Leben des BrianAls Brians Ex ihren ungestümen und pubertierenden Sohn mit zu den Griffins bringt, treibt Brians Einstellung zur Kindererziehung Peter und dessen Freunde in den Wahnsinn.</desc>
+  </programme>
+  <programme start="20261201191400 +0000" stop="20261201194200 +0000" channel="ProSiebenMAXX.de">
+    <title>Family Guy</title>
+    <desc>S21 E10 — Der KandidatStewie und Doug streiten sich um die Ehre, wer der "Snack Captain" der Klasse sein wird.</desc>
+  </programme>
+  <programme start="20261201194200 +0000" stop="20261201201100 +0000" channel="ProSiebenMAXX.de">
+    <title>Die Simpsons</title>
+    <desc>S14 E14 — Krusty im KongressSeit alle startenden Flugzeuge über das Haus der Simpsons fliegen, ist der Lärm unerträglich. Die Familie Simpson sorgt dafür, dass Krusty in den Kongress gewählt wird. Sie hoffen, dass er etwas an ihrer Situation ändern wird.</desc>
   </programme>
   <programme start="20261129050000 +0000" stop="20261129075959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
@@ -4108,6 +4224,24 @@
     <desc>Jonas aus Mannheim musste wegen eines Abszesses notoperiert werden. Nach seinem Krankenhausaufenthalt versorgt ihn Leann mit Essen, da seine Freundin zu weit entfernt wohnt und er selbst starke Schmerzen hat.</desc>
     <episode-num system="xmltv_ns">14.49.</episode-num>
   </programme>
+  <programme start="20261201171000 +0000" stop="20261201181000 +0000" channel="RTLZWEI.de">
+    <title>Hartz Rot Gold</title>
+    <sub-title>Selbst Hand anlegen</sub-title>
+    <desc>Willy muss sein Auto in die Werkstatt bringen, um Mängel nach TÜV und Inspektion beheben zu lassen. Dabei trifft er auf alte Bekannte und ein unpassendes Fahrzeug. Ob er damit klarkommt?</desc>
+    <episode-num system="xmltv_ns">5.1.</episode-num>
+  </programme>
+  <programme start="20261201181000 +0000" stop="20261201191500 +0000" channel="RTLZWEI.de">
+    <title>Hartz und herzlich - Tag für Tag</title>
+    <sub-title>Zwischen Möbeln und Maloche</sub-title>
+    <desc>Maik steht ein wichtiger Tag bevor, da er ein Vorstellungsgespräch hat. Zuvor kümmert sich seine Frau Jasmin um seinen Haarschnitt und Bart. In Arnsberg besuchen Brigitte und Jana gerade Familienmitglied Sabrina, die frisch umgezogen ist.</desc>
+    <episode-num system="xmltv_ns">18.29.</episode-num>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201211500 +0000" channel="RTLZWEI.de">
+    <title>Hartz, Rot, Gold - Armutskarte Deutschland</title>
+    <sub-title>Köln und Sankt Augustin (1)</sub-title>
+    <desc>Die Ankerstraße in St. Augustin gilt als sozialer Brennpunkt. Die Hochhaussiedlung im Rhein-Sieg-Kreis ist die Heimat für 1.600 Menschen. Viele von ihnen fühlen sich ausgegrenzt und von der Gesellschaft übersehen.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
   <programme start="20261129002000 +0000" stop="20261129020000 +0000" channel="SAT1.de">
     <title>Rule of 3</title>
     <desc>Rule of 3 TV-Thriller, Kan. 2019</desc>
@@ -4339,6 +4473,18 @@
   <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="SAT1.de">
     <title>Richter Alexander Hold – Seine neuen Fälle</title>
     <desc>Richter Alexander Hold – Seine neuen Fälle Erfolglos erpresst und fast erstickt, Gerichtssoap, D 2026</desc>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201184500 +0000" channel="SAT1.de">
+    <title>Die Landarztpraxis – Team Sonnenhof</title>
+    <desc>Die Landarztpraxis – Team Sonnenhof Eine Frage des Vertrauens, Arztserie, D 2026</desc>
+  </programme>
+  <programme start="20261201184500 +0000" stop="20261201191500 +0000" channel="SAT1.de">
+    <title>SAT.1 :newstime</title>
+    <desc>SAT.1 :newstime Nachrichten, D 2026</desc>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201202500 +0000" channel="SAT1.de">
+    <title>Criminal Minds: Evolution</title>
+    <desc>Criminal Minds: Evolution Zeit des Abschieds, Krimiserie, USA 2025</desc>
   </programme>
   <programme start="20261128232500 +0000" stop="20261129000500 +0000" channel="SAT1GOLD.de">
     <title>Criminal Minds</title>
@@ -4680,6 +4826,26 @@
     <title>Cold Case – Kein Opfer ist je vergessen</title>
     <desc>Cold Case – Kein Opfer ist je vergessen Stillmans Fall, Krimiserie, USA 2004</desc>
   </programme>
+  <programme start="20261201170500 +0000" stop="20261201175500 +0000" channel="SAT1GOLD.de">
+    <title>Cold Case – Kein Opfer ist je vergessen</title>
+    <desc>Cold Case – Kein Opfer ist je vergessen Der letzte Brief, Krimiserie, USA 2004</desc>
+  </programme>
+  <programme start="20261201175500 +0000" stop="20261201182000 +0000" channel="SAT1GOLD.de">
+    <title>K 11 – Kommissare im Einsatz</title>
+    <desc>K 11 – Kommissare im Einsatz Schmutzige Wäsche, Ermittlersoap, D</desc>
+  </programme>
+  <programme start="20261201182000 +0000" stop="20261201184000 +0000" channel="SAT1GOLD.de">
+    <title>K 11 – Kommissare im Einsatz</title>
+    <desc>K 11 – Kommissare im Einsatz Mein Gott Walter, Ermittlersoap, D</desc>
+  </programme>
+  <programme start="20261201184000 +0000" stop="20261201191500 +0000" channel="SAT1GOLD.de">
+    <title>K 11 – Kommissare im Einsatz</title>
+    <desc>K 11 – Kommissare im Einsatz Fluch der Vergangenheit, Ermittlersoap, D</desc>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201201000 +0000" channel="SAT1GOLD.de">
+    <title>Unexpected Killer – Die Mörder von nebenan</title>
+    <desc>Unexpected Killer – Die Mörder von nebenan Tödliches Vertrauen, True-Crime Dokureihe, USA 2022</desc>
+  </programme>
   <programme start="20261128234000 +0000" stop="20261129003500 +0000" channel="VOX.de">
     <title>Medical Detectives – Geheimnisse der Gerichtsmedizin</title>
     <desc>Medical Detectives – Geheimnisse der Gerichtsmedizin Ein anderes Leben, Doku, USA 2023</desc>
@@ -4971,6 +5137,14 @@
   <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="VOX.de">
     <title>First Dates – Ein Tisch für zwei</title>
     <desc>First Dates – Ein Tisch für zwei U. a. mit: Patricia und Hauke, Datingshow, D 2026</desc>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201191500 +0000" channel="VOX.de">
+    <title>Das perfekte Dinner</title>
+    <desc>Das perfekte Dinner Tag 2: Nico, Rhein-Neckar-Region, Kochdokusoap, D 2026</desc>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201212000 +0000" channel="VOX.de">
+    <title>Hot oder Schrott – Die Allestester</title>
+    <desc>Hot oder Schrott – Die Allestester Produkttestersoap, D 2017</desc>
   </programme>
   <programme start="20261128230000 +0000" stop="20261129004000 +0000" channel="sixx.de">
     <title>10 Dinge, die ich an Dir hasse</title>
@@ -5291,5 +5465,17 @@
   <programme start="20261201163500 +0000" stop="20261201173000 +0000" channel="sixx.de">
     <title>Desperate Housewives</title>
     <desc>Desperate Housewives Sex erlaubt, Dramedyserie, USA 2011</desc>
+  </programme>
+  <programme start="20261201173000 +0000" stop="20261201182500 +0000" channel="sixx.de">
+    <title>Desperate Housewives</title>
+    <desc>Desperate Housewives Paranoia, Dramedyserie, USA 2011</desc>
+  </programme>
+  <programme start="20261201182500 +0000" stop="20261201191500 +0000" channel="sixx.de">
+    <title>Desperate Housewives</title>
+    <desc>Desperate Housewives Die Leiche, Dramedyserie, USA 2011</desc>
+  </programme>
+  <programme start="20261201191500 +0000" stop="20261201212000 +0000" channel="sixx.de">
+    <title>After Passion</title>
+    <desc>After Passion Drama, USA 2019</desc>
   </programme>
 </tv>
