@@ -68,49 +68,6 @@
     <display-name>sixx.de</display-name>
     <icon src="https://images.open-epg.com/x475.png" />
   </channel>
-  <programme start="20261129070000 +0000" stop="20261129105959 +0000" channel="Antena1.ro">
-    <title>Neatza de weekend</title>
-    <desc>Alături de Nicolai Tand, Ramona, Florin Ristei și alte vedete surpriză, ai 4 ore de bună dispoziție în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129125959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129145959 +0000" channel="Antena1.ro">
-    <title>Batalie pe veselie</title>
-  </programme>
-  <programme start="20261129150000 +0000" stop="20261129165959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261129170000 +0000" stop="20261129175959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129212959 +0000" channel="Antena1.ro">
-    <title>Chefi la cuțite</title>
-    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
-  </programme>
-  <programme start="20261129213000 +0000" stop="20261129225959 +0000" channel="Antena1.ro">
-    <title>Crank: Răzbunare şi adrenalină</title>
-    <desc>Un asasin este informat că a fost injectat cu o otravă care îl va ucide atunci când bătăile inimii vor scădea sub un anumit nivel. Bărbatul trebuie să-i găsească pe cei răspunzători şi să-i omoare înainte ca otrava să-l omoare pe el.</desc>
-  </programme>
-  <programme start="20261129230000 +0000" stop="20261130004459 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261130004500 +0000" stop="20261130012959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261130013000 +0000" stop="20261130035959 +0000" channel="Antena1.ro">
-    <title>Ana, mi-ai fost scrisă în ADN</title>
-    <desc>Povestea Anei, o tânără ambiţioasă şi determinată, abandonată la naştere, care în urma unui test genetic îşi găseşte mama chiar în persoana celei la care se aştepta cel mai puţin.</desc>
-  </programme>
-  <programme start="20261130040000 +0000" stop="20261130055959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
   <programme start="20261130060000 +0000" stop="20261130095959 +0000" channel="Antena1.ro">
     <title>Neatza cu Răzvan şi Dani</title>
     <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
@@ -155,6 +112,57 @@
     <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
   </programme>
   <programme start="20261201060000 +0000" stop="20261201084459 +0000" channel="Antena1.ro">
+    <title>Neatza cu Răzvan şi Dani</title>
+    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
+  </programme>
+  <programme start="20261201084500 +0000" stop="20261201115959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201135959 +0000" channel="Antena1.ro">
+    <title>Mireasa – Regatul inimii</title>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201145959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201165959 +0000" channel="Antena1.ro">
+    <title>Furnicuțele</title>
+    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261201183000 +0000" stop="20261201215959 +0000" channel="Antena1.ro">
+    <title>Chefi la cuțite</title>
+    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
+  </programme>
+  <programme start="20261201220000 +0000" stop="20261201224459 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261201224500 +0000" stop="20261202005959 +0000" channel="Antena1.ro">
+    <title>Temptation Island - Insula iubirii</title>
+    <desc>Cupluri ce au relaţii de lungă durată, însă nu au decis încă să facă marele pas îşi vor putea testa relaţia prin intermediul acestui reality-show şi vor afla astfel dacă cel/cea alături de care au petrecut atâţia ani este cu adevărat jumătatea lor.</desc>
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202012959 +0000" channel="Antena1.ro">
+    <title>În puii mei</title>
+    <desc>Savuros, spumos, puţin înţepător, dar mereu sănătos, umorul "În puii mei!" este de neegalat aşa cum sunt şi actorii care fac posibil acest show, scenele pe care le creează sau chiar situaţiile comice pe care însăşi realitatea de zi cu zi le oferă.</desc>
+  </programme>
+  <programme start="20261202013000 +0000" stop="20261202021459 +0000" channel="Antena1.ro">
+    <title>Medicool</title>
+    <desc>MediCOOL își propune să aducă mai aproape oamenii de medici, pentru a putea primi sfaturi de specialitate. Gazda emisiunii alături de coprezentatorii săi, dar şi de invitaţii lor, medici din diverse specializări, discută o serie de subiecte legate de sănătate şi răspund întrebărilor venite de la telespectatori.</desc>
+  </programme>
+  <programme start="20261202021500 +0000" stop="20261202035959 +0000" channel="Antena1.ro">
+    <title>Furnicuțele</title>
+    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202055959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202095959 +0000" channel="Antena1.ro">
     <title>Neatza cu Răzvan şi Dani</title>
     <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
   </programme>
@@ -1183,58 +1191,6 @@
     <desc>Stan will Steve die Bibel näherbringen und ihm Respekt vor den darin geschriebenen Geschichten lehren. Doch als Steve ihn auf unlogische Passagen aufmerksam macht, verliert Stan schließlich seinen Glauben.</desc>
     <episode-num system="xmltv_ns">10.14.</episode-num>
   </programme>
-  <programme start="20261129060000 +0000" stop="20261129074959 +0000" channel="Digi4K.ro">
-    <title>Real Madrid vs Real Sociedad</title>
-  </programme>
-  <programme start="20261129075000 +0000" stop="20261129081459 +0000" channel="Digi4K.ro">
-    <title>Vânătorii de valuri</title>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-  </programme>
-  <programme start="20261129081500 +0000" stop="20261129084459 +0000" channel="Digi4K.ro">
-    <title>Vânătorii de valuri</title>
-    <episode-num system="xmltv_ns">.5.</episode-num>
-  </programme>
-  <programme start="20261129084500 +0000" stop="20261129091459 +0000" channel="Digi4K.ro">
-    <title>Vânătorii de valuri</title>
-    <episode-num system="xmltv_ns">.6.</episode-num>
-  </programme>
-  <programme start="20261129091500 +0000" stop="20261129101459 +0000" channel="Digi4K.ro">
-    <title>Artă culinară: Provence</title>
-  </programme>
-  <programme start="20261129101500 +0000" stop="20261129103959 +0000" channel="Digi4K.ro">
-    <title>Dincolo de limite</title>
-    <episode-num system="xmltv_ns">.1.</episode-num>
-  </programme>
-  <programme start="20261129104000 +0000" stop="20261129110459 +0000" channel="Digi4K.ro">
-    <title>Dincolo de limite</title>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-  </programme>
-  <programme start="20261129110500 +0000" stop="20261129115959 +0000" channel="Digi4K.ro">
-    <title>Legendarul Grossglockner</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261129125959 +0000" channel="Digi4K.ro">
-    <title>Odiseea insulelor greceşti</title>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-  </programme>
-  <programme start="20261129130000 +0000" stop="20261129151459 +0000" channel="Digi4K.ro">
-    <title>Valencia vs Osasuna</title>
-  </programme>
-  <programme start="20261129151500 +0000" stop="20261129172959 +0000" channel="Digi4K.ro">
-    <title>Deportivo vs Barcelona</title>
-  </programme>
-  <programme start="20261129173000 +0000" stop="20261129193459 +0000" channel="Digi4K.ro">
-    <title>Celta vs Villarreal</title>
-  </programme>
-  <programme start="20261129193500 +0000" stop="20261129195959 +0000" channel="Digi4K.ro">
-    <title>Dincolo de limite</title>
-    <episode-num system="xmltv_ns">.9.</episode-num>
-  </programme>
-  <programme start="20261129200000 +0000" stop="20261129220459 +0000" channel="Digi4K.ro">
-    <title>Real Sociedad vs Sevilla</title>
-  </programme>
-  <programme start="20261129220500 +0000" stop="20261130055959 +0000" channel="Digi4K.ro">
-    <title>Muzică</title>
-  </programme>
   <programme start="20261130060000 +0000" stop="20261130075459 +0000" channel="Digi4K.ro">
     <title>Rayo vs Alaves</title>
   </programme>
@@ -1307,68 +1263,87 @@
   <programme start="20261201060000 +0000" stop="20261201074459 +0000" channel="Digi4K.ro">
     <title>Athletic vs Elche</title>
   </programme>
-  <programme start="20261129055000 +0000" stop="20261129064459 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Killington - Slalom uriaș Feminin</title>
+  <programme start="20261201074500 +0000" stop="20261201080959 +0000" channel="Digi4K.ro">
+    <title>Vânătorii de valuri</title>
+    <episode-num system="xmltv_ns">.1.</episode-num>
   </programme>
-  <programme start="20261129064500 +0000" stop="20261129074959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Super G Masculin</title>
+  <programme start="20261201081000 +0000" stop="20261201083959 +0000" channel="Digi4K.ro">
+    <title>Casă pe malul lacului</title>
+    <episode-num system="xmltv_ns">4.39.</episode-num>
   </programme>
-  <programme start="20261129075000 +0000" stop="20261129082959 +0000" channel="Eurosport4K.ro">
-    <title>Combinată nordică: Cupa Mondială - Ruka - Masculin Start în bloc 10 Km</title>
+  <programme start="20261201084000 +0000" stop="20261201090959 +0000" channel="Digi4K.ro">
+    <title>Redați sălbăticiei</title>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
-  <programme start="20261129083000 +0000" stop="20261129084459 +0000" channel="Eurosport4K.ro">
-    <title>Omnisport : Dezlănţuiţi forţa sportului</title>
+  <programme start="20261201091000 +0000" stop="20261201100959 +0000" channel="Digi4K.ro">
+    <title>O planetă în evoluție</title>
+    <episode-num system="xmltv_ns">.3.</episode-num>
   </programme>
-  <programme start="20261129084500 +0000" stop="20261129095459 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Masculin</title>
+  <programme start="20261201101000 +0000" stop="20261201103959 +0000" channel="Digi4K.ro">
+    <title>Minunile oceanului</title>
+    <episode-num system="xmltv_ns">1.3.</episode-num>
   </programme>
-  <programme start="20261129095500 +0000" stop="20261129105459 +0000" channel="Eurosport4K.ro">
-    <title>Combinată nordică: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261201104000 +0000" stop="20261201110959 +0000" channel="Digi4K.ro">
+    <title>Minunile oceanului</title>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
-  <programme start="20261129105500 +0000" stop="20261129115959 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Feminin</title>
+  <programme start="20261201111000 +0000" stop="20261201115959 +0000" channel="Digi4K.ro">
+    <title>Maldive, regatul apelor</title>
+    <episode-num system="xmltv_ns">.0.</episode-num>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261129131959 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Masculin</title>
+  <programme start="20261201120000 +0000" stop="20261201124959 +0000" channel="Digi4K.ro">
+    <title>Dacă n-ar fi pământ</title>
+    <episode-num system="xmltv_ns">.7.</episode-num>
   </programme>
-  <programme start="20261129132000 +0000" stop="20261129150459 +0000" channel="Eurosport4K.ro">
-    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261201125000 +0000" stop="20261201134459 +0000" channel="Digi4K.ro">
+    <title>Sălbăticia Americii Latine</title>
+    <episode-num system="xmltv_ns">.0.</episode-num>
   </programme>
-  <programme start="20261129150500 +0000" stop="20261129164459 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Feminin</title>
+  <programme start="20261201134500 +0000" stop="20261201143959 +0000" channel="Digi4K.ro">
+    <title>Animale ca noi</title>
+    <episode-num system="xmltv_ns">.0.</episode-num>
   </programme>
-  <programme start="20261129164500 +0000" stop="20261129182959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Slalom uriaș Masculin</title>
+  <programme start="20261201144000 +0000" stop="20261201153459 +0000" channel="Digi4K.ro">
+    <title>Animale ca noi</title>
+    <episode-num system="xmltv_ns">.1.</episode-num>
   </programme>
-  <programme start="20261129183000 +0000" stop="20261129194459 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Killington - Slalom Feminin</title>
+  <programme start="20261201153500 +0000" stop="20261201162959 +0000" channel="Digi4K.ro">
+    <title>Animale ca noi</title>
+    <episode-num system="xmltv_ns">.2.</episode-num>
   </programme>
-  <programme start="20261129194500 +0000" stop="20261129211459 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Slalom uriaș Masculin</title>
+  <programme start="20261201163000 +0000" stop="20261201165959 +0000" channel="Digi4K.ro">
+    <title>Redați sălbăticiei</title>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
-  <programme start="20261129211500 +0000" stop="20261129215959 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Feminin</title>
+  <programme start="20261201170000 +0000" stop="20261201172959 +0000" channel="Digi4K.ro">
+    <title>Redați sălbăticiei</title>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
-  <programme start="20261129220000 +0000" stop="20261129225959 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Masculin</title>
+  <programme start="20261201173000 +0000" stop="20261201185459 +0000" channel="Digi4K.ro">
+    <title>O planetă în evoluție</title>
+    <episode-num system="xmltv_ns">.4.</episode-num>
   </programme>
-  <programme start="20261129230000 +0000" stop="20261129234459 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Masculin</title>
+  <programme start="20261201185500 +0000" stop="20261201194459 +0000" channel="Digi4K.ro">
+    <title>În bucătărie</title>
+    <episode-num system="xmltv_ns">.4.</episode-num>
   </programme>
-  <programme start="20261129234500 +0000" stop="20261130002959 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Feminin</title>
+  <programme start="20261201194500 +0000" stop="20261201202959 +0000" channel="Digi4K.ro">
+    <title>În bucătărie</title>
+    <episode-num system="xmltv_ns">.5.</episode-num>
   </programme>
-  <programme start="20261130003000 +0000" stop="20261130025959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261201203000 +0000" stop="20261201211459 +0000" channel="Digi4K.ro">
+    <title>În bucătărie</title>
+    <episode-num system="xmltv_ns">.6.</episode-num>
   </programme>
-  <programme start="20261130030000 +0000" stop="20261130032959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Slalom uriaș Masculin</title>
+  <programme start="20261201211500 +0000" stop="20261201215959 +0000" channel="Digi4K.ro">
+    <title>În bucătărie</title>
+    <episode-num system="xmltv_ns">.7.</episode-num>
   </programme>
-  <programme start="20261130033000 +0000" stop="20261130042959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Slalom uriaș Masculin</title>
+  <programme start="20261201220000 +0000" stop="20261202055959 +0000" channel="Digi4K.ro">
+    <title>Muzică</title>
   </programme>
-  <programme start="20261130043000 +0000" stop="20261130052959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Killington - Slalom Feminin</title>
+  <programme start="20261202060000 +0000" stop="20261202075959 +0000" channel="Digi4K.ro">
+    <title>Racing vs Alaves</title>
   </programme>
   <programme start="20261130053000 +0000" stop="20261130072959 +0000" channel="Eurosport4K.ro">
     <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
@@ -1416,6 +1391,60 @@
     <title>Biatlon: Cupa Mondială - Kontiolahti - Individual Feminin</title>
   </programme>
   <programme start="20261201053000 +0000" stop="20261201072959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261201073000 +0000" stop="20261201081459 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Copper Mountain - Super G Masculin</title>
+  </programme>
+  <programme start="20261201081500 +0000" stop="20261201085959 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Killington - Slalom uriaș Feminin</title>
+  </programme>
+  <programme start="20261201090000 +0000" stop="20261201095959 +0000" channel="Eurosport4K.ro">
+    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201105959 +0000" channel="Eurosport4K.ro">
+    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201125959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201162959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261201163000 +0000" stop="20261201171459 +0000" channel="Eurosport4K.ro">
+    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Masculin</title>
+  </programme>
+  <programme start="20261201171500 +0000" stop="20261201175959 +0000" channel="Eurosport4K.ro">
+    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Feminin</title>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201182959 +0000" channel="Eurosport4K.ro">
+    <title>Curse de turisme: WorldTour - Macao</title>
+  </programme>
+  <programme start="20261201183000 +0000" stop="20261201185959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201222959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261201223000 +0000" stop="20261201232959 +0000" channel="Eurosport4K.ro">
+    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  </programme>
+  <programme start="20261201233000 +0000" stop="20261202002959 +0000" channel="Eurosport4K.ro">
+    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  </programme>
+  <programme start="20261202003000 +0000" stop="20261202025959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202035959 +0000" channel="Eurosport4K.ro">
+    <title>Schi fond: Cupa Mondială - Ruka - Sprint clasic Mixt</title>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202044459 +0000" channel="Eurosport4K.ro">
+    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Masculin</title>
+  </programme>
+  <programme start="20261202044500 +0000" stop="20261202052959 +0000" channel="Eurosport4K.ro">
+    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Feminin</title>
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202072959 +0000" channel="Eurosport4K.ro">
     <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
   </programme>
   <programme start="20261128230802 +0000" stop="20261129000450 +0000" channel="KabelEins.de">
@@ -2183,164 +2212,6 @@
     <title>Expedition Unknown – Mythen auf der Spur</title>
     <desc>Expedition Unknown – Mythen auf der Spur Die Nazi-Verstecke von Argentinien, Dokureihe, USA 2018</desc>
   </programme>
-  <programme start="20261129050000 +0000" stop="20261129052459 +0000" channel="LoveNature.ro">
-    <title>Bătălia animalelor alfa</title>
-    <sub-title>India</sub-title>
-    <desc>Bun venit în India - țara animalelor exotice și a luptelor exotice. Maimuțele stârnesc perdele de praf, antilopele indiene se luptă dârz în câmpiile deschise, iar păunii își arată lamele colorate în lupte demne de un pământ plin de viață.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261129052500 +0000" stop="20261129061959 +0000" channel="LoveNature.ro">
-    <title>Jurnalul faunei din Kenya</title>
-    <sub-title>Războaiele fildeșilor</sub-title>
-    <desc>În Kenya, vânătoarea de elefanți e interzisă de 40 de ani. Bandele organizate de braconieri înarmați vizează încă elefanți, vânându-i în mod ilegal și vânzându-le fildeșii pe piața neagră. Ecologiștii și conservaționiștii dau alarma.</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261129062000 +0000" stop="20261129071459 +0000" channel="LoveNature.ro">
-    <title>Regatul fluxului</title>
-    <desc>Refluxul scoate la iveală o zonă de țărm numită zona tidală. E un loc al extremelor uluitoare, lovită de valurile puternice ale uraganelor și expusă arșiței crunte. Animalele de aici au evoluat în nenumărate moduri ciudate. Oamenii de știință explorează acest ținut ciudat.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261129071500 +0000" stop="20261129080959 +0000" channel="LoveNature.ro">
-    <title>Natura din Munții Stâncoși</title>
-    <sub-title>Granițele</sub-title>
-    <desc>Acolo unde munții traversează granițe internaționale, turmele de elani și de wapiti trăiesc alături de prădătoare precum urșii și lupii. Relația dintre prădător și pradă e într-un echilibru delicat, iar locul perfect pentru a o vedea în acțiune este zona Kootenay din munții Stâncoși.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261129081000 +0000" stop="20261129090459 +0000" channel="LoveNature.ro">
-    <title>Natura din Munții Stâncoși</title>
-    <sub-title>Pe culmi</sub-title>
-    <desc>Aerul e rarefiat și rece, copacii nu pot exista aici, nu e chiar cel mai primitor loc de trai. Dar animale precum caprele de munte și oile-canadiene, ba chiar și urșii-negri, reușesc să se cațere cu ușurință pe aceste piscuri. Vedem cum reușesc aceste animale să sfideze gravitația, pe unele dintre cele mai înalte vârfuri muntoase de pe continent.</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261129090500 +0000" stop="20261129095959 +0000" channel="LoveNature.ro">
-    <title>Natura din Munții Stâncoși</title>
-    <sub-title>Cursuri de apă</sub-title>
-    <desc>Unele dintre cele mai mari fluvii din America de Nord izvorăsc din înălțimile glaciare ale munților Stâncoși, Lacurile, râurile și mlaștinile din munții Stâncoși sunt ca niște artere care pulsează prin regiune, hrănind viețuitoarele care sălășluiesc în acești munți. Alimentate de ghețari și antrenate de gravitație, aceste cursuri de apă sunt divizate de uriașii munți Stâncoși, care le îndreaptă cursul spre oceanul Atlantic, Pacific și Antarctic. Din culmile de gheață nelocuibile, apa se topește, curge la vale, formând cascade tumultuoase, e filtrată în mlaștini, modelează relieful și în cele din urmă curge spre ocean, susținând viața și transformând mediul natural de-a lungul cursului ei.</desc>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-  </programme>
-  <programme start="20261129100000 +0000" stop="20261129104959 +0000" channel="LoveNature.ro">
-    <title>Natura din Munții Stâncoși</title>
-    <sub-title>Echilibrul pădurii</sub-title>
-    <desc>Supraviețuirea în pădure înseamnă menținerea unui echilibru delicat între creștere și distrugere, între moarte și renaștere - o pădure trebuie să fie într-o stare de regenerare continuă. Când copacii devin prea înalți, blochează total lumina soarelul, care nu mai ajunge la sol, așa că iarba și tufele mai mici nu pot crește, iar habitatul unor animale precum wapiti, elanii, caribu și lupii se micșorează.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261129105000 +0000" stop="20261129113959 +0000" channel="LoveNature.ro">
-    <title>Natura din Munții Stâncoși</title>
-    <sub-title>Supraviețuirea în grup</sub-title>
-    <desc>Pentru multe specii, structurile traiului în grup sunt cele mai importante pentru supraviețuire. Deși traiul social este specific multora dintre animalele care sălășluiesc în munții Stâncoși, nu există două specii care să-și organizeze societatea exact la fel. Chiar și între speciile foarte apropiate pot exista diferențe drastice la nivelul structurii sociale; comunicarea, ierarhia, reproducerea și alimentația sunt influențate strâns de adaptările de mediu și genetice necesare supraviețuirii în grup.</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261129114000 +0000" stop="20261129123459 +0000" channel="LoveNature.ro">
-    <title>Povești din Zambia</title>
-    <sub-title>Valea păsărilor</sub-title>
-    <desc>În valea Luangwa din Zambia trăiesc unii dintre cei mai mari și mai de temut uriași din Africa, dar ceea ce o face cu adevărat specială sunt păsările sale. Aici există peste 400 de specii diferite, fiecare perfect adaptată să exploateze toate oportunitățile care li se oferă.</desc>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
-  </programme>
-  <programme start="20261129123500 +0000" stop="20261129132959 +0000" channel="LoveNature.ro">
-    <title>Povești din Zambia</title>
-    <sub-title>Mituri africane</sub-title>
-    <desc>Africa este un continent plin cu animale unice și extraordinare, ale căror vieți sunt modelate de milioane de ani de evoluție. De asemenea, Africa este leagănul omenirii. Am parcurs alături de animalele de pe acest continent propria noastră călătorie a evoluției, însă inteligența ne-a dus într-o cu totul altă direcție. Curiozitatea noastră ne-a făcut să ne punem întrebări despre lumea din jurul nostru, cărora le-am răspuns prin povești, mituri și legende.</desc>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261129133000 +0000" stop="20261129142459 +0000" channel="LoveNature.ro">
-    <title>Povești din Zambia</title>
-    <sub-title>Chilema și fratele ei</sub-title>
-    <desc>Chilema este un elefant cu jumătate de trompă, și-a pierdut vârful în lațul unui braconier, menit să prindă antilope cu care să să hrănească. Lațul nu face însă diferența, ceea ce înseamnă că alte animale îi cad pradă adesea, cu rezultate cumplite. Chilema trebuie să se adapteze acum la viața făr cel mai importantă unealtă a elefanților. Ea trebuie să învețe să bea, să mănânce și să facă băi de nămol, pentru a reuși să supraviețuiască. La toate acestea se adaugă provocarea sezonului secetos, dificil, așa că Chilema se străduie să rămână în viață, deși sorții îi sunt împotrivă.</desc>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
-  </programme>
-  <programme start="20261129142500 +0000" stop="20261129151959 +0000" channel="LoveNature.ro">
-    <title>Povești din Zambia</title>
-    <sub-title>Poveștile copacilor</sub-title>
-    <desc>Copacii sunt cei mai vechi locuitori ai Africii și fiecare are propria sa strategie pentru a supraviețui sezonului secetos. Arborele cu cârnați și smochinul înving extremele anotimpurilor, oferind hrană și adăpost animalelor care întâmpină dificultăți în perioadele grele. În schimb, animalele ajută acești copaci să se reproducă, polenizându-le florile și împrăștiindu-le semințele. Copacii africani promovează viața și constituie coloana vertebrală a unuia dintre cele mai prețioase ecosisteme de pe Terra.</desc>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-  </programme>
-  <programme start="20261129152000 +0000" stop="20261129161459 +0000" channel="LoveNature.ro">
-    <title>Cel mai mare festin al oceanului</title>
-    <desc>Luați-vă un loc în primul rând la cea mai mare migrație de biomasă a planetei, deplasarea anuală a 1,6 km de sardine de-a lungul coastei de est a Africii de Sud. Vedeți miliarde de astfel de peștișori mici care trec prin furcile caudine fugind de prădători flămânzi, inclusiv foci care se furișează și gâște de mare care plonjează în apă ca niște bombe.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261129161500 +0000" stop="20261129170959 +0000" channel="LoveNature.ro">
-    <title>Rechinul șef: În urmărirea giganților</title>
-    <desc>Fii martorul unei competiții de rechini fără egal, unde rechinii se înfruntă în teste de forță uluitoare. Urmărește-l pe specialistul în rechini, Dr. Riley Elliott, care încearcă să răspundă la o întrebare străveche: Care sex domnește în mod suprem?</desc>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-  </programme>
-  <programme start="20261129171000 +0000" stop="20261129180459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Oceane</sub-title>
-    <desc>Scufundă-te în adâncuri ca să descoperi cei mai misterioși locuitori din ocean. Călătorește pe vaste întinderi de apă alături de balenele cu cocoașă, apoi rătăcește pe fundul oceanului pentru a fi martor la o bioluminiscență uluitoare.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261129180500 +0000" stop="20261129185959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Coaste</sub-title>
-    <desc>Hai de-a lungul coastelor Pământului, unde se creează o întreagă biodiversitate. Vezi orcile vânând cu precizie, urmărește puii de guillemot cum fac salturi, învață siguranța cu puii de broască țestoasă și vezi crabii ce sculptează galaxii nisipoase.</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261129190000 +0000" stop="20261129195459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Râuri</sub-title>
-    <desc>Vezi canale navigabile grozave din toată lumea, de la râurile vulcanice din Rusia până la râurile geotermale din Florida. Vezi cum castorii transformă peisaje întregi, și apoi bucură-te de o zi de spa de iarnă cu lamantini.</desc>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-  </programme>
-  <programme start="20261129195500 +0000" stop="20261129204959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Lacuri</sub-title>
-    <desc>Călătorește prin lacuri mistice, unde viața se adaptează, supraviețuiește și se transformă. Vezi puterea unor fiare străvechi precum țestoasa aligator, urmărește metamorfoza unei libelule și pășește alături de flamingo care înfruntă apele arzătoare.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261129205000 +0000" stop="20261129214459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Mlaștini</sub-title>
-    <desc>Descoperă frumusețea stranie a mlaștinilor, care au inspirat secole de folclor și servesc ca o legătură vitală între viață și moarte. Înoată cu crocodili flămânzi, vezi căprioare ce luptă pentru hrană și plantele carnivore cum își prind prada.</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261129214500 +0000" stop="20261129223959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Înghețat</sub-title>
-    <desc>Vezi cum apa devine o forță a schimbării în cele mai glaciale ecosisteme ale Pământului. Vânează foci cu urșii polari, scaldă-te în izvoare termale naturale alături de macaci și încearcă o strategie unică de supraviețuire alături de vulpile arctice.</desc>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
-  <programme start="20261129224000 +0000" stop="20261129233459 +0000" channel="LoveNature.ro">
-    <title>Rechinul șef: În urmărirea giganților</title>
-    <desc>Fii martorul unei competiții de rechini fără egal, unde rechinii se înfruntă în teste de forță uluitoare. Urmărește-l pe specialistul în rechini, Dr. Riley Elliott, care încearcă să răspundă la o întrebare străveche: Care sex domnește în mod suprem?</desc>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-  </programme>
-  <programme start="20261129233500 +0000" stop="20261130002459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Oceane</sub-title>
-    <desc>Scufundă-te în adâncuri ca să descoperi cei mai misterioși locuitori din ocean. Călătorește pe vaste întinderi de apă alături de balenele cu cocoașă, apoi rătăcește pe fundul oceanului pentru a fi martor la o bioluminiscență uluitoare.</desc>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261130002500 +0000" stop="20261130011959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Coaste</sub-title>
-    <desc>Hai de-a lungul coastelor Pământului, unde se creează o întreagă biodiversitate. Vezi orcile vânând cu precizie, urmărește puii de guillemot cum fac salturi, învață siguranța cu puii de broască țestoasă și vezi crabii ce sculptează galaxii nisipoase.</desc>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261130012000 +0000" stop="20261130021459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Râuri</sub-title>
-    <desc>Vezi canale navigabile grozave din toată lumea, de la râurile vulcanice din Rusia până la râurile geotermale din Florida. Vezi cum castorii transformă peisaje întregi, și apoi bucură-te de o zi de spa de iarnă cu lamantini.</desc>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-  </programme>
-  <programme start="20261130021500 +0000" stop="20261130030959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Lacuri</sub-title>
-    <desc>Călătorește prin lacuri mistice, unde viața se adaptează, supraviețuiește și se transformă. Vezi puterea unor fiare străvechi precum țestoasa aligator, urmărește metamorfoza unei libelule și pășește alături de flamingo care înfruntă apele arzătoare.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261130031000 +0000" stop="20261130040459 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Mlaștini</sub-title>
-    <desc>Descoperă frumusețea stranie a mlaștinilor, care au inspirat secole de folclor și servesc ca o legătură vitală între viață și moarte. Înoată cu crocodili flămânzi, vezi căprioare ce luptă pentru hrană și plantele carnivore cum își prind prada.</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261130040500 +0000" stop="20261130045959 +0000" channel="LoveNature.ro">
-    <title>Secretele apelor fermecate</title>
-    <sub-title>Înghețat</sub-title>
-    <desc>Vezi cum apa devine o forță a schimbării în cele mai glaciale ecosisteme ale Pământului. Vânează foci cu urșii polari, scaldă-te în izvoare termale naturale alături de macaci și încearcă o strategie unică de supraviețuire alături de vulpile arctice.</desc>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
   <programme start="20261130050000 +0000" stop="20261130052459 +0000" channel="LoveNature.ro">
     <title>Bătălia animalelor alfa</title>
     <sub-title>Lângă coastă</sub-title>
@@ -2514,6 +2385,168 @@
     <sub-title>Săritură în aer</sub-title>
     <desc>Vezi începătorii cum fac primul salt în aer, de ex. un condor andin care urmează o școală de zbor înainte de a-și întinde aripile. Vezi ciudați care se înalță fără pene și admiră viteza unui șoim călător în timp ce plonjează pentru a-și prinde prada.</desc>
     <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261201062000 +0000" stop="20261201071459 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Mese în timpul zborului</sub-title>
+    <desc>Mergi la vânătoare alături de zburători care se pricep să prindă lucruri în aer. Urmărește metamorfoza libelulei împărat, admiră apropierea pe furiș a bufniței de pradă și vezi saltul în abis al unei salamandre rătăcitoare, care sfidează moartea.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201071500 +0000" stop="20261201080959 +0000" channel="LoveNature.ro">
+    <title>Autostrada rechinilor</title>
+    <sub-title>În beznă</sub-title>
+    <desc>Echipa din nord atașează un dispozitiv de urmărire unui rechin-taur pentru a-i cunoaște activitățile de după apus. După aceea, plonjăm 80 de metri cu echipa din sud, care speră să poată fixa un dispozitiv GPS pe o femelă de mare alb.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201081000 +0000" stop="20261201090459 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>Iubire în junglă</sub-title>
+    <desc>Nu e ușor să te îndrăgostești în junglă. Aflați cum unele animale adoptă strategii de împerechere pentru a se înmulți. Faceți cunoștință cu maimuțe monogame, cu o pasăre ce îl concurează pe Casanova și cu un păianjen care își riscă viața pentru amor.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201090500 +0000" stop="20261201095959 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>O viață printre copaci</sub-title>
+    <desc>Câți copaci se află în bazinul Amazonului? Și cum este viața în mijlocul acestora? Călătoriți prin frunziș pentru a vedea cum coexistă mai mult de 1200 de specii de arbori, iar cu această ocazie, urmăriți maimuțele și alte creaturi ce locuiesc aici.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201104959 +0000" channel="LoveNature.ro">
+    <title>Viața secretă a urșilor koala</title>
+    <sub-title>Sezonul împerecherii</sub-title>
+    <desc>Urșii koala par să fie solitari și inerți, însă sezonul împerecherii aduce o schimbare dramatică a comportamentului acestora, când apar mișcarea, contactul și conflictele. Odată cu începerea sezonului împerecherii, urmărim doi masculi mari care își caută femele.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201105000 +0000" stop="20261201113959 +0000" channel="LoveNature.ro">
+    <title>Coastele Africii</title>
+    <sub-title>Rezervația din Oceanul Indian</sub-title>
+    <desc>Pe coasta de est a Africii, curentul cald Agulhas se îndreaptă spre sud, într-un peisaj subtropical distinct. Alcătuită din tot felul de elemente, de la mlaștini cu mangrove la recife de corali multicolore, zona are țestoase marine - care se reproduc pe plajele lungi și nisipoase, calde - și o populație recent descoperită de "fosile vii", celacantul, care locuiește în canioane adânci din ocean.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201114000 +0000" stop="20261201123459 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Săritură în aer</sub-title>
+    <desc>Vezi începătorii cum fac primul salt în aer, de ex. un condor andin care urmează o școală de zbor înainte de a-și întinde aripile. Vezi ciudați care se înalță fără pene și admiră viteza unui șoim călător în timp ce plonjează pentru a-și prinde prada.</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261201123500 +0000" stop="20261201132959 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Mese în timpul zborului</sub-title>
+    <desc>Mergi la vânătoare alături de zburători care se pricep să prindă lucruri în aer. Urmărește metamorfoza libelulei împărat, admiră apropierea pe furiș a bufniței de pradă și vezi saltul în abis al unei salamandre rătăcitoare, care sfidează moartea.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201133000 +0000" stop="20261201142459 +0000" channel="LoveNature.ro">
+    <title>Secretele apelor fermecate</title>
+    <sub-title>Râuri</sub-title>
+    <desc>Vezi canale navigabile grozave din toată lumea, de la râurile vulcanice din Rusia până la râurile geotermale din Florida. Vezi cum castorii transformă peisaje întregi, și apoi bucură-te de o zi de spa de iarnă cu lamantini.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201142500 +0000" stop="20261201151959 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>Iubire în junglă</sub-title>
+    <desc>Nu e ușor să te îndrăgostești în junglă. Aflați cum unele animale adoptă strategii de împerechere pentru a se înmulți. Faceți cunoștință cu maimuțe monogame, cu o pasăre ce îl concurează pe Casanova și cu un păianjen care își riscă viața pentru amor.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201152000 +0000" stop="20261201161459 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>O viață printre copaci</sub-title>
+    <desc>Câți copaci se află în bazinul Amazonului? Și cum este viața în mijlocul acestora? Călătoriți prin frunziș pentru a vedea cum coexistă mai mult de 1200 de specii de arbori, iar cu această ocazie, urmăriți maimuțele și alte creaturi ce locuiesc aici.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201161500 +0000" stop="20261201170959 +0000" channel="LoveNature.ro">
+    <title>Viața secretă a urșilor koala</title>
+    <sub-title>Sezonul împerecherii</sub-title>
+    <desc>Urșii koala par să fie solitari și inerți, însă sezonul împerecherii aduce o schimbare dramatică a comportamentului acestora, când apar mișcarea, contactul și conflictele. Odată cu începerea sezonului împerecherii, urmărim doi masculi mari care își caută femele.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201171000 +0000" stop="20261201180459 +0000" channel="LoveNature.ro">
+    <title>Coastele Africii</title>
+    <sub-title>Rezervația din Oceanul Indian</sub-title>
+    <desc>Pe coasta de est a Africii, curentul cald Agulhas se îndreaptă spre sud, într-un peisaj subtropical distinct. Alcătuită din tot felul de elemente, de la mlaștini cu mangrove la recife de corali multicolore, zona are țestoase marine - care se reproduc pe plajele lungi și nisipoase, calde - și o populație recent descoperită de "fosile vii", celacantul, care locuiește în canioane adânci din ocean.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201180500 +0000" stop="20261201185959 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Săritură în aer</sub-title>
+    <desc>Vezi începătorii cum fac primul salt în aer, de ex. un condor andin care urmează o școală de zbor înainte de a-și întinde aripile. Vezi ciudați care se înalță fără pene și admiră viteza unui șoim călător în timp ce plonjează pentru a-și prinde prada.</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201195459 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Mese în timpul zborului</sub-title>
+    <desc>Mergi la vânătoare alături de zburători care se pricep să prindă lucruri în aer. Urmărește metamorfoza libelulei împărat, admiră apropierea pe furiș a bufniței de pradă și vezi saltul în abis al unei salamandre rătăcitoare, care sfidează moartea.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201195500 +0000" stop="20261201204959 +0000" channel="LoveNature.ro">
+    <title>Autostrada rechinilor</title>
+    <sub-title>În beznă</sub-title>
+    <desc>Echipa din nord atașează un dispozitiv de urmărire unui rechin-taur pentru a-i cunoaște activitățile de după apus. După aceea, plonjăm 80 de metri cu echipa din sud, care speră să poată fixa un dispozitiv GPS pe o femelă de mare alb.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201205000 +0000" stop="20261201214459 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>Iubire în junglă</sub-title>
+    <desc>Nu e ușor să te îndrăgostești în junglă. Aflați cum unele animale adoptă strategii de împerechere pentru a se înmulți. Faceți cunoștință cu maimuțe monogame, cu o pasăre ce îl concurează pe Casanova și cu un păianjen care își riscă viața pentru amor.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201214500 +0000" stop="20261201223959 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>O viață printre copaci</sub-title>
+    <desc>Câți copaci se află în bazinul Amazonului? Și cum este viața în mijlocul acestora? Călătoriți prin frunziș pentru a vedea cum coexistă mai mult de 1200 de specii de arbori, iar cu această ocazie, urmăriți maimuțele și alte creaturi ce locuiesc aici.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261201224000 +0000" stop="20261201233459 +0000" channel="LoveNature.ro">
+    <title>Viața secretă a urșilor koala</title>
+    <sub-title>Sezonul împerecherii</sub-title>
+    <desc>Urșii koala par să fie solitari și inerți, însă sezonul împerecherii aduce o schimbare dramatică a comportamentului acestora, când apar mișcarea, contactul și conflictele. Odată cu începerea sezonului împerecherii, urmărim doi masculi mari care își caută femele.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261201233500 +0000" stop="20261202002459 +0000" channel="LoveNature.ro">
+    <title>Coastele Africii</title>
+    <sub-title>Rezervația din Oceanul Indian</sub-title>
+    <desc>Pe coasta de est a Africii, curentul cald Agulhas se îndreaptă spre sud, într-un peisaj subtropical distinct. Alcătuită din tot felul de elemente, de la mlaștini cu mangrove la recife de corali multicolore, zona are țestoase marine - care se reproduc pe plajele lungi și nisipoase, calde - și o populație recent descoperită de "fosile vii", celacantul, care locuiește în canioane adânci din ocean.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261202002500 +0000" stop="20261202011959 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Săritură în aer</sub-title>
+    <desc>Vezi începătorii cum fac primul salt în aer, de ex. un condor andin care urmează o școală de zbor înainte de a-și întinde aripile. Vezi ciudați care se înalță fără pene și admiră viteza unui șoim călător în timp ce plonjează pentru a-și prinde prada.</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261202012000 +0000" stop="20261202021459 +0000" channel="LoveNature.ro">
+    <title>Prin aer</title>
+    <sub-title>Mese în timpul zborului</sub-title>
+    <desc>Mergi la vânătoare alături de zburători care se pricep să prindă lucruri în aer. Urmărește metamorfoza libelulei împărat, admiră apropierea pe furiș a bufniței de pradă și vezi saltul în abis al unei salamandre rătăcitoare, care sfidează moartea.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261202021500 +0000" stop="20261202030959 +0000" channel="LoveNature.ro">
+    <title>Secretele apelor fermecate</title>
+    <sub-title>Râuri</sub-title>
+    <desc>Vezi canale navigabile grozave din toată lumea, de la râurile vulcanice din Rusia până la râurile geotermale din Florida. Vezi cum castorii transformă peisaje întregi, și apoi bucură-te de o zi de spa de iarnă cu lamantini.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261202031000 +0000" stop="20261202040459 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>Iubire în junglă</sub-title>
+    <desc>Nu e ușor să te îndrăgostești în junglă. Aflați cum unele animale adoptă strategii de împerechere pentru a se înmulți. Faceți cunoștință cu maimuțe monogame, cu o pasăre ce îl concurează pe Casanova și cu un păianjen care își riscă viața pentru amor.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261202040500 +0000" stop="20261202045959 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>O viață printre copaci</sub-title>
+    <desc>Câți copaci se află în bazinul Amazonului? Și cum este viața în mijlocul acestora? Călătoriți prin frunziș pentru a vedea cum coexistă mai mult de 1200 de specii de arbori, iar cu această ocazie, urmăriți maimuțele și alte creaturi ce locuiesc aici.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202052459 +0000" channel="LoveNature.ro">
+    <title>Bătălia animalelor alfa</title>
+    <sub-title>America de Sud</sub-title>
+    <desc>De la Amazon la Anzi, America de Sud are peisaje uluitoare. De la guanaco certăreți din cauza pășunilor, la iguane marine care se bat cap în cap pentru un capăt de plajă, la crabii care invadează casele altora, se pare că dorința de a avea o locuință generează mari conflicte.</desc>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261202052500 +0000" stop="20261202061959 +0000" channel="LoveNature.ro">
+    <title>Supraviețuire în pădurea amazoniană</title>
+    <sub-title>Iubire în junglă</sub-title>
+    <desc>Nu e ușor să te îndrăgostești în junglă. Aflați cum unele animale adoptă strategii de împerechere pentru a se înmulți. Faceți cunoștință cu maimuțe monogame, cu o pasăre ce îl concurează pe Casanova și cu un păianjen care își riscă viața pentru amor.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261128234553 +0000" stop="20261129014308 +0000" channel="ProSieben.de">
     <title>Violent Night</title>
@@ -3592,70 +3625,6 @@
     <title>Die Simpsons</title>
     <desc>S14 E14 — Krusty im KongressSeit alle startenden Flugzeuge über das Haus der Simpsons fliegen, ist der Lärm unerträglich. Die Familie Simpson sorgt dafür, dass Krusty in den Kongress gewählt wird. Sie hoffen, dass er etwas an ihrer Situation ändern wird.</desc>
   </programme>
-  <programme start="20261129050000 +0000" stop="20261129075959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261129080000 +0000" stop="20261129082959 +0000" channel="ProTV.ro">
-    <title>Doctor de bine</title>
-    <desc>Urmărește emisiunea Doctor de bine și află tot ce trebuie să știi despre diverse afecțiuni medicale și tratamente inovatoare. Specialiștii invitați la Doctor de bine oferă sfaturi despre nutriție, cum putem fi mai sănătoși și cum putem avea un stil de viață echilibrat.</desc>
-  </programme>
-  <programme start="20261129083000 +0000" stop="20261129085959 +0000" channel="ProTV.ro">
-    <title>Umami: al 5-lea gust</title>
-    <desc>Urmărește show-ul de cooking „Umami: al 5-lea gust” și află cum să-ți îmbunătățești arta de a găti preparate delicioase. Show-ul de cooking „Umami: al 5-lea gust” îți va dezvălui secretele pentru un gust unic și memorabil.</desc>
-  </programme>
-  <programme start="20261129090000 +0000" stop="20261129105959 +0000" channel="ProTV.ro">
-    <title>Paddington 2</title>
-    <desc>Paddington s-a integrat perfect în Windsor Gardens, unde dăruieşte tuturor fericire şi marmeladă. Ursuleţul găseşte o carte într-un anticariat şi ar vrea să o cumpere. Cartea este furată, iar pentru Paddington devine prioritară demascarea hoţului.</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129115959 +0000" channel="ProTV.ro">
-    <title>Apropo Tv</title>
-    <desc>Voie bună. În limita stocului disponibil.</desc>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261129135959 +0000" channel="ProTV.ro">
-    <title>Mișcarea perfectă</title>
-    <desc>Leslie e o fizioterapeută de culoare, care pare să fi tras lozul câştigător atunci când starul NBA Scott McKnight o angajează pentru a-l ajuta să se recupereze după o accidentare ce-i periclitează cariera de baschetbalist profesionist.</desc>
-  </programme>
-  <programme start="20261129140000 +0000" stop="20261129155959 +0000" channel="ProTV.ro">
-    <title>Dumnezeu pentru o zi</title>
-    <desc>Jim Carrey este un reporter de televiziune, care are de toate, plus o prietena ce il iubeste cu adevarat. Cu toate acestea, el nu este multumit. Intr-o seara, dupa cea mai nenorocita zi a vietii sale, Bruce se razvrateste si se cearta cu Dumnezeu.</desc>
-  </programme>
-  <programme start="20261129160000 +0000" stop="20261129165959 +0000" channel="ProTV.ro">
-    <title>România, te iubesc!</title>
-    <desc>Jurnaliștii din echipa „România, te iubesc!” aduc în fața publicului larg anchete, reportaje și investigații amănunțite despre situațiile cu care se confruntă România în prezent. Emisiunea a reușit astfel să scoată la suprafață probleme ascunse pentru care s-au cerut soluții la autoritățile competente și a contribuit la înființarea instituțiilor salvatoare de vieți.</desc>
-  </programme>
-  <programme start="20261129170000 +0000" stop="20261129175959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261129180000 +0000" stop="20261129194459 +0000" channel="ProTV.ro">
-    <title>Hercules</title>
-    <desc>Chinuit de amintirea unui păcat din trecut, Hercule devine mercenar. Pornește spre vechea Grecie punându-se în slujba bogaților. Dar când mărinimosul conducător al Traciei îi cere ajutorul, Hercule vede în ast ocazia de a face ca binele să triumfe</desc>
-  </programme>
-  <programme start="20261129194500 +0000" stop="20261129215959 +0000" channel="ProTV.ro">
-    <title>Terminator: Destin întunecat</title>
-    <desc>Dani Ramos trăiește o viață simplă în Mexico City, când un Terminator extrem de avansat și mortal călătorește în timp pentru a o ucide. Supraviețuirea ei depinde acum de Grace, un super-soldat îmbunătățit din viitor și Sarah Connor (Linda Hamilton)</desc>
-  </programme>
-  <programme start="20261129220000 +0000" stop="20261129225959 +0000" channel="ProTV.ro">
-    <title>Apropo Tv</title>
-    <desc>Voie bună. În limita stocului disponibil.</desc>
-  </programme>
-  <programme start="20261129230000 +0000" stop="20261130004459 +0000" channel="ProTV.ro">
-    <title>Dumnezeu pentru o zi</title>
-    <desc>Jim Carrey este un reporter de televiziune, care are de toate, plus o prietena ce il iubeste cu adevarat. Cu toate acestea, el nu este multumit. Intr-o seara, dupa cea mai nenorocita zi a vietii sale, Bruce se razvrateste si se cearta cu Dumnezeu.</desc>
-  </programme>
-  <programme start="20261130004500 +0000" stop="20261130022959 +0000" channel="ProTV.ro">
-    <title>Mișcarea perfectă</title>
-    <desc>Leslie e o fizioterapeută de culoare, care pare să fi tras lozul câştigător atunci când starul NBA Scott McKnight o angajează pentru a-l ajuta să se recupereze după o accidentare ce-i periclitează cariera de baschetbalist profesionist.</desc>
-  </programme>
-  <programme start="20261130023000 +0000" stop="20261130025959 +0000" channel="ProTV.ro">
-    <title>Umami: al 5-lea gust</title>
-    <desc>Urmărește show-ul de cooking „Umami: al 5-lea gust” și află cum să-ți îmbunătățești arta de a găti preparate delicioase. Show-ul de cooking „Umami: al 5-lea gust” îți va dezvălui secretele pentru un gust unic și memorabil.</desc>
-  </programme>
-  <programme start="20261130030000 +0000" stop="20261130045959 +0000" channel="ProTV.ro">
-    <title>Batem palma?</title>
-    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
-  </programme>
   <programme start="20261130050000 +0000" stop="20261130082959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
@@ -3724,107 +3693,50 @@
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261129050000 +0000" stop="20261129075959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261201083000 +0000" stop="20261201115959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261129080000 +0000" stop="20261129082959 +0000" channel="ProTVInternational.ro">
-    <title>Doctor de bine</title>
-    <desc>Urmărește emisiunea Doctor de bine și află tot ce trebuie să știi despre diverse afecțiuni medicale și tratamente inovatoare. Specialiștii invitați la Doctor de bine oferă sfaturi despre nutriție, cum putem fi mai sănătoși și cum putem avea un stil de viață echilibrat.</desc>
+  <programme start="20261201120000 +0000" stop="20261201155959 +0000" channel="ProTV.ro">
+    <title>Zi de bine, România!</title>
   </programme>
-  <programme start="20261129083000 +0000" stop="20261129085959 +0000" channel="ProTVInternational.ro">
-    <title>Umami: al 5-lea gust</title>
-    <desc>Urmărește show-ul de cooking „Umami: al 5-lea gust” și află cum să-ți îmbunătățești arta de a găti preparate delicioase. Show-ul de cooking „Umami: al 5-lea gust” îți va dezvălui secretele pentru un gust unic și memorabil.</desc>
+  <programme start="20261201160000 +0000" stop="20261201165959 +0000" channel="ProTV.ro">
+    <title>Batem palma?</title>
+    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261129102959 +0000" channel="ProTVInternational.ro">
-    <title>Lecţii de viaţă</title>
-    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
-  </programme>
-  <programme start="20261129103000 +0000" stop="20261129105959 +0000" channel="ProTVInternational.ro">
-    <title>Superspeed</title>
-    <desc>Emisiunea Superspeed aduce cele mai noi informații din domeniul auto, te pune la curent cu detaliile tehnice la care trebuie să fii atent când vrei să-ți achiziționezi o mașină și prezintă cele mai noi modele de automobile de pe piață.</desc>
-  </programme>
-  <programme start="20261129110000 +0000" stop="20261129110459 +0000" channel="ProTVInternational.ro">
+  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261129110500 +0000" stop="20261129112959 +0000" channel="ProTVInternational.ro">
-    <title>I Like IT</title>
-    <desc>Emisiunea I like IT îți aduce cele mai noi informații din domeniul tehnologiei și al internetului. Evenimentele din online, gadgeturi inovatoare, social media, aplicații, toate aceste subiecte vor fi abordate în edițiile I like IT.</desc>
+  <programme start="20261201183000 +0000" stop="20261201212959 +0000" channel="ProTV.ro">
+    <title>Masterchef</title>
+    <desc>Ti-e foame de succes? Prinde gustul competitiei!"MasterChef" este cel mai spectaculos show de cooking din intreaga lume si un format international de succes, care face deliciul telespectatorilor si schimba vietile participantilor.</desc>
   </programme>
-  <programme start="20261129113000 +0000" stop="20261129121459 +0000" channel="ProTVInternational.ro">
-    <title>Apropo Tv</title>
-    <desc>Voie bună. În limita stocului disponibil.</desc>
+  <programme start="20261201213000 +0000" stop="20261201234459 +0000" channel="ProTV.ro">
+    <title>Jaful secolului</title>
+    <desc>Natalia și Ginel părăsesc micul lor sat românesc de la Dunăre pentru a lucra în străinătate, într-un mare oraș flamand. Într-o seară, agresată de un localnic, Natalia îi cere ajutorul lui Iță, un prieten de acasă devenit infractor.</desc>
   </programme>
-  <programme start="20261129121500 +0000" stop="20261129122959 +0000" channel="ProTVInternational.ro">
-    <title>Teleshopping</title>
+  <programme start="20261201234500 +0000" stop="20261202011459 +0000" channel="ProTV.ro">
+    <title>Ramon</title>
+    <desc>La prima vedere, Ramon e un om simplu a cărui unică și mare pasiune este viticultura. Viața lui e dată peste cap atunci când, printr-o serie neașteptată de împrejurări, întâlnește cea mai frumoasă femeie din lume de care se îndrăgostește fulgerător.</desc>
   </programme>
-  <programme start="20261129123000 +0000" stop="20261129131459 +0000" channel="ProTVInternational.ro">
+  <programme start="20261202011500 +0000" stop="20261202021459 +0000" channel="ProTV.ro">
     <title>Lecţii de viaţă</title>
     <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
   </programme>
-  <programme start="20261129131500 +0000" stop="20261129151459 +0000" channel="ProTVInternational.ro">
-    <title>Vorbeşte lumea</title>
-    <desc>Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală.</desc>
-  </programme>
-  <programme start="20261129151500 +0000" stop="20261129155959 +0000" channel="ProTVInternational.ro">
-    <title>Ce spun românii</title>
-    <desc>Emisiune de tip concurs, inspirată după formatul american de succes "Family Feud", în care două echipe se luptă în șase runde de întrebări, pentru marele premiu.</desc>
-  </programme>
-  <programme start="20261129160000 +0000" stop="20261129165959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261202021500 +0000" stop="20261202025959 +0000" channel="ProTV.ro">
     <title>România, te iubesc!</title>
     <desc>Jurnaliștii din echipa „România, te iubesc!” aduc în fața publicului larg anchete, reportaje și investigații amănunțite despre situațiile cu care se confruntă România în prezent. Emisiunea a reușit astfel să scoată la suprafață probleme ascunse pentru care s-au cerut soluții la autoritățile competente și a contribuit la înființarea instituțiilor salvatoare de vieți.</desc>
   </programme>
-  <programme start="20261129170000 +0000" stop="20261129175959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261202030000 +0000" stop="20261202035959 +0000" channel="ProTV.ro">
+    <title>Batem palma?</title>
+    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202045959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261129180000 +0000" stop="20261129182959 +0000" channel="ProTVInternational.ro">
-    <title>Superspeed</title>
-    <desc>Emisiunea Superspeed aduce cele mai noi informații din domeniul auto, te pune la curent cu detaliile tehnice la care trebuie să fii atent când vrei să-ți achiziționezi o mașină și prezintă cele mai noi modele de automobile de pe piață.</desc>
-  </programme>
-  <programme start="20261129183000 +0000" stop="20261129195959 +0000" channel="ProTVInternational.ro">
-    <title>Inimă de țigan</title>
-  </programme>
-  <programme start="20261129200000 +0000" stop="20261129204459 +0000" channel="ProTVInternational.ro">
-    <title>Brigada Nimic</title>
-    <desc>O gașcă de polițiști neadaptați lucrează împreună nu pentru a rezolva cazuri, ci pentru a le ține departe de ei. Într-un mod surprinzător, brigada reușește întotdeauna să le dea de cap.</desc>
-  </programme>
-  <programme start="20261129204500 +0000" stop="20261129212959 +0000" channel="ProTVInternational.ro">
-    <title>Lecţii de viaţă</title>
-    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
-  </programme>
-  <programme start="20261129213000 +0000" stop="20261129221459 +0000" channel="ProTVInternational.ro">
-    <title>Apropo Tv</title>
-    <desc>Voie bună. În limita stocului disponibil.</desc>
-  </programme>
-  <programme start="20261129221500 +0000" stop="20261129224459 +0000" channel="ProTVInternational.ro">
-    <title>Teleshopping</title>
-  </programme>
-  <programme start="20261129224500 +0000" stop="20261129231459 +0000" channel="ProTVInternational.ro">
-    <title>Umami: al 5-lea gust</title>
-    <desc>Urmărește show-ul de cooking „Umami: al 5-lea gust” și află cum să-ți îmbunătățești arta de a găti preparate delicioase. Show-ul de cooking „Umami: al 5-lea gust” îți va dezvălui secretele pentru un gust unic și memorabil.</desc>
-  </programme>
-  <programme start="20261129231500 +0000" stop="20261129235959 +0000" channel="ProTVInternational.ro">
-    <title>România, te iubesc!</title>
-    <desc>Jurnaliștii din echipa „România, te iubesc!” aduc în fața publicului larg anchete, reportaje și investigații amănunțite despre situațiile cu care se confruntă România în prezent. Emisiunea a reușit astfel să scoată la suprafață probleme ascunse pentru care s-au cerut soluții la autoritățile competente și a contribuit la înființarea instituțiilor salvatoare de vieți.</desc>
-  </programme>
-  <programme start="20261130000000 +0000" stop="20261130005959 +0000" channel="ProTVInternational.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261130010000 +0000" stop="20261130021459 +0000" channel="ProTVInternational.ro">
-    <title>Inimă de țigan</title>
-  </programme>
-  <programme start="20261130021500 +0000" stop="20261130025959 +0000" channel="ProTVInternational.ro">
-    <title>Brigada Nimic</title>
-    <desc>O gașcă de polițiști neadaptați lucrează împreună nu pentru a rezolva cazuri, ci pentru a le ține departe de ei. Într-un mod surprinzător, brigada reușește întotdeauna să le dea de cap.</desc>
-  </programme>
-  <programme start="20261130030000 +0000" stop="20261130035959 +0000" channel="ProTVInternational.ro">
-    <title>Lecţii de viaţă</title>
-    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
-  </programme>
-  <programme start="20261130040000 +0000" stop="20261130045959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261202050000 +0000" stop="20261202082959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
@@ -3915,6 +3827,61 @@
     <desc>Jurnaliștii din echipa „România, te iubesc!” aduc în fața publicului larg anchete, reportaje și investigații amănunțite despre situațiile cu care se confruntă România în prezent. Emisiunea a reușit astfel să scoată la suprafață probleme ascunse pentru care s-au cerut soluții la autoritățile competente și a contribuit la înființarea instituțiilor salvatoare de vieți.</desc>
   </programme>
   <programme start="20261201050000 +0000" stop="20261201082959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261201083000 +0000" stop="20261201115959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201155959 +0000" channel="ProTVInternational.ro">
+    <title>Zi de bine, România!</title>
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201165959 +0000" channel="ProTVInternational.ro">
+    <title>Ce spun românii</title>
+    <desc>Emisiune de tip concurs, inspirată după formatul american de succes "Family Feud", în care două echipe se luptă în șase runde de întrebări, pentru marele premiu.</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261201183000 +0000" stop="20261201194459 +0000" channel="ProTVInternational.ro">
+    <title>Inimă de țigan</title>
+  </programme>
+  <programme start="20261201194500 +0000" stop="20261201202959 +0000" channel="ProTVInternational.ro">
+    <title>Lecţii de viaţă</title>
+    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  </programme>
+  <programme start="20261201203000 +0000" stop="20261201205959 +0000" channel="ProTVInternational.ro">
+    <title>La bloc</title>
+    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
+  </programme>
+  <programme start="20261201210000 +0000" stop="20261201212959 +0000" channel="ProTVInternational.ro">
+    <title>Teleshopping</title>
+  </programme>
+  <programme start="20261201213000 +0000" stop="20261202002959 +0000" channel="ProTVInternational.ro">
+    <title>Zi de bine, România!</title>
+  </programme>
+  <programme start="20261202003000 +0000" stop="20261202012959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261202013000 +0000" stop="20261202024459 +0000" channel="ProTVInternational.ro">
+    <title>Inimă de țigan</title>
+  </programme>
+  <programme start="20261202024500 +0000" stop="20261202031459 +0000" channel="ProTVInternational.ro">
+    <title>La bloc</title>
+    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
+  </programme>
+  <programme start="20261202031500 +0000" stop="20261202035959 +0000" channel="ProTVInternational.ro">
+    <title>Lecţii de viaţă</title>
+    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202045959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202082959 +0000" channel="ProTVInternational.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
