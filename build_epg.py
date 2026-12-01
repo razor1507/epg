@@ -16,7 +16,7 @@ WANT = {
     "RTLZWEI.de", "VOX.de", "SAT1GOLD.de", "sixx.de", "KabelEinsDoku.de",
     # Romania
     "Antena1.ro", "ProTV.ro", "ProTVInternational.ro", "ProTVNews.ro",
-    "Digi4K.ro", "Eurosport4K.ro", "LoveNature.ro",
+    "Digi4K.ro", "Eurosport4K.ro", "HBO.ro", "HBO2.ro", "HBO3.ro"
 }
 
 def load(src):
