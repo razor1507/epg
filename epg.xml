@@ -76,57 +76,6 @@
     <display-name>sixx.de</display-name>
     <icon src="https://images.open-epg.com/x475.png" />
   </channel>
-  <programme start="20261201060000 +0000" stop="20261201084459 +0000" channel="Antena1.ro">
-    <title>Neatza cu Răzvan şi Dani</title>
-    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
-  </programme>
-  <programme start="20261201084500 +0000" stop="20261201115959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201135959 +0000" channel="Antena1.ro">
-    <title>Mireasa – Regatul inimii</title>
-  </programme>
-  <programme start="20261201140000 +0000" stop="20261201145959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261201150000 +0000" stop="20261201165959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261201183000 +0000" stop="20261201215959 +0000" channel="Antena1.ro">
-    <title>Chefi la cuțite</title>
-    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
-  </programme>
-  <programme start="20261201220000 +0000" stop="20261201224459 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261201224500 +0000" stop="20261202005959 +0000" channel="Antena1.ro">
-    <title>Temptation Island - Insula iubirii</title>
-    <desc>Cupluri ce au relaţii de lungă durată, însă nu au decis încă să facă marele pas îşi vor putea testa relaţia prin intermediul acestui reality-show şi vor afla astfel dacă cel/cea alături de care au petrecut atâţia ani este cu adevărat jumătatea lor.</desc>
-  </programme>
-  <programme start="20261202010000 +0000" stop="20261202012959 +0000" channel="Antena1.ro">
-    <title>În puii mei</title>
-    <desc>Savuros, spumos, puţin înţepător, dar mereu sănătos, umorul "În puii mei!" este de neegalat aşa cum sunt şi actorii care fac posibil acest show, scenele pe care le creează sau chiar situaţiile comice pe care însăşi realitatea de zi cu zi le oferă.</desc>
-  </programme>
-  <programme start="20261202013000 +0000" stop="20261202021459 +0000" channel="Antena1.ro">
-    <title>Medicool</title>
-    <desc>MediCOOL își propune să aducă mai aproape oamenii de medici, pentru a putea primi sfaturi de specialitate. Gazda emisiunii alături de coprezentatorii săi, dar şi de invitaţii lor, medici din diverse specializări, discută o serie de subiecte legate de sănătate şi răspund întrebărilor venite de la telespectatori.</desc>
-  </programme>
-  <programme start="20261202021500 +0000" stop="20261202035959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261202040000 +0000" stop="20261202055959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
   <programme start="20261202060000 +0000" stop="20261202095959 +0000" channel="Antena1.ro">
     <title>Neatza cu Răzvan şi Dani</title>
     <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
@@ -179,6 +128,53 @@
     <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203095959 +0000" channel="Antena1.ro">
+    <title>Neatza cu Răzvan şi Dani</title>
+    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203115959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203135959 +0000" channel="Antena1.ro">
+    <title>Mireasa – Regatul inimii</title>
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203145959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261203150000 +0000" stop="20261203165959 +0000" channel="Antena1.ro">
+    <title>Furnicuțele</title>
+    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203182959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203212959 +0000" channel="Antena1.ro">
+    <title>Ana, mi-ai fost scrisă în ADN</title>
+    <desc>Povestea Anei, o tânără ambiţioasă şi determinată, abandonată la naştere, care în urma unui test genetic îşi găseşte mama chiar în persoana celei la care se aştepta cel mai puţin.</desc>
+  </programme>
+  <programme start="20261203213000 +0000" stop="20261203221459 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261203221500 +0000" stop="20261204012959 +0000" channel="Antena1.ro">
+    <title>Chefi la cuțite</title>
+    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
+  </programme>
+  <programme start="20261204013000 +0000" stop="20261204021459 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261204021500 +0000" stop="20261204035959 +0000" channel="Antena1.ro">
+    <title>Furnicuțele</title>
+    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204055959 +0000" channel="Antena1.ro">
+    <title>Observator</title>
+    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261204095959 +0000" channel="Antena1.ro">
     <title>Neatza cu Răzvan şi Dani</title>
     <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
   </programme>
@@ -1175,88 +1171,6 @@
     <desc>Die Freundschaft von Klaus und Jeff ist von Klaus Freundin aus einer anderen Welt bedroht.</desc>
     <episode-num system="xmltv_ns">17.3.</episode-num>
   </programme>
-  <programme start="20261201060000 +0000" stop="20261201074459 +0000" channel="Digi4K.ro">
-    <title>Athletic vs Elche</title>
-  </programme>
-  <programme start="20261201074500 +0000" stop="20261201080959 +0000" channel="Digi4K.ro">
-    <title>Vânătorii de valuri</title>
-    <episode-num system="xmltv_ns">.1.</episode-num>
-  </programme>
-  <programme start="20261201081000 +0000" stop="20261201083959 +0000" channel="Digi4K.ro">
-    <title>Casă pe malul lacului</title>
-    <episode-num system="xmltv_ns">4.39.</episode-num>
-  </programme>
-  <programme start="20261201084000 +0000" stop="20261201090959 +0000" channel="Digi4K.ro">
-    <title>Redați sălbăticiei</title>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-  </programme>
-  <programme start="20261201091000 +0000" stop="20261201100959 +0000" channel="Digi4K.ro">
-    <title>O planetă în evoluție</title>
-    <episode-num system="xmltv_ns">.3.</episode-num>
-  </programme>
-  <programme start="20261201101000 +0000" stop="20261201103959 +0000" channel="Digi4K.ro">
-    <title>Minunile oceanului</title>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-  </programme>
-  <programme start="20261201104000 +0000" stop="20261201110959 +0000" channel="Digi4K.ro">
-    <title>Minunile oceanului</title>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
-  </programme>
-  <programme start="20261201111000 +0000" stop="20261201115959 +0000" channel="Digi4K.ro">
-    <title>Maldive, regatul apelor</title>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201124959 +0000" channel="Digi4K.ro">
-    <title>Dacă n-ar fi pământ</title>
-    <episode-num system="xmltv_ns">.7.</episode-num>
-  </programme>
-  <programme start="20261201125000 +0000" stop="20261201134459 +0000" channel="Digi4K.ro">
-    <title>Sălbăticia Americii Latine</title>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-  </programme>
-  <programme start="20261201134500 +0000" stop="20261201143959 +0000" channel="Digi4K.ro">
-    <title>Animale ca noi</title>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-  </programme>
-  <programme start="20261201144000 +0000" stop="20261201153459 +0000" channel="Digi4K.ro">
-    <title>Animale ca noi</title>
-    <episode-num system="xmltv_ns">.1.</episode-num>
-  </programme>
-  <programme start="20261201153500 +0000" stop="20261201162959 +0000" channel="Digi4K.ro">
-    <title>Animale ca noi</title>
-    <episode-num system="xmltv_ns">.2.</episode-num>
-  </programme>
-  <programme start="20261201163000 +0000" stop="20261201165959 +0000" channel="Digi4K.ro">
-    <title>Redați sălbăticiei</title>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261201170000 +0000" stop="20261201172959 +0000" channel="Digi4K.ro">
-    <title>Redați sălbăticiei</title>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-  </programme>
-  <programme start="20261201173000 +0000" stop="20261201185459 +0000" channel="Digi4K.ro">
-    <title>O planetă în evoluție</title>
-    <episode-num system="xmltv_ns">.4.</episode-num>
-  </programme>
-  <programme start="20261201185500 +0000" stop="20261201194459 +0000" channel="Digi4K.ro">
-    <title>În bucătărie</title>
-    <episode-num system="xmltv_ns">.4.</episode-num>
-  </programme>
-  <programme start="20261201194500 +0000" stop="20261201202959 +0000" channel="Digi4K.ro">
-    <title>În bucătărie</title>
-    <episode-num system="xmltv_ns">.5.</episode-num>
-  </programme>
-  <programme start="20261201203000 +0000" stop="20261201211459 +0000" channel="Digi4K.ro">
-    <title>În bucătărie</title>
-    <episode-num system="xmltv_ns">.6.</episode-num>
-  </programme>
-  <programme start="20261201211500 +0000" stop="20261201215959 +0000" channel="Digi4K.ro">
-    <title>În bucătărie</title>
-    <episode-num system="xmltv_ns">.7.</episode-num>
-  </programme>
-  <programme start="20261201220000 +0000" stop="20261202055959 +0000" channel="Digi4K.ro">
-    <title>Muzică</title>
-  </programme>
   <programme start="20261202060000 +0000" stop="20261202075959 +0000" channel="Digi4K.ro">
     <title>Racing vs Alaves</title>
   </programme>
@@ -1340,59 +1254,74 @@
     <title>Călătoriile lui Darley</title>
     <episode-num system="xmltv_ns">.5.</episode-num>
   </programme>
-  <programme start="20261201053000 +0000" stop="20261201072959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203083000 +0000" stop="20261203085959 +0000" channel="Digi4K.ro">
+    <title>Călătoriile lui Darley</title>
+    <episode-num system="xmltv_ns">.6.</episode-num>
   </programme>
-  <programme start="20261201073000 +0000" stop="20261201081459 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Copper Mountain - Super G Masculin</title>
+  <programme start="20261203090000 +0000" stop="20261203095959 +0000" channel="Digi4K.ro">
+    <title>Corsica Salvatica</title>
+    <episode-num system="xmltv_ns">.2.</episode-num>
   </programme>
-  <programme start="20261201081500 +0000" stop="20261201085959 +0000" channel="Eurosport4K.ro">
-    <title>Schi alpin: Cupa Mondială - Killington - Slalom uriaș Feminin</title>
+  <programme start="20261203100000 +0000" stop="20261203102959 +0000" channel="Digi4K.ro">
+    <title>Dincolo de limite</title>
+    <episode-num system="xmltv_ns">.9.</episode-num>
   </programme>
-  <programme start="20261201090000 +0000" stop="20261201095959 +0000" channel="Eurosport4K.ro">
-    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261203103000 +0000" stop="20261203105959 +0000" channel="Digi4K.ro">
+    <title>Dincolo de limite</title>
+    <episode-num system="xmltv_ns">.10.</episode-num>
   </programme>
-  <programme start="20261201100000 +0000" stop="20261201105959 +0000" channel="Eurosport4K.ro">
-    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261203110000 +0000" stop="20261203115959 +0000" channel="Digi4K.ro">
+    <title>Viaţa printre stele</title>
+    <episode-num system="xmltv_ns">.1.</episode-num>
   </programme>
-  <programme start="20261201110000 +0000" stop="20261201125959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203120000 +0000" stop="20261203125959 +0000" channel="Digi4K.ro">
+    <title>Odiseea insulelor greceşti</title>
+    <episode-num system="xmltv_ns">.5.</episode-num>
   </programme>
-  <programme start="20261201130000 +0000" stop="20261201162959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203130000 +0000" stop="20261203135959 +0000" channel="Digi4K.ro">
+    <title>Drumul</title>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
-  <programme start="20261201163000 +0000" stop="20261201171459 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Masculin</title>
+  <programme start="20261203140000 +0000" stop="20261203155959 +0000" channel="Digi4K.ro">
+    <title>Barcelona vs Alaves</title>
   </programme>
-  <programme start="20261201171500 +0000" stop="20261201175959 +0000" channel="Eurosport4K.ro">
-    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Feminin</title>
+  <programme start="20261203160000 +0000" stop="20261203165959 +0000" channel="Digi4K.ro">
+    <title>Odiseea insulelor greceşti</title>
+    <episode-num system="xmltv_ns">.2.</episode-num>
   </programme>
-  <programme start="20261201180000 +0000" stop="20261201182959 +0000" channel="Eurosport4K.ro">
-    <title>Curse de turisme: WorldTour - Macao</title>
+  <programme start="20261203170000 +0000" stop="20261203172959 +0000" channel="Digi4K.ro">
+    <title>Călătoriile lui Darley</title>
+    <episode-num system="xmltv_ns">.7.</episode-num>
   </programme>
-  <programme start="20261201183000 +0000" stop="20261201185959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203173000 +0000" stop="20261203175959 +0000" channel="Digi4K.ro">
+    <title>Lucrătorii din sălbăticie</title>
+    <episode-num system="xmltv_ns">.0.</episode-num>
   </programme>
-  <programme start="20261201190000 +0000" stop="20261201222959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203180000 +0000" stop="20261203185959 +0000" channel="Digi4K.ro">
+    <title>Corsica Salvatica</title>
+    <episode-num system="xmltv_ns">.3.</episode-num>
   </programme>
-  <programme start="20261201223000 +0000" stop="20261201232959 +0000" channel="Eurosport4K.ro">
-    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261203190000 +0000" stop="20261203192959 +0000" channel="Digi4K.ro">
+    <title>Dincolo de limite</title>
+    <episode-num system="xmltv_ns">.11.</episode-num>
   </programme>
-  <programme start="20261201233000 +0000" stop="20261202002959 +0000" channel="Eurosport4K.ro">
-    <title>Sărituri cu schiurile: Cupa Mondială - Ruka - Masculin HS 142</title>
+  <programme start="20261203193000 +0000" stop="20261203195959 +0000" channel="Digi4K.ro">
+    <title>Dincolo de limite</title>
+    <episode-num system="xmltv_ns">.12.</episode-num>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202025959 +0000" channel="Eurosport4K.ro">
-    <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
+  <programme start="20261203200000 +0000" stop="20261203205959 +0000" channel="Digi4K.ro">
+    <title>Nigel Marven în America Centrală</title>
+    <episode-num system="xmltv_ns">.1.</episode-num>
   </programme>
-  <programme start="20261202030000 +0000" stop="20261202035959 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Sprint clasic Mixt</title>
+  <programme start="20261203210000 +0000" stop="20261203215959 +0000" channel="Digi4K.ro">
+    <title>Nigel Marven în America Centrală</title>
+    <episode-num system="xmltv_ns">.2.</episode-num>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202044459 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Masculin</title>
+  <programme start="20261203220000 +0000" stop="20261204055959 +0000" channel="Digi4K.ro">
+    <title>Muzică</title>
   </programme>
-  <programme start="20261202044500 +0000" stop="20261202052959 +0000" channel="Eurosport4K.ro">
-    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Feminin</title>
+  <programme start="20261204060000 +0000" stop="20261204075959 +0000" channel="Digi4K.ro">
+    <title>Barcelona vs Alaves</title>
   </programme>
   <programme start="20261202053000 +0000" stop="20261202072959 +0000" channel="Eurosport4K.ro">
     <title>Snooker: Campionatul Regatului Unit - Turul întâi</title>
@@ -1448,68 +1377,53 @@
   <programme start="20261203073000 +0000" stop="20261203082959 +0000" channel="Eurosport4K.ro">
     <title>Schi fond: Cupa Mondială - Ruka - Sprint clasic Mixt</title>
   </programme>
-  <programme start="20261201054000 +0000" stop="20261201075459 +0000" channel="HBO.ro">
-    <title>Noe</title>
-    <desc>E o lume lipsită de speranţă. Ploile nu mai udă ţărâna cotropită de atâtea ori de hoarde barbare. Înconjurat de cruzime şi abuzuri, Noe este un om de ispravă. Luptător experimentat, mag şi vindecător, nu îşi doreşte decât să trăiască în pace.</desc>
+  <programme start="20261203083000 +0000" stop="20261203091459 +0000" channel="Eurosport4K.ro">
+    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Masculin</title>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201102459 +0000" channel="HBO.ro">
-    <title>Harry Potter și Piatra Filozofală</title>
-    <desc>În pragul împlinirii vârstei de 11 ani, Harry Potter anticipează puţin felul distracţiei şi cadourile pe care i le va face familia Dursley, rudele sale antipatice care l-au luat în custodie după moartea părinţilor. Aventurile se ţin lanţ!</desc>
+  <programme start="20261203091500 +0000" stop="20261203095959 +0000" channel="Eurosport4K.ro">
+    <title>Schi fond: Cupa Mondială - Ruka - Start în bloc 20 km stil liber Feminin</title>
   </programme>
-  <programme start="20261201102500 +0000" stop="20261201130459 +0000" channel="HBO.ro">
-    <title>Harry Potter și camera secretelor</title>
-    <desc>Harry Potter îşi petrece cel de-al doilea an la Hogwarts... Habar n-are că şi anul acesta va fi la fel de plin de evenimente neaşteptate, ca şi anul trecut...</desc>
+  <programme start="20261203100000 +0000" stop="20261203105959 +0000" channel="Eurosport4K.ro">
+    <title>Navigație: SailGP Abu Dhabi</title>
   </programme>
-  <programme start="20261201130500 +0000" stop="20261201133959 +0000" channel="HBO.ro">
-    <title>Madagascar fericit</title>
-    <desc>Alex, Marty, Melman și Gloria încearcă să “evadeze” din Madagascar și să ajungă la New York cu un balon cu aer cald, dar sunt doborâți de lemurii conduși de Julien, care îi confundă cu "Red night goblin", ce îi vizitează în fiecare an, pe 24 ianuarie</desc>
+  <programme start="20261203110000 +0000" stop="20261203125959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul al doilea</title>
   </programme>
-  <programme start="20261201134000 +0000" stop="20261201151959 +0000" channel="HBO.ro">
-    <title>Sticlarul</title>
-    <desc>Filmul prezinta viața unui tânăr sufleur de sticlă și relațiile sale de-a lungul anilor, în timp ce țara sa trece prin războaie și conflicte.</desc>
+  <programme start="20261203130000 +0000" stop="20261203162959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul al doilea</title>
   </programme>
-  <programme start="20261201152000 +0000" stop="20261201170959 +0000" channel="HBO.ro">
-    <title>Father, Mother, Sister, Brother</title>
-    <desc>Trei povești diferite plasate în SUA, Dublin și Paris, care prezintă relațiile dintre copii (acum maturi) și părinții lor înstrăinați. O explorare a sentimentelor pe care le avem cu și despre părinții noștri și cum afectează ele celelalte relații.</desc>
+  <programme start="20261203163000 +0000" stop="20261203165959 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Copper Mountain - Slalom uriaș Masculin</title>
   </programme>
-  <programme start="20261201171000 +0000" stop="20261201175959 +0000" channel="HBO.ro">
-    <title>Ostatic american</title>
-    <desc>Fred Heckman, un îndrăgit reporter de radio din Indianapolis, se trezește în mijlocul unei situații de viață și de moarte atunci când răpitorul Tony Kiritsis cere să fie intervievat în cadrul popularului său program de știri radio.</desc>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
+  <programme start="20261203170000 +0000" stop="20261203174459 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Killington - Slalom Feminin</title>
   </programme>
-  <programme start="20261201180000 +0000" stop="20261201183459 +0000" channel="HBO.ro">
-    <title>Hacks</title>
-    <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
-    <episode-num system="xmltv_ns">4.8.</episode-num>
+  <programme start="20261203174500 +0000" stop="20261203192959 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Beaver Creek - Coborâre Masculin</title>
   </programme>
-  <programme start="20261201183500 +0000" stop="20261201191959 +0000" channel="HBO.ro">
-    <title>Hacks</title>
-    <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
+  <programme start="20261203193000 +0000" stop="20261203222959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul al doilea</title>
   </programme>
-  <programme start="20261201192000 +0000" stop="20261201201459 +0000" channel="HBO.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+  <programme start="20261203223000 +0000" stop="20261203232959 +0000" channel="Eurosport4K.ro">
+    <title>Echitație: Sărituri peste obstacole - Madrid</title>
   </programme>
-  <programme start="20261201201500 +0000" stop="20261201220459 +0000" channel="HBO.ro">
-    <title>Moromeții 3</title>
-    <desc>Moromeții 3 continuă povestea lui Niculae, fiul cel mic al lui Moromete, care devine în anii '50 un tânăr scriitor apreciat care își trăiește viața și poveștile complicate de amor într-o atmosferă încărcată, viciată de suspiciune.</desc>
+  <programme start="20261203233000 +0000" stop="20261204002959 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Beaver Creek - Coborâre Masculin</title>
   </programme>
-  <programme start="20261201220500 +0000" stop="20261201234959 +0000" channel="HBO.ro">
-    <title>Mortal Kombat</title>
-    <desc>Un remake al filmului clasic din 1995, în care Shang Tsung caută o cale să cucerească din nou Pământul</desc>
+  <programme start="20261204003000 +0000" stop="20261204025959 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul al doilea</title>
   </programme>
-  <programme start="20261201235000 +0000" stop="20261202013459 +0000" channel="HBO.ro">
-    <title>Să o aduci înapoi</title>
-    <desc>Un frate și o soră descoperă că în casa izolată a noii lor mamei adoptive se desfășoară un ritual sinistru.</desc>
+  <programme start="20261204030000 +0000" stop="20261204035959 +0000" channel="Eurosport4K.ro">
+    <title>Schi alpin: Cupa Mondială - Beaver Creek - Coborâre Masculin</title>
   </programme>
-  <programme start="20261202013500 +0000" stop="20261202035959 +0000" channel="HBO.ro">
-    <title>Sfârșitul</title>
-    <desc>Una dintre ultimele familii rămase pe Pământ trăiește o viață luxoasă și sigură într-un buncăr subteran. Când o vizitatoare își face apariția, echilibrul se destramă, iar Fiul începe să chestioneze loialitatea și valorile care le definesc existența.</desc>
+  <programme start="20261204040000 +0000" stop="20261204044459 +0000" channel="Eurosport4K.ro">
+    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Masculin</title>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202052459 +0000" channel="HBO.ro">
-    <title>Ne-am întâlnit de Crăciun?</title>
+  <programme start="20261204044500 +0000" stop="20261204052959 +0000" channel="Eurosport4K.ro">
+    <title>Biatlon: Cupa Mondială - Kontiolahti - Sprint Feminin</title>
+  </programme>
+  <programme start="20261204053000 +0000" stop="20261204071459 +0000" channel="Eurosport4K.ro">
+    <title>Snooker: Campionatul Regatului Unit - Turul al doilea</title>
   </programme>
   <programme start="20261202052500 +0000" stop="20261202071459 +0000" channel="HBO.ro">
     <title>Father, Mother, Sister, Brother</title>
@@ -1572,72 +1486,57 @@
     <title>Harry Potter și Ordinul Phoenix</title>
     <desc>Cand Harry Potter revine pentru cel de-al cincilea an la Hogwarts, toti vrajitorii cred ca intalnirea lui cu Cap-de-Mort e o minciuna. Dar uneltirile intunecatului lord ii ameninta pe studenti, asa ca Harry decide sa rezolve lucrurile.</desc>
   </programme>
-  <programme start="20261201050000 +0000" stop="20261201062459 +0000" channel="HBO2.ro">
-    <title>Emoji Filmul. Aventura zâmbăreților 3D</title>
-    <desc>The Emoji Movie ne invită să descoperim lumea din propriul telefon. În aplicația de mesagerie se ascunde Textopolis, orășelul semnelor denumite emoji. Înzestrate fiecare cu o singură expresie facială, ele își dispută atenția utilizatorului.</desc>
+  <programme start="20261203094500 +0000" stop="20261203121459 +0000" channel="HBO.ro">
+    <title>Harry Potter și Prințul Semipur</title>
+    <desc>Harry află tot mai multe despre trecutul Lordului Întunecat și devine cel mai bun elev al cursului de Poţiuni după ce descoperă un manual al unui misterios Prinţ Semipur. Ron e atras de Hermione, iar Harry e tot mai atent la sora lui Ron, Ginny.</desc>
   </programme>
-  <programme start="20261201062500 +0000" stop="20261201075459 +0000" channel="HBO2.ro">
-    <title>Spațiul sălbatic</title>
-    <desc>Acest documentar original HBO examinează rivalitatea dintre fondatorii companiilor de rachete Chris Kemp și Peter Beck. În dorința de a concura cu dominația cosmică a lui Elon Musk, ei sunt angrenați într-o cursă pentru a revoluționa explorarea spațiului.</desc>
+  <programme start="20261203121500 +0000" stop="20261203133459 +0000" channel="HBO.ro">
+    <title>Ajunul Crăciunului în Țara Minunilor</title>
+    <desc>Moș Crăciun primește o scrisoare întârziată de la Prințesa Inimilor în ajunul Crăciunului. El și echipa sa devotată de reni pornesc spre Wonderland, unde sunt întâmpinați de răutăcioasa Regină a Inimilor, care urăște tot ce ține de Crăciun</desc>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201092459 +0000" channel="HBO2.ro">
-    <title>Stă să plouă cu chiftele</title>
-    <desc>Stă să plouă cu chiftele – o aventură hilară în… porții gigantice. Inspirat după îndrăgita carte pentru copii, filmul se concentrează pe un oraș în care mâncarea cade din cer în ploaie torențială!</desc>
+  <programme start="20261203133500 +0000" stop="20261203145959 +0000" channel="HBO.ro">
+    <title>Berzele</title>
+    <desc>Berzele, clasicul mijloc de transport pentru nou-născuți, s-au reprofilat. Ele nu mai expediază bebeluși, ci pachete. Când apare, însă, o comandă pentru un pui de om, cea mai competentă barză-curier trebuie să îndrepte problema și să livreze copilul.</desc>
   </programme>
-  <programme start="20261201092500 +0000" stop="20261201105959 +0000" channel="HBO2.ro">
-    <title>Vezi tu după</title>
-    <desc>Trei tineri concurează pentru un post la Primărie. Federico se bazează pe tatăl său, consilier local, Fabrizio caută o nouă șansă, iar Luca, un tânăr privilegiat, se alătură cursei. Doar unul poate câștiga, până când se produc evenimente neașteptate.</desc>
+  <programme start="20261203150000 +0000" stop="20261203162959 +0000" channel="HBO.ro">
+    <title>Născută pentru a cânta</title>
+    <desc>O compozitoare adolescentă de mare talent se vede nevoită să trăiască în umbra moștenirii muzicale a tatălui ei decedat, iar împlinirea a 20 de ani de la lansarea albumului său de debut o obligă să înfrunte faptul că a fost abandonată de acesta.</desc>
   </programme>
-  <programme start="20261201110000 +0000" stop="20261201111959 +0000" channel="HBO2.ro">
-    <title>Teoria Big Bang</title>
-    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
+  <programme start="20261203163000 +0000" stop="20261203175959 +0000" channel="HBO.ro">
+    <title>O sărbătoare regală de Crăciun</title>
+    <desc>O tânără jurnalistă ambițioasă și un prinț impulsiv trimis la New York se întâlnesc în timpul sărbătorilor, descoperind iubirea și adevăratele lucruri care contează de Crăciun.</desc>
   </programme>
-  <programme start="20261201112000 +0000" stop="20261201113959 +0000" channel="HBO2.ro">
-    <title>Teoria Big Bang</title>
-    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
-    <episode-num system="xmltv_ns">3.7.</episode-num>
+  <programme start="20261203180000 +0000" stop="20261203195959 +0000" channel="HBO.ro">
+    <title>I Swear</title>
+    <desc>Diagnosticat cu sindromul Tourette la 15 ani, considerat nebun de către colegi, John Davidson a luptat cu o afecțiune puțin înțeleasă. A militat pentru sindromul Tourette și a primit diploma de Master în inginerie din partea Reginei în 2019.</desc>
   </programme>
-  <programme start="20261201114000 +0000" stop="20261201115959 +0000" channel="HBO2.ro">
-    <title>Teoria Big Bang</title>
-    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
-    <episode-num system="xmltv_ns">3.8.</episode-num>
+  <programme start="20261203200000 +0000" stop="20261203213959 +0000" channel="HBO.ro">
+    <title>The Slightest Touch</title>
+    <desc>Emma suferă de epidermoliză buloasă, o afecțiune rară și extrem de dureroasă, care îi face pielea atât de fragilă încât formează bășici și se rupe la cea mai mică atingere. Emma acceptă o propunere veche a vechiului său prieten, Colin Farrell.</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201133459 +0000" channel="HBO2.ro">
-    <title>Pinguinii domnului Popper</title>
-    <desc>Povestea unui pictor care visează să exploreze Antarctica şi care devine fără voia lui proprietarul a 6 pinguini. După ce-i dresează pentru varii numere “acrobatice” şi coregrafice, pictorul porneşte într-un turneu.</desc>
+  <programme start="20261203214000 +0000" stop="20261203231959 +0000" channel="HBO.ro">
+    <title>Fără zgomot: Ziua 1</title>
+    <desc>În acest prequel post-apocaliptic al thriller-ului din 2018, Samira (Lupita Nyong'o) se trezește captivă într-un New York invadat de creaturi extraterestre cu auz ultrasonic.</desc>
   </programme>
-  <programme start="20261201133500 +0000" stop="20261201145959 +0000" channel="HBO2.ro">
-    <title>Horton</title>
-    <desc>Elefantul Horton aude un strigat de ajutor venind dintr-un fir de praf ce pluteste prin vazduh. Convins ca exista viata pe acel fir de praf si ca "o persoana este o persoana, oricat de mica ar fi ea", Horton este hotarat sa ajute.</desc>
+  <programme start="20261203232000 +0000" stop="20261204004959 +0000" channel="HBO.ro">
+    <title>Sisu</title>
+    <desc>În Finlanda lui 1944, un fost soldat găsește aur în sălbatica Laponie și pornește la drum cu mica avere către cel mai apropiat oraș, însă are de înfruntat soldați naziști conduși de un ofițer SS nemilos.</desc>
   </programme>
-  <programme start="20261201150000 +0000" stop="20261201164459 +0000" channel="HBO2.ro">
-    <title>Moartea unui comediant</title>
-    <desc>Un actor e diagnosticat cu o boală terminală și părăsește platoul de filmare, încercând se descopere dacă poate fi curajos și în viața reală.</desc>
+  <programme start="20261204005000 +0000" stop="20261204022959 +0000" channel="HBO.ro">
+    <title>Blue Moon</title>
+    <desc>Blue Moon spune povestea lui Lorenz Hart, textier și membru al duoului Rodgers and Hart, și prezintă lui sa cu alcoolismul și problemele de sănătate mintală în timp ce încearcă să salveze aparențele în perioada premierei spectacolului "Oklahoma!".</desc>
   </programme>
-  <programme start="20261201164500 +0000" stop="20261201182959 +0000" channel="HBO2.ro">
-    <title>Bulevardul giganților</title>
-    <desc>Un bărbat de 74 de ani, care ascunde un secret traumatizant, se împrietenește cu un adolescent izolat, într-o poveste emoționantă despre vindecarea multigenerațională.</desc>
+  <programme start="20261204023000 +0000" stop="20261204035959 +0000" channel="HBO.ro">
+    <title>Nobody: Erou de serviciu</title>
+    <desc>Un familist docil își dezvăluie încet-încet adevăratul caracter după ce casa sa este jefuită de doi hoți mărunți, ceea ce, din întâmplare, îl duce într-un război sângeros cu un șef mafiot rus.</desc>
   </programme>
-  <programme start="20261201183000 +0000" stop="20261201211959 +0000" channel="HBO2.ro">
-    <title>Batman</title>
-    <desc>După doi ani de supraveghere a străzilor orașului ca Batman, cel mai cunoscut personaj al universului DC este înfățișat într-o poveste complet diferită, care scoate la iveală secretele ascunse ale familiilor fondatoare ale orașului Gotham.</desc>
+  <programme start="20261204040000 +0000" stop="20261204054959 +0000" channel="HBO.ro">
+    <title>Școala de vară, 2001</title>
+    <desc>După zece ani în Vietnam, Kien se întoarce la taraba familiei din Cheb, dar găsește un tată distant, o mamă epuizată și un frate mai mic ostil—nu căldura la care visa, ci o casă devenită străină.</desc>
   </programme>
-  <programme start="20261201212000 +0000" stop="20261201225959 +0000" channel="HBO2.ro">
-    <title>Până în zori</title>
-    <desc>Bazat pe jocul video cu același titlu, Until Dawn spune povestea câtorva prieteni care petrec un weekend la o cabană de schi la aniversarea dispariției prietenilor lor, fără să realizeze, însă, că nu sunt singuri.</desc>
-  </programme>
-  <programme start="20261201230000 +0000" stop="20261202004959 +0000" channel="HBO2.ro">
-    <title>21 Jump Street - O adresă de pomină</title>
-    <desc>Schmidt (Jonah Hill) și Jenko (Channing Tatum) au devenit prieteni în timpul cursurilor de la Academia de Poliție. Deși nu sunt cei mai buni, ei au șansa să avanseze acum că sunt repartizați în unitatea sub acoperire a poliției din Jump Street.</desc>
-  </programme>
-  <programme start="20261202005000 +0000" stop="20261202023459 +0000" channel="HBO2.ro">
-    <title>Măria Ta</title>
-    <desc>O comedie fantastică despre un prinţ arogant şi puturos şi fratele lui mult mai demn şi întreprinzător. Când ursita celui de-al 2lea e răpită de un vrăjitor, iar de soarta ei depinde viitorul întregului regat magic, cei 2 fraţi trebuie să facă echipă</desc>
-  </programme>
-  <programme start="20261202023500 +0000" stop="20261202045959 +0000" channel="HBO2.ro">
-    <title>Batman - Începuturi</title>
-    <desc>Cum schimba un om lumea? Iata o intrebare care il urmareste pe Bruce Wayne (CHRISTIAN BALE) precum imaginea parintilor lui impuscati in fata lui pe strazile din Gotham intr-o noapte care i-a schimbat viata pentru totdeauna.</desc>
+  <programme start="20261204055000 +0000" stop="20261204080459 +0000" channel="HBO.ro">
+    <title>Furios și iute: Hobbs &amp; Shaw</title>
+    <desc>Când anarhistul Brixton (Elba) obține controlul asupra unei amenințări biologice, cei doi inamici declarați, Hobbs (Johnson) și Shaw (Statham), vor face echipă pentru a-l elimina pe singurul individ care poate fi mai periculos decât ei doi la un loc.</desc>
   </programme>
   <programme start="20261202050000 +0000" stop="20261202064459 +0000" channel="HBO2.ro">
     <title>Moartea unui comediant</title>
@@ -1724,94 +1623,79 @@
     <title>The Breadwinner</title>
     <desc>O super-mamă reușește o afacere în Shark Tank, schimbând rolurile cu soțul ei, care întreține familia. El se străduiește să se adapteze la rolul de tată casnic pentru cele trei fiice ale lor.</desc>
   </programme>
-  <programme start="20261201050000 +0000" stop="20261201064459 +0000" channel="HBO3.ro">
-    <title>Ia ghici, cine?</title>
-    <desc>Percy Jones se mandreste ca are intotdeauna dreptate, mai ales cand e vorba de binele familiei. Intr-o zi, fiica sa Theresa (Zoe Saldana) isi aduce prietenul, Simon Green (Ashton Kutcher) iar de aici incep problemele. Prietenul ei este... alb!</desc>
+  <programme start="20261203092500 +0000" stop="20261203112959 +0000" channel="HBO2.ro">
+    <title>Cascadorul</title>
+    <desc>Proaspăt accidentat după un eveniment care aproape că i-a pus capăt carierei, acest erou din clasa muncitoare trebuie să dea de urma unei vedete de cinema dispărute, să rezolve o conspirație și să încerce să-și recâștige iubirea vieții sale.</desc>
   </programme>
-  <programme start="20261201064500 +0000" stop="20261201084959 +0000" channel="HBO3.ro">
-    <title>Un milion de minute</title>
-    <desc>Vera și Wolf Küper sunt părinții Ninei și ai lui Simon. Lumea lor este zguduită de diagnosticul de tulburare motorie al Ninei, care îi amintește lui Wolf de dorința ei de a avea un milion de minute, doar pentru lucrurile cu adevărat frumoase.</desc>
+  <programme start="20261203113000 +0000" stop="20261203114959 +0000" channel="HBO2.ro">
+    <title>Teoria Big Bang</title>
+    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
+    <episode-num system="xmltv_ns">3.12.</episode-num>
   </programme>
-  <programme start="20261201085000 +0000" stop="20261201090959 +0000" channel="HBO3.ro">
-    <title>Prietenii tăi</title>
-    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
-    <episode-num system="xmltv_ns">6.18.</episode-num>
+  <programme start="20261203115000 +0000" stop="20261203120959 +0000" channel="HBO2.ro">
+    <title>Teoria Big Bang</title>
+    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
+    <episode-num system="xmltv_ns">3.13.</episode-num>
   </programme>
-  <programme start="20261201091000 +0000" stop="20261201093459 +0000" channel="HBO3.ro">
-    <title>Prietenii tăi</title>
-    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
-    <episode-num system="xmltv_ns">6.19.</episode-num>
+  <programme start="20261203121000 +0000" stop="20261203122959 +0000" channel="HBO2.ro">
+    <title>Teoria Big Bang</title>
+    <desc>O frumoasă şi tânără femeie le arată lui Leonard şi Sheldon, doi geniali fizicieni, cât de puţine ştiu despre viaţă</desc>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
   </programme>
-  <programme start="20261201093500 +0000" stop="20261201110459 +0000" channel="HBO3.ro">
-    <title>Bani pentru aur</title>
-    <desc>Încercând să-și salveze casa de la executare silită și să rămână abstinentă după moartea soțului ei, Grace se angajează la singura familie musulmană din micul ei oraș și este nevoită să se confrunte cu demonii care amenință să o tragă în abis.</desc>
+  <programme start="20261203123000 +0000" stop="20261203135959 +0000" channel="HBO2.ro">
+    <title>Durere profundă</title>
+    <desc>Verișorii David și Benji se reîntâlnesc pentru un tur prin Polonia, în cinstea bunicii lor iubite. Aventura ia o întorsătură ciudată când vechi tensiuni dintre cei doi reapar pe fundalul istoriei familiei lor.</desc>
   </programme>
-  <programme start="20261201110500 +0000" stop="20261201124459 +0000" channel="HBO3.ro">
-    <title>Secretul aurarului</title>
-    <desc>În 1999, un bijutier își revizitează orașul natal, trezindu-și amintirile iubirii sale de-o vară cu o croitoreasă, cu 25 de ani înainte. În ciuda diferenței de vârstă, el promite să rescrie povestea lor, dar se luptă să o găsească la întoarcere.</desc>
+  <programme start="20261203140000 +0000" stop="20261203160959 +0000" channel="HBO2.ro">
+    <title>Uimitorul Om-Păianjen</title>
+    <desc>Cu un nou interpret (britanicul Andrew Garfield), aventurile popularului supererou o iau de la început: îl vom vedea pe Peter din nou la liceu, chinuindu-se să-şi stăpănească super-puterile şi să-i ţină piept periculosului său oponent, Şopârla.</desc>
   </programme>
-  <programme start="20261201124500 +0000" stop="20261201141959 +0000" channel="HBO3.ro">
-    <title>DJ Ahmet</title>
-    <desc>Un băiat de 15 ani dintr-un sat izolat macedonean evadează în muzică, confruntând presiunea părinților, conservatorismul societății și dragostea interzisă pentru fata promisă altcuiva.</desc>
+  <programme start="20261203161000 +0000" stop="20261203182959 +0000" channel="HBO2.ro">
+    <title>Uimitorul Om-Păianjen 2</title>
+    <desc>La un an de la lupta sa cu Şopârla, Peter Parker are o viaţă plină pe care şi-o împarte între eliminarea infractorilor şi timpul acordat iubitei sale, Gwen. Peter nu a uitat de promisiunea făcută tatălui lui Gwen.</desc>
   </programme>
-  <programme start="20261201142000 +0000" stop="20261201154459 +0000" channel="HBO3.ro">
-    <title>Altered</title>
-    <desc>Într-un prezent alternativ, oamenii îmbunătățiți genetic domină lumea. Proscrișii Leon și Chloe luptă pentru dreptate împotriva politicienilor corupți care exploatează disparitatea genetică, riscând totul pentru a contesta sistemul opresiv.</desc>
+  <programme start="20261203183000 +0000" stop="20261203195959 +0000" channel="HBO2.ro">
+    <title>Playdate</title>
+    <desc>Brian tocmai a fost concediat de la locul de muncă. Devine un tată care stă acasă. Acceptă o invitație la joacă din partea unui alt tată care stă acasă și care se dovedește a fi o bombă cu ceas.</desc>
   </programme>
-  <programme start="20261201154500 +0000" stop="20261201181459 +0000" channel="HBO3.ro">
-    <title>Dune</title>
-    <desc>„Dune” spune povestea lui Paul Atreides, un tânăr strălucit și talentat, născut într-un mare destin, dincolo de înțelegerea sa, care trebuie să meargă pe cea mai periculoasă planetă din univers pentru a asigura viitorul familiei și poporului său.</desc>
+  <programme start="20261203200000 +0000" stop="20261203214459 +0000" channel="HBO2.ro">
+    <title>Seven Veils</title>
+    <desc>Jeanine, o importantă regizoare de teatru, are sarcina de a remonta cea mai faimoasă operă a fostului ei mentor, opera Salome, iar unele amintiri tulburătoare din trecut îi vor permite traumei sale reprimate să coloreze prezentul.</desc>
   </programme>
-  <programme start="20261201181500 +0000" stop="20261201183459 +0000" channel="HBO3.ro">
-    <title>Anturaj</title>
-    <episode-num system="xmltv_ns">2.18.</episode-num>
-  </programme>
-  <programme start="20261201183500 +0000" stop="20261201190459 +0000" channel="HBO3.ro">
-    <title>Anturaj</title>
-    <episode-num system="xmltv_ns">2.19.</episode-num>
-  </programme>
-  <programme start="20261201190500 +0000" stop="20261201195959 +0000" channel="HBO3.ro">
-    <title>Clanul Soprano</title>
-    <desc>Pentru Clanul Soprano elementele definitorii sunt: personajele cât se poate de credibile, umor de cea mai bună calitate și o poveste care reușește să ilustreze până la cel mai mic detaliu viața tumultoasă a șefului mafiei din New Jersey.</desc>
-    <episode-num system="xmltv_ns">2.3.</episode-num>
-  </programme>
-  <programme start="20261201200000 +0000" stop="20261201203459 +0000" channel="HBO3.ro">
+  <programme start="20261203214500 +0000" stop="20261203221959 +0000" channel="HBO2.ro">
     <title>Hacks</title>
     <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
     <episode-num system="xmltv_ns">4.8.</episode-num>
   </programme>
-  <programme start="20261201203500 +0000" stop="20261201211959 +0000" channel="HBO3.ro">
+  <programme start="20261203222000 +0000" stop="20261203230459 +0000" channel="HBO2.ro">
     <title>Hacks</title>
     <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
     <episode-num system="xmltv_ns">4.9.</episode-num>
   </programme>
-  <programme start="20261201212000 +0000" stop="20261201221459 +0000" channel="HBO3.ro">
+  <programme start="20261203230500 +0000" stop="20261203235959 +0000" channel="HBO2.ro">
     <title>Străina: Sânge din sângele meu</title>
     <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
     <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
-  <programme start="20261201221500 +0000" stop="20261202003959 +0000" channel="HBO3.ro">
-    <title>Fata dispărută</title>
-    <desc>La cea de-a cincea aniversare a căsătoriei cu Amy, viața lui Nick ia o întorsătură tragică. Amy dispare. Asaltat de presă, poliție și de socrii, Nick pare să afișeze un comportament ciudat, alimentat de minciuni și atitudini inadecvate.</desc>
+  <programme start="20261204000000 +0000" stop="20261204013959 +0000" channel="HBO2.ro">
+    <title>Clipește de două ori</title>
+    <desc>O tânără chelneriță din L.A., a pus ochii pe Slater King, antreprenor în domeniul tehnologiei. În timpul unei vacanțe pe insula privată a acestuia, încep să se întâmple lucruri ciudate. Femeia trebuie să descopere adevărul dacă vrea să scape cu viață</desc>
   </programme>
-  <programme start="20261202004000 +0000" stop="20261202011459 +0000" channel="HBO3.ro">
-    <title>Hacks</title>
-    <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
-    <episode-num system="xmltv_ns">4.8.</episode-num>
+  <programme start="20261204014000 +0000" stop="20261204021959 +0000" channel="HBO2.ro">
+    <title>Înarmat doar cu o cameră: Viața și moartea lui Brent Renaud</title>
+    <desc>Un portret intim al documentaristului Brent Renaud, primul jurnalist american ucis în razboiul din Ucraina.</desc>
   </programme>
-  <programme start="20261202011500 +0000" stop="20261202015959 +0000" channel="HBO3.ro">
-    <title>Hacks</title>
-    <desc>Deborah Vance, legendara comediană din Vegas, e în pericol să-și piardă spectacolul. Între timp, în L.A., tânăra scriitoare Ava e disperată după un loc de muncă. Managerul lor, Jimmy, le organizează o întâlnire, spre oroarea lor.</desc>
-    <episode-num system="xmltv_ns">4.9.</episode-num>
+  <programme start="20261204022000 +0000" stop="20261204045959 +0000" channel="HBO2.ro">
+    <title>Cavalerul negru: Legenda renaște</title>
+    <desc>Când Gordon dă de un complot al cărui scop este distrugerea oraşului prin mişcări iniţiate chiar în inima acestuia, Batman revine în acţiune. În aşteptarea lui se află Bane, un adversar a cărui misiune este de a distruge moştenirea lui Batman.</desc>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202025459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
+  <programme start="20261204050000 +0000" stop="20261204060959 +0000" channel="HBO2.ro">
+    <title>Olivia și cutremurul invizibil</title>
+    <desc>Olivia se mută într-un cartier nou și, ca să-și protejeze fratele mai mic de realitatea dură, transformă noul lor început într-un film imaginar.</desc>
   </programme>
-  <programme start="20261202025500 +0000" stop="20261202045959 +0000" channel="HBO3.ro">
-    <title>The Accountant: Cifre periculoase</title>
-    <desc>Povestea filmului, imaginată de Bill Dubuque, are în centru un contabil liniştit care e se transformă după încheierea programului într-un asasin letal.</desc>
+  <programme start="20261204061000 +0000" stop="20261204082459 +0000" channel="HBO2.ro">
+    <title>Uimitorul Om-Păianjen</title>
+    <desc>Cu un nou interpret (britanicul Andrew Garfield), aventurile popularului supererou o iau de la început: îl vom vedea pe Peter din nou la liceu, chinuindu-se să-şi stăpănească super-puterile şi să-i ţină piept periculosului său oponent, Şopârla.</desc>
   </programme>
   <programme start="20261202050000 +0000" stop="20261202072959 +0000" channel="HBO3.ro">
     <title>Dune</title>
@@ -1900,6 +1784,89 @@
   <programme start="20261203074000 +0000" stop="20261203091459 +0000" channel="HBO3.ro">
     <title>Băieții răi</title>
     <desc>Bazată pe seria de cărți best seller New York Times, animația The Bad Guys spune povestea unei echipe criminale de haiduci patrupezi care este pe cale să înfăptuiască cea mai provocatoare escrocherie de până acum - să devină cetățeni model.</desc>
+  </programme>
+  <programme start="20261203091500 +0000" stop="20261203093459 +0000" channel="HBO3.ro">
+    <title>Prietenii tăi</title>
+    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
+    <episode-num system="xmltv_ns">6.22.</episode-num>
+  </programme>
+  <programme start="20261203093500 +0000" stop="20261203095959 +0000" channel="HBO3.ro">
+    <title>Prietenii tăi</title>
+    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
+    <episode-num system="xmltv_ns">6.23.</episode-num>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203115459 +0000" channel="HBO3.ro">
+    <title>Rețeaua de socializare</title>
+    <desc>Facebook are sute de milioane de utilizatori, dar aici nu s-a ajuns uşor. David Fincher ecranizează un scenariu scris de Andrew Sorkin, despre fondatorii uneia dintre cele mai celebre reţele de socializare. Povestea a început în 2003.</desc>
+  </programme>
+  <programme start="20261203115500 +0000" stop="20261203121959 +0000" channel="HBO3.ro">
+    <title>Pe platourile de filmare</title>
+    <sub-title>Pe platourile de filmare - XXIII, Ep. 45</sub-title>
+    <desc>Interviuri cu actori importanți din industrie și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă cu încasări spectaculoase în box office. În fiecare săptămână, urmărind “Pe platourile de filmare”, aveți șansa de a ajunge în culisele celor mai importante producții de la Hollywood. Cu acest prilej, aveți șansa unor interviuri extraordinare cu actorii filmului și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă despre care toată lumea vorbește.</desc>
+    <episode-num system="xmltv_ns">22.44.</episode-num>
+  </programme>
+  <programme start="20261203122000 +0000" stop="20261203143459 +0000" channel="HBO3.ro">
+    <title>Agent provoKkKator</title>
+    <desc>Ron Stallworth (John David Washington), primul detectiv afro-american din departamentul de poliție din Colorado Springs, își asumă o misiune extrem de periculoasă: să se infiltreze într-o grupare Ku Klux Klan, pentru a o demasca.</desc>
+  </programme>
+  <programme start="20261203143500 +0000" stop="20261203162959 +0000" channel="HBO3.ro">
+    <title>Pasagerii</title>
+    <desc>În timpul unei călătorii obişnuite prin spaţiu, către o nouă galaxie, doi pasageri, aflaţi într-o stare indusă de somn, se trezesc cu 90 de ani mai devreme decât trebuia, atunci când nava lor se defectează.</desc>
+  </programme>
+  <programme start="20261203163000 +0000" stop="20261203171959 +0000" channel="HBO3.ro">
+    <title>Ostatic american</title>
+    <desc>Fred Heckman, un îndrăgit reporter de radio din Indianapolis, se trezește în mijlocul unei situații de viață și de moarte atunci când răpitorul Tony Kiritsis cere să fie intervievat în cadrul popularului său program de știri radio.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261203172000 +0000" stop="20261203181459 +0000" channel="HBO3.ro">
+    <title>Epoca de Aur</title>
+    <desc>Serialul urmărește conflictele din jurul familiei Russell, o familie proaspăt îmbogățită, și a vecinilor lor cu o avere acumulată în generații, familia van Rhijn, din înalta societate a New York-ului anilor 1880.</desc>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+  </programme>
+  <programme start="20261203181500 +0000" stop="20261203183959 +0000" channel="HBO3.ro">
+    <title>Anturaj</title>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
+  </programme>
+  <programme start="20261203184000 +0000" stop="20261203190959 +0000" channel="HBO3.ro">
+    <title>Anturaj</title>
+    <episode-num system="xmltv_ns">3.3.</episode-num>
+  </programme>
+  <programme start="20261203191000 +0000" stop="20261203195959 +0000" channel="HBO3.ro">
+    <title>Clanul Soprano</title>
+    <desc>Pentru Clanul Soprano elementele definitorii sunt: personajele cât se poate de credibile, umor de cea mai bună calitate și o poveste care reușește să ilustreze până la cel mai mic detaliu viața tumultoasă a șefului mafiei din New Jersey.</desc>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203202959 +0000" channel="HBO3.ro">
+    <title>Oobah: Escrocherii pentru un viitor mai bun</title>
+    <sub-title>Oobah: Escrocherii pentru un viitor mai bun - Ep. 2: Vin</sub-title>
+    <desc>Oobah încearcă să dea peste cap industria vinului, recreând un vin afumat imposibil de băut și vânzându-l drept produs premium, cu 500 de dolari.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261203203000 +0000" stop="20261203222459 +0000" channel="HBO3.ro">
+    <title>Babygirl</title>
+    <desc>Aflată la vârful unei companii în poziția de CEO, o femeie de afaceri extrem de influentă își riscă viața de familie și cariera atunci când începe o aventură plină de senzualitate cu un intern mult mai tânăr decât ea.</desc>
+  </programme>
+  <programme start="20261203222500 +0000" stop="20261204000459 +0000" channel="HBO3.ro">
+    <title>Birth/Rebirth</title>
+    <desc>O tehniciană de la morgă readuce la viață o fetiță, dar pentru a o menține în viață are nevoie de materiale de la femei insarcinate. Când mama copilei află, cele două fac un pact care le duce pe un drum periculos, fără întoarcere.</desc>
+  </programme>
+  <programme start="20261204000500 +0000" stop="20261204023959 +0000" channel="HBO3.ro">
+    <title>Agentul secret</title>
+    <desc>Brazilia, '77. Marcelo vine în Recife pentru a-și regăsi fiul, dar descoperă un oraș în care carnavalul ascunde violență, paranoia și umbrele dictaturii. Între dorința de a-și salva familia și realitatea crudă, ajunge prins într-un joc periculos.</desc>
+  </programme>
+  <programme start="20261204024000 +0000" stop="20261204030959 +0000" channel="HBO3.ro">
+    <title>Oobah: Escrocherii pentru un viitor mai bun</title>
+    <sub-title>Oobah: Escrocherii pentru un viitor mai bun - Ep. 2: Vin</sub-title>
+    <desc>Oobah încearcă să dea peste cap industria vinului, recreând un vin afumat imposibil de băut și vânzându-l drept produs premium, cu 500 de dolari.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261204031000 +0000" stop="20261204045959 +0000" channel="HBO3.ro">
+    <title>Baby Driver: Calc-o şi fugi!</title>
+    <desc>Ce iese când un puști tăcut, cu un trecut traumatizant și un prezent incert, își tratează rănile vechi cu muzică și cai-putere? Drifturi spectaculoase, situații amuzante și pericole extreme – toate, în ritmul nelipsitelor căști.</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204071459 +0000" channel="HBO3.ro">
+    <title>Agent provoKkKator</title>
+    <desc>Ron Stallworth (John David Washington), primul detectiv afro-american din departamentul de poliție din Colorado Springs, își asumă o misiune extrem de periculoasă: să se infiltreze într-o grupare Ku Klux Klan, pentru a o demasca.</desc>
   </programme>
   <programme start="20261130233905 +0000" stop="20261201013646 +0000" channel="KabelEins.de">
     <title>Meine Frau, ihre Schwiegereltern und ich</title>
@@ -3903,53 +3870,6 @@
     <title>My Hero Academia</title>
     <desc>S6 E11 — Dabi danceNach dem Kampf zwischen Shigaraki und Izuku wittern Shoto und seine Verbündeten ihre Chance, den geschwächten Gegner zu bezwingen. Doch das Auftauchen von Gigantomachia und Dabi, der ein Geheimnis aus seiner Vergangenheit offenbart, ändert alles.</desc>
   </programme>
-  <programme start="20261201050000 +0000" stop="20261201082959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261201083000 +0000" stop="20261201115959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261201120000 +0000" stop="20261201155959 +0000" channel="ProTV.ro">
-    <title>Zi de bine, România!</title>
-  </programme>
-  <programme start="20261201160000 +0000" stop="20261201165959 +0000" channel="ProTV.ro">
-    <title>Batem palma?</title>
-    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
-  </programme>
-  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261201183000 +0000" stop="20261201212959 +0000" channel="ProTV.ro">
-    <title>Masterchef</title>
-    <desc>Ti-e foame de succes? Prinde gustul competitiei!"MasterChef" este cel mai spectaculos show de cooking din intreaga lume si un format international de succes, care face deliciul telespectatorilor si schimba vietile participantilor.</desc>
-  </programme>
-  <programme start="20261201213000 +0000" stop="20261201234459 +0000" channel="ProTV.ro">
-    <title>Jaful secolului</title>
-    <desc>Natalia și Ginel părăsesc micul lor sat românesc de la Dunăre pentru a lucra în străinătate, într-un mare oraș flamand. Într-o seară, agresată de un localnic, Natalia îi cere ajutorul lui Iță, un prieten de acasă devenit infractor.</desc>
-  </programme>
-  <programme start="20261201234500 +0000" stop="20261202011459 +0000" channel="ProTV.ro">
-    <title>Ramon</title>
-    <desc>La prima vedere, Ramon e un om simplu a cărui unică și mare pasiune este viticultura. Viața lui e dată peste cap atunci când, printr-o serie neașteptată de împrejurări, întâlnește cea mai frumoasă femeie din lume de care se îndrăgostește fulgerător.</desc>
-  </programme>
-  <programme start="20261202011500 +0000" stop="20261202021459 +0000" channel="ProTV.ro">
-    <title>Lecţii de viaţă</title>
-    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
-  </programme>
-  <programme start="20261202021500 +0000" stop="20261202025959 +0000" channel="ProTV.ro">
-    <title>România, te iubesc!</title>
-    <desc>Jurnaliștii din echipa „România, te iubesc!” aduc în fața publicului larg anchete, reportaje și investigații amănunțite despre situațiile cu care se confruntă România în prezent. Emisiunea a reușit astfel să scoată la suprafață probleme ascunse pentru care s-au cerut soluții la autoritățile competente și a contribuit la înființarea instituțiilor salvatoare de vieți.</desc>
-  </programme>
-  <programme start="20261202030000 +0000" stop="20261202035959 +0000" channel="ProTV.ro">
-    <title>Batem palma?</title>
-    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
-  </programme>
-  <programme start="20261202040000 +0000" stop="20261202045959 +0000" channel="ProTV.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
   <programme start="20261202050000 +0000" stop="20261202082959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
@@ -4017,58 +3937,71 @@
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261201050000 +0000" stop="20261201082959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261203083000 +0000" stop="20261203105959 +0000" channel="ProTV.ro">
+    <title>Vorbeşte lumea</title>
+    <desc>Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală.</desc>
+  </programme>
+  <programme start="20261203110000 +0000" stop="20261203115959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261201083000 +0000" stop="20261201115959 +0000" channel="ProTVInternational.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  <programme start="20261203120000 +0000" stop="20261203125959 +0000" channel="ProTV.ro">
+    <title>Dinastia dragostei</title>
+    <desc>Timur, un mecanic copleșit de datorii, se vede implicat în secretele familiei Karsli și preia în mod neașteptat rolul moștenitorului Zafer Karsli, schimbând pentru totdeauna viețile tuturor.</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201155959 +0000" channel="ProTVInternational.ro">
-    <title>Zi de bine, România!</title>
+  <programme start="20261203130000 +0000" stop="20261203135959 +0000" channel="ProTV.ro">
+    <title>Fata din vis</title>
+    <desc>Viața lui Eșref Tek, unul dintre cei mai influenți membri ai organizației criminale „Orfanii”, este dominată de o singură obsesie: găsirea fetei de care s-a îndrăgostit în adolescență și pe care a numit-o, în imaginația sa, Rüya - „Vis”.</desc>
   </programme>
-  <programme start="20261201160000 +0000" stop="20261201165959 +0000" channel="ProTVInternational.ro">
-    <title>Ce spun românii</title>
-    <desc>Emisiune de tip concurs, inspirată după formatul american de succes "Family Feud", în care două echipe se luptă în șase runde de întrebări, pentru marele premiu.</desc>
-  </programme>
-  <programme start="20261201170000 +0000" stop="20261201182959 +0000" channel="ProTVInternational.ro">
-    <title>Ştirile Pro Tv</title>
-    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
-  </programme>
-  <programme start="20261201183000 +0000" stop="20261201194459 +0000" channel="ProTVInternational.ro">
-    <title>Inimă de țigan</title>
-  </programme>
-  <programme start="20261201194500 +0000" stop="20261201202959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261203140000 +0000" stop="20261203145959 +0000" channel="ProTV.ro">
     <title>Lecţii de viaţă</title>
     <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
   </programme>
-  <programme start="20261201203000 +0000" stop="20261201205959 +0000" channel="ProTVInternational.ro">
-    <title>La bloc</title>
-    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
-  </programme>
-  <programme start="20261201210000 +0000" stop="20261201212959 +0000" channel="ProTVInternational.ro">
-    <title>Teleshopping</title>
-  </programme>
-  <programme start="20261201213000 +0000" stop="20261202002959 +0000" channel="ProTVInternational.ro">
-    <title>Zi de bine, România!</title>
-  </programme>
-  <programme start="20261202003000 +0000" stop="20261202012959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261203150000 +0000" stop="20261203155959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261202013000 +0000" stop="20261202024459 +0000" channel="ProTVInternational.ro">
-    <title>Inimă de țigan</title>
+  <programme start="20261203160000 +0000" stop="20261203165959 +0000" channel="ProTV.ro">
+    <title>Batem palma?</title>
+    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
   </programme>
-  <programme start="20261202024500 +0000" stop="20261202031459 +0000" channel="ProTVInternational.ro">
-    <title>La bloc</title>
-    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
+  <programme start="20261203170000 +0000" stop="20261203182959 +0000" channel="ProTV.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
-  <programme start="20261202031500 +0000" stop="20261202035959 +0000" channel="ProTVInternational.ro">
-    <title>Lecţii de viaţă</title>
-    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  <programme start="20261203183000 +0000" stop="20261203192959 +0000" channel="ProTV.ro">
+    <title>Las fierbinți</title>
+    <desc>Acțiunea se petrece în satul Fierbinți. Viceprimarul Vasile vrea să îi ia locul actualului primar și se bazează pe sprijinul cârciumarului Bobiță și al prietenului acestuia, Giani, șmecherașul tipic de provincie.</desc>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202045959 +0000" channel="ProTVInternational.ro">
+  <programme start="20261203193000 +0000" stop="20261203214459 +0000" channel="ProTV.ro">
+    <title>Ucide-i cu sânge rece</title>
+    <desc>Nels Coxman este pus la grea încercare în momentul în care fiul său este găsit mort în circumstanțe misterioase. Răzbunarea devine principala lui preocupare și rând pe rând își face dreptate singur executându-i pe cei pe care îi consideră vinovați.</desc>
+  </programme>
+  <programme start="20261203214500 +0000" stop="20261203221459 +0000" channel="ProTV.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203221500 +0000" stop="20261204002959 +0000" channel="ProTV.ro">
+    <title>Legea e lege</title>
+    <desc>Sam este desemnat sa escorteze un criminal foarte periculos la o inchisoare de maxima securitate, in Misssouri. In acelasi avion se afla si Mark Sheridan (Wesley Snipes) care este acuzat de FBI pentru doua crime, desi el sustine ca este nevinovat.</desc>
+  </programme>
+  <programme start="20261204003000 +0000" stop="20261204005959 +0000" channel="ProTV.ro">
+    <title>I Like IT</title>
+    <desc>Emisiunea I like IT îți aduce cele mai noi informații din domeniul tehnologiei și al internetului. Evenimentele din online, gadgeturi inovatoare, social media, aplicații, toate aceste subiecte vor fi abordate în edițiile I like IT.</desc>
+  </programme>
+  <programme start="20261204010000 +0000" stop="20261204025959 +0000" channel="ProTV.ro">
+    <title>Vorbeşte lumea</title>
+    <desc>Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală.</desc>
+  </programme>
+  <programme start="20261204030000 +0000" stop="20261204035959 +0000" channel="ProTV.ro">
+    <title>Batem palma?</title>
+    <desc>PRO TV prezintă un format care testează norocul și intuiția concurenților. Emisiunea Batem Palma? îl are ca prezentator pe îndrăgitul om de televiziune, Cosmin Seleși. Scopul fiecărei ediții este ca un concurent să plece acasă cu o sumă cât mai mare, deschizând pe parcurs 24 de cutii misterioase existente în joc. Sumele variază și în funcție de prestația concurentului pe parcusul showului. Un alt element surpriză este banca. Parcursul unui concurent se încheie în momentul în care acesta alege să bată palma și acceptă una dintre ofertele băncii.</desc>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204045959 +0000" channel="ProTV.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204082959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
@@ -4157,6 +4090,92 @@
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
   <programme start="20261203050000 +0000" stop="20261203082959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203083000 +0000" stop="20261203105959 +0000" channel="ProTVInternational.ro">
+    <title>Vorbeşte lumea</title>
+    <desc>Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală.</desc>
+  </programme>
+  <programme start="20261203110000 +0000" stop="20261203115959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203121459 +0000" channel="ProTVInternational.ro">
+    <title>Teleshopping</title>
+  </programme>
+  <programme start="20261203121500 +0000" stop="20261203125959 +0000" channel="ProTVInternational.ro">
+    <title>Ce spun românii</title>
+    <desc>Emisiune de tip concurs, inspirată după formatul american de succes "Family Feud", în care două echipe se luptă în șase runde de întrebări, pentru marele premiu.</desc>
+  </programme>
+  <programme start="20261203130000 +0000" stop="20261203135959 +0000" channel="ProTVInternational.ro">
+    <title>Apropo Tv</title>
+    <desc>Voie bună. În limita stocului disponibil.</desc>
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203145959 +0000" channel="ProTVInternational.ro">
+    <title>Lecţii de viaţă</title>
+    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  </programme>
+  <programme start="20261203150000 +0000" stop="20261203155959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203165959 +0000" channel="ProTVInternational.ro">
+    <title>Ce spun românii</title>
+    <desc>Emisiune de tip concurs, inspirată după formatul american de succes "Family Feud", în care două echipe se luptă în șase runde de întrebări, pentru marele premiu.</desc>
+  </programme>
+  <programme start="20261203170000 +0000" stop="20261203182959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203183000 +0000" stop="20261203192959 +0000" channel="ProTVInternational.ro">
+    <title>Las fierbinți</title>
+    <desc>Acțiunea se petrece în satul Fierbinți. Viceprimarul Vasile vrea să îi ia locul actualului primar și se bazează pe sprijinul cârciumarului Bobiță și al prietenului acestuia, Giani, șmecherașul tipic de provincie.</desc>
+  </programme>
+  <programme start="20261203193000 +0000" stop="20261203201459 +0000" channel="ProTVInternational.ro">
+    <title>Lecţii de viaţă</title>
+    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  </programme>
+  <programme start="20261203201500 +0000" stop="20261203211459 +0000" channel="ProTVInternational.ro">
+    <title>La bloc</title>
+    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
+  </programme>
+  <programme start="20261203211500 +0000" stop="20261203214459 +0000" channel="ProTVInternational.ro">
+    <title>Teleshopping</title>
+  </programme>
+  <programme start="20261203214500 +0000" stop="20261203221459 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261203221500 +0000" stop="20261203235959 +0000" channel="ProTVInternational.ro">
+    <title>Vorbeşte lumea</title>
+    <desc>Emisiunea abordează într-un ton vesel și optimist subiecte precum modă, frumusețe, sănătate, cooking sau parenting. Fiecare emisiune aduce în platou invitați din lumea mondenă, vedete și celebrități, artiști, dar și personalități publice și din sfera medicală sau culturală.</desc>
+  </programme>
+  <programme start="20261204000000 +0000" stop="20261204005959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261204010000 +0000" stop="20261204015959 +0000" channel="ProTVInternational.ro">
+    <title>Las fierbinți</title>
+    <desc>Acțiunea se petrece în satul Fierbinți. Viceprimarul Vasile vrea să îi ia locul actualului primar și se bazează pe sprijinul cârciumarului Bobiță și al prietenului acestuia, Giani, șmecherașul tipic de provincie.</desc>
+  </programme>
+  <programme start="20261204020000 +0000" stop="20261204022959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261204023000 +0000" stop="20261204031459 +0000" channel="ProTVInternational.ro">
+    <title>La bloc</title>
+    <desc>De-a lungul celor 16 ani de căsnicie, Suzi şi Nelu adunaseră ceva bănuţi şi îşi doreau o viaţă nouă într-o locuinţă nouă. Aşa că, împreună cu fiica lor, aceştia se mută într-un nou apartament, recomandat de prietenul lui Nelu, Costel Jurcă.</desc>
+  </programme>
+  <programme start="20261204031500 +0000" stop="20261204035959 +0000" channel="ProTVInternational.ro">
+    <title>Lecţii de viaţă</title>
+    <desc>O emisiune care prezintă diverse situații inspirate din viața reală a familiilor, în care se va pune accent pe povești de iubire, dorință, lăcomie, minciună sau violență. Fiecare episod va ilustra probleme și întâmplări des întâlnite în viața cotidiană. Acest program este o ficțiune.</desc>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204045959 +0000" channel="ProTVInternational.ro">
+    <title>Ştirile Pro Tv</title>
+    <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204082959 +0000" channel="ProTVInternational.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
   </programme>
