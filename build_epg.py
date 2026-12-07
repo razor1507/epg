@@ -13,7 +13,9 @@ OUTPUT = "epg.xml"
 WANT = {
     # Germania
     "ComedyCentral.de", "ProSiebenMAXX.de", "ProSieben.de", "SAT1.de", "KabelEins.de",
-    "RTLZWEI.de", "VOX.de", "SAT1GOLD.de", "sixx.de", "KabelEinsDoku.de",
+    "RTLZWEI.de", "VOX.de", "SAT1GOLD.de", "sixx.de", "KabelEinsDoku.de","RTL.de","VOXup.de"
+
+
     # Romania
     "Antena1.ro", "ProTV.ro", "ProTVInternational.ro", "ProTVNews.ro",
     "Digi4K.ro", "Eurosport4K.ro", "HBO.ro", "HBO2.ro", "HBO3.ro"
