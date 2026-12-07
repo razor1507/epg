@@ -1,9 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tv generator-info-name="custom merge of Open-EPG">
-  <channel id="Antena1.ro">
-    <display-name>Antena 1.ro</display-name>
-    <icon src="https://images.open-epg.com/18984.png" />
-  </channel>
   <channel id="ComedyCentral.de">
     <display-name>Comedy Central.de</display-name>
     <icon src="https://images.open-epg.com/x245.png" />
@@ -56,6 +52,10 @@
     <display-name>Pro TV News.ro</display-name>
     <icon src="https://images.open-epg.com/18904.png" />
   </channel>
+  <channel id="RTL.de">
+    <display-name>RTL.de</display-name>
+    <icon src="https://images.open-epg.com/8038.png" />
+  </channel>
   <channel id="RTLZWEI.de">
     <display-name>RTLZWEI.de</display-name>
     <icon src="https://images.open-epg.com/8040.png" />
@@ -76,102 +76,6 @@
     <display-name>sixx.de</display-name>
     <icon src="https://images.open-epg.com/x475.png" />
   </channel>
-  <programme start="20261207060000 +0000" stop="20261207095959 +0000" channel="Antena1.ro">
-    <title>Neatza cu Răzvan şi Dani</title>
-    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
-  </programme>
-  <programme start="20261207100000 +0000" stop="20261207115959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207135959 +0000" channel="Antena1.ro">
-    <title>Mireasa – Regatul inimii</title>
-  </programme>
-  <programme start="20261207140000 +0000" stop="20261207145959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207165959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207182959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261207183000 +0000" stop="20261207215959 +0000" channel="Antena1.ro">
-    <title>Chefi la cuțite</title>
-    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
-  </programme>
-  <programme start="20261207220000 +0000" stop="20261207224459 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261207224500 +0000" stop="20261208011459 +0000" channel="Antena1.ro">
-    <title>Temptation Island - Insula iubirii – Reuniuni</title>
-  </programme>
-  <programme start="20261208011500 +0000" stop="20261208014459 +0000" channel="Antena1.ro">
-    <title>În puii mei</title>
-    <desc>Savuros, spumos, puţin înţepător, dar mereu sănătos, umorul "În puii mei!" este de neegalat aşa cum sunt şi actorii care fac posibil acest show, scenele pe care le creează sau chiar situaţiile comice pe care însăşi realitatea de zi cu zi le oferă.</desc>
-  </programme>
-  <programme start="20261208014500 +0000" stop="20261208032959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261208033000 +0000" stop="20261208055959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261208060000 +0000" stop="20261208095959 +0000" channel="Antena1.ro">
-    <title>Neatza cu Răzvan şi Dani</title>
-    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
-  </programme>
-  <programme start="20261208100000 +0000" stop="20261208115959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261208120000 +0000" stop="20261208135959 +0000" channel="Antena1.ro">
-    <title>Mireasa – Regatul inimii</title>
-  </programme>
-  <programme start="20261208140000 +0000" stop="20261208145959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261208150000 +0000" stop="20261208165959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261208170000 +0000" stop="20261208182959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261208183000 +0000" stop="20261208215959 +0000" channel="Antena1.ro">
-    <title>Chefi la cuțite</title>
-    <desc>Trei chefi de top, aflați în competiție pentru a găsi următoarea generație de talente desăvârșite în domeniul culinar, jurizează cele mai gustoase și originale rețete, în timp ce își ascut cuțitele pentru o confruntare culinară de-a dreptul savuroasă.</desc>
-  </programme>
-  <programme start="20261208220000 +0000" stop="20261208224459 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261208224500 +0000" stop="20261209011459 +0000" channel="Antena1.ro">
-    <title>Temptation Island - Insula iubirii – Reuniuni</title>
-  </programme>
-  <programme start="20261209011500 +0000" stop="20261209014459 +0000" channel="Antena1.ro">
-    <title>În puii mei</title>
-    <desc>Savuros, spumos, puţin înţepător, dar mereu sănătos, umorul "În puii mei!" este de neegalat aşa cum sunt şi actorii care fac posibil acest show, scenele pe care le creează sau chiar situaţiile comice pe care însăşi realitatea de zi cu zi le oferă.</desc>
-  </programme>
-  <programme start="20261209014500 +0000" stop="20261209032959 +0000" channel="Antena1.ro">
-    <title>Furnicuțele</title>
-    <desc>Formatul o va avea la cârmă pe una dintre cele mai cunoscute realizatoare din țară, Denise Rifai și pe două personaje extrem de curioase, pline de veselie și stare de bine – furnicuțele Scamă și Blană! Cele două vor deveni vocea oamenilor de acasă, adresând întrebări pe care, cu siguranță, cei care vor urmări le au, dar pe care nu au ocazia să le adreseze. Vor fi invitați din domenii diverse, de la politică la muzică, de la actorie la specialiști din domeniul media, de la antreprenori la creatori de conținut sau de la sportivi la comedianți. Toți vor avea parte de surprize la fiecare pas: fie că este vorba despre întrebări din carieră, fie că în platou vor apărea oameni din viața lor, fie că vor fi supuși unor provocări pline de umor... și stare de bine!</desc>
-  </programme>
-  <programme start="20261209033000 +0000" stop="20261209055959 +0000" channel="Antena1.ro">
-    <title>Observator</title>
-    <desc>Ştiri, reportaje, anchete, informaţii utile şi de ultimă oră. Fii observator!</desc>
-  </programme>
-  <programme start="20261209060000 +0000" stop="20261209095959 +0000" channel="Antena1.ro">
-    <title>Neatza cu Răzvan şi Dani</title>
-    <desc>Emisiunea în care te pui la curent cu cele mai interesante și de actualitate subiecte ale dimineții. Meteo, rețete, ultimele piese muzicale sau ultimele sfaturi practice, ai totul pentru a-ți începe ziua cu zâmbetul pe buze.</desc>
-  </programme>
   <programme start="20261206235348 +0000" stop="20261207001927 +0000" channel="ComedyCentral.de">
     <title>Rick and Morty</title>
     <sub-title>Versauter Feind</sub-title>
@@ -3608,6 +3512,254 @@
   <programme start="20261209050000 +0000" stop="20261209082959 +0000" channel="ProTVInternational.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261206233500 +0000" channel="RTL.de">
+    <title>RTL Nachtjournal</title>
+    <desc>RTL Nachtjournal Nachrichtenmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261206233500 +0000" stop="20261207001500 +0000" channel="RTL.de">
+    <title>Alltagskämpfer – So tickt Deutschland!</title>
+    <desc>Alltagskämpfer – So tickt Deutschland! Die Saisonmacher – Grenzenloser Trubel an Strand und Piste, Dokumentationsreihe, D 2026</desc>
+  </programme>
+  <programme start="20261207001500 +0000" stop="20261207004500 +0000" channel="RTL.de">
+    <title>Besser! So?</title>
+    <desc>Besser! So? Wie hart ist die Sterneküche wirklich?, Reportagereihe, D 2026</desc>
+  </programme>
+  <programme start="20261207004500 +0000" stop="20261207011000 +0000" channel="RTL.de">
+    <title>Besser! So?</title>
+    <desc>Besser! So? Kann man noch reisen wie früher?, Reportagereihe, D 2026</desc>
+  </programme>
+  <programme start="20261207011000 +0000" stop="20261207042500 +0000" channel="RTL.de">
+    <title>American Football: NFL</title>
+    <desc>American Football: NFL Week 13: Monday Night: Seattle Seahawks – Dallas Cowboys, American Football, 2026</desc>
+  </programme>
+  <programme start="20261207042500 +0000" stop="20261207050000 +0000" channel="RTL.de">
+    <title>Der Blaulicht Report – Einzeleinsätze</title>
+    <desc>Der Blaulicht Report – Einzeleinsätze Mutter findet Drogen hinter Bilderrahmen, Dokusoap, D</desc>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207080000 +0000" channel="RTL.de">
+    <title>Deutschland am Morgen</title>
+    <desc>Deutschland am Morgen Nachrichtenmagazin, D</desc>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="RTL.de">
+    <title>Gute Zeiten, schlechte Zeiten</title>
+    <desc>Gute Zeiten, schlechte Zeiten Verzweiflungstat, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Jugendgericht</title>
+    <desc>Ulrich Wetzel – Das Jugendgericht Griff sympathischer Einserschüler krawallige Seniorin hinterrücks an?, Gerichtssoap, D 2026</desc>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207100000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Strafgericht</title>
+    <desc>Ulrich Wetzel – Das Strafgericht Hat überarbeitete Schichtarbeiterin ihrer Nachbarin Hörschaden zugefügt?, Gerichtssoap, D</desc>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Setzte Feuerwehrmann Wohnung seiner Ex-Freundin in Brand, um sie zurückzugewinnen?, Gerichtssoap, D 2025</desc>
+  </programme>
+  <programme start="20261207110000 +0000" stop="20261207140000 +0000" channel="RTL.de">
+    <title>Punkt 12 – Das RTL-Mittagsjournal</title>
+    <desc>Punkt 12 – Das RTL-Mittagsjournal Magazin, D 2026</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207145500 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Tod im Bauwagen – Hat skrupellose Bauleiterin ihren Geliebten ermordet?, Gerichtssoap, D 2025</desc>
+  </programme>
+  <programme start="20261207145500 +0000" stop="20261207160000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Strafgericht</title>
+    <desc>Ulrich Wetzel – Das Strafgericht Kampf um Carlotta! Hat Vater seine Tochter entführt?, Gerichtssoap, D</desc>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Jugendgericht</title>
+    <desc>Ulrich Wetzel – Das Jugendgericht Blumenladen leidet unter diebischer Elster, Gerichtssoap, D 2023</desc>
+  </programme>
+  <programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="RTL.de">
+    <title>Unter uns</title>
+    <desc>Unter uns Rachefeldzug!, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="RTL.de">
+    <title>Explosiv – Das Magazin</title>
+    <desc>Explosiv – Das Magazin Boulevardmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261207173000 +0000" stop="20261207174500 +0000" channel="RTL.de">
+    <title>Exclusiv – Das Starmagazin</title>
+    <desc>Exclusiv – Das Starmagazin Boulevardmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261207174500 +0000" stop="20261207180500 +0000" channel="RTL.de">
+    <title>RTL Aktuell</title>
+    <desc>RTL Aktuell Nachrichten, D 2026</desc>
+  </programme>
+  <programme start="20261207180500 +0000" stop="20261207184000 +0000" channel="RTL.de">
+    <title>Alles was zählt</title>
+    <desc>Alles was zählt Reichenbachs Rachebündnis, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261207184000 +0000" stop="20261207191500 +0000" channel="RTL.de">
+    <title>Gute Zeiten, schlechte Zeiten</title>
+    <desc>Gute Zeiten, schlechte Zeiten Vollendete Tatsachen, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261207191500 +0000" stop="20261207213000 +0000" channel="RTL.de">
+    <title>Bauer sucht Frau</title>
+    <desc>Bauer sucht Frau Kuppelsoap, D</desc>
+  </programme>
+  <programme start="20261207213000 +0000" stop="20261207222500 +0000" channel="RTL.de">
+    <title>Ralf, der Bauernreporter</title>
+    <desc>Ralf, der Bauernreporter Dokusoap, D 2026</desc>
+  </programme>
+  <programme start="20261207222500 +0000" stop="20261207230000 +0000" channel="RTL.de">
+    <title>SPIEGEL TV</title>
+    <desc>SPIEGEL TV Magazin, D</desc>
+  </programme>
+  <programme start="20261207230000 +0000" stop="20261207232500 +0000" channel="RTL.de">
+    <title>RTL Nachtjournal</title>
+    <desc>RTL Nachtjournal Nachrichtenmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261207232500 +0000" stop="20261207234500 +0000" channel="RTL.de">
+    <title>RTL Nachtjournal Spezial</title>
+    <desc>RTL Nachtjournal Spezial Interview, D</desc>
+  </programme>
+  <programme start="20261207234500 +0000" stop="20261208003500 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Kinder des Zorns, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261208003500 +0000" stop="20261208012000 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Killer-Date, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261208012000 +0000" stop="20261208020500 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Abgründe, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261208020500 +0000" stop="20261208025500 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Vermisst, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261208025500 +0000" stop="20261208033500 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Der Wolfsmann, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261208033500 +0000" stop="20261208043000 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Späte Rache, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261208043000 +0000" stop="20261208044000 +0000" channel="RTL.de">
+    <title>Der Blaulicht Report – Einzeleinsätze</title>
+    <desc>Der Blaulicht Report – Einzeleinsätze Kinder wischen Autoscheiben, Dokusoap, D</desc>
+  </programme>
+  <programme start="20261208044000 +0000" stop="20261208050000 +0000" channel="RTL.de">
+    <title>Der Blaulicht Report – Einzeleinsätze</title>
+    <desc>Der Blaulicht Report – Einzeleinsätze Angehörige prügeln sich auf Friedhof, Dokusoap, D</desc>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208080000 +0000" channel="RTL.de">
+    <title>Deutschland am Morgen</title>
+    <desc>Deutschland am Morgen Nachrichtenmagazin, D</desc>
+  </programme>
+  <programme start="20261208080000 +0000" stop="20261208083000 +0000" channel="RTL.de">
+    <title>Gute Zeiten, schlechte Zeiten</title>
+    <desc>Gute Zeiten, schlechte Zeiten Vollendete Tatsachen, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Jugendgericht</title>
+    <desc>Ulrich Wetzel – Das Jugendgericht Beautyverrückte Stiefmutter hat schweres Erbe, Gerichtssoap, D 2023</desc>
+  </programme>
+  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Strafgericht</title>
+    <desc>Ulrich Wetzel – Das Strafgericht Rentnerin verlor durch Steinwurf in ihr Wohnzimmer ein Auge, Gerichtssoap, D</desc>
+  </programme>
+  <programme start="20261208100000 +0000" stop="20261208110000 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Freier Fall aus 1000 Metern – Wer wollte umschwärmten Fallschirmspringer tot sehen?, Gerichtssoap, D 2025</desc>
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208140000 +0000" channel="RTL.de">
+    <title>Punkt 12 – Das RTL-Mittagsjournal</title>
+    <desc>Punkt 12 – Das RTL-Mittagsjournal Magazin, D 2026</desc>
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208145500 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Geiselnahme gibt Rätsel auf, Gerichtssoap, D 2023</desc>
+  </programme>
+  <programme start="20261208145500 +0000" stop="20261208160000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Strafgericht</title>
+    <desc>Ulrich Wetzel – Das Strafgericht Hausmeister soll Schüler im Affenkostüm vor Schule angebunden haben, Gerichtssoap, D</desc>
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208163000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Jugendgericht</title>
+    <desc>Ulrich Wetzel – Das Jugendgericht Jugendliche greift Pflegemutter ihres Babys an, Gerichtssoap, D 2023</desc>
+  </programme>
+  <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="RTL.de">
+    <title>Unter uns</title>
+    <desc>Unter uns Hochzeit in Gefahr, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208173000 +0000" channel="RTL.de">
+    <title>Explosiv – Das Magazin</title>
+    <desc>Explosiv – Das Magazin Boulevardmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261208173000 +0000" stop="20261208174500 +0000" channel="RTL.de">
+    <title>Exclusiv – Das Starmagazin</title>
+    <desc>Exclusiv – Das Starmagazin Boulevardmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261208174500 +0000" stop="20261208180500 +0000" channel="RTL.de">
+    <title>RTL Aktuell</title>
+    <desc>RTL Aktuell Nachrichten, D 2026</desc>
+  </programme>
+  <programme start="20261208180500 +0000" stop="20261208184000 +0000" channel="RTL.de">
+    <title>Alles was zählt</title>
+    <desc>Alles was zählt Halt dich raus!, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261208184000 +0000" stop="20261208191500 +0000" channel="RTL.de">
+    <title>Gute Zeiten, schlechte Zeiten</title>
+    <desc>Gute Zeiten, schlechte Zeiten Verhärtete Fronten, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261208191500 +0000" stop="20261208213000 +0000" channel="RTL.de">
+    <title>Bauer sucht Frau</title>
+    <desc>Bauer sucht Frau Kuppelsoap, D</desc>
+  </programme>
+  <programme start="20261208213000 +0000" stop="20261208230000 +0000" channel="RTL.de">
+    <title>Extra</title>
+    <desc>Extra Extra – Das RTL Magazin, Reportagemagazin, D 2026</desc>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261208232500 +0000" channel="RTL.de">
+    <title>RTL Nachtjournal</title>
+    <desc>RTL Nachtjournal Nachrichtenmagazin, D 2026</desc>
+  </programme>
+  <programme start="20261208232500 +0000" stop="20261208234500 +0000" channel="RTL.de">
+    <title>RTL Nachtjournal Spezial</title>
+    <desc>RTL Nachtjournal Spezial Interview, D</desc>
+  </programme>
+  <programme start="20261208234500 +0000" stop="20261209003500 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Verstrahlt, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261209003500 +0000" stop="20261209012000 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Henkersmahlzeit, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261209012000 +0000" stop="20261209020500 +0000" channel="RTL.de">
+    <title>CSI: Miami</title>
+    <desc>CSI: Miami Bomben-Alarm, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261209020500 +0000" stop="20261209025000 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Der letzte Vorhang, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261209025000 +0000" stop="20261209033500 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Hass verjährt nie, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261209033500 +0000" stop="20261209042000 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Das kalte Grauen, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261209042000 +0000" stop="20261209050000 +0000" channel="RTL.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Der letzte Vorhang, Krimiserie, USA 2006</desc>
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209080000 +0000" channel="RTL.de">
+    <title>Deutschland am Morgen</title>
+    <desc>Deutschland am Morgen Nachrichtenmagazin, D</desc>
+  </programme>
+  <programme start="20261209080000 +0000" stop="20261209083000 +0000" channel="RTL.de">
+    <title>Gute Zeiten, schlechte Zeiten</title>
+    <desc>Gute Zeiten, schlechte Zeiten Verhärtete Fronten, Daily Soap, D 2026</desc>
   </programme>
   <programme start="20261206233500 +0000" stop="20261207012500 +0000" channel="RTLZWEI.de">
     <title>Die etwas anderen Cops</title>
