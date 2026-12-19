@@ -20,10 +20,6 @@
     <display-name>HBO 2.ro</display-name>
     <icon src="https://images.open-epg.com/5456.png" />
   </channel>
-  <channel id="HBO3.ro">
-    <display-name>HBO 3.ro</display-name>
-    <icon src="https://images.open-epg.com/5457.png" />
-  </channel>
   <channel id="KabelEins.de">
     <display-name>Kabel Eins.de</display-name>
     <icon src="https://images.open-epg.com/x318.png" />
@@ -31,6 +27,10 @@
   <channel id="KabelEinsDoku.de">
     <display-name>Kabel Eins Doku.de</display-name>
     <icon src="https://images.open-epg.com/x326.png" />
+  </channel>
+  <channel id="MeTVToons.us">
+    <display-name>MeTV Toons.us</display-name>
+    <icon src="https://images.open-epg.com/9411846.png" />
   </channel>
   <channel id="ProSieben.de">
     <display-name>ProSieben.de</display-name>
@@ -1448,231 +1448,6 @@
     <title>Peștele cel mare</title>
     <desc>Un tanar încearcă să afle mai multe despre tatăl său, rememorând poveștile despre viața acestuia. Astfel, din istorii și fabulații, fiul începe să descopere marile calități și marile defecte ale părintelui său, care își trăiește ultimele zile.</desc>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261218063459 +0000" channel="HBO3.ro">
-    <title>Austenland</title>
-    <desc>Dintotdeauna, Jane a iubit cărţile lui Jane Austen, iar visul ei a fost să ajungă în somptuosul Austeland, un parc tematic inspirat de romanele autoarei. După ani de economii, ajunge în sfârşit acolo şi e gata să profite cât mai mult de experienţă.</desc>
-  </programme>
-  <programme start="20261218063500 +0000" stop="20261218082959 +0000" channel="HBO3.ro">
-    <title>Fără hituri</title>
-    <desc>Cântărețul Daniel a ajuns la fundul prăpastiei. După o tentativă eșuată de sinucidere, fostul cântăreț cu un singur hit de succes se trezește internat într-un spital de psihiatrie.</desc>
-  </programme>
-  <programme start="20261218083000 +0000" stop="20261218084959 +0000" channel="HBO3.ro">
-    <title>Prietenii tăi</title>
-    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
-    <episode-num system="xmltv_ns">7.20.</episode-num>
-  </programme>
-  <programme start="20261218085000 +0000" stop="20261218091459 +0000" channel="HBO3.ro">
-    <title>Prietenii tăi</title>
-    <desc>Mai au nevoie de prezentare?! Ei sunt "Prietenii tăi”: Rachel, Monica, Phoebe, Joey, Chandler şi Ross. Şase prieteni care se luptă să supravieţuiască pe cont propriu în lumea dură a Manhatten-ului</desc>
-    <episode-num system="xmltv_ns">7.21.</episode-num>
-  </programme>
-  <programme start="20261218091500 +0000" stop="20261218093959 +0000" channel="HBO3.ro">
-    <title>Pe platourile de filmare</title>
-    <sub-title>Pe platourile de filmare - XXIII, Ep. 47</sub-title>
-    <desc>Interviuri cu actori importanți din industrie și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă cu încasări spectaculoase în box office. În fiecare săptămână, urmărind “Pe platourile de filmare”, aveți șansa de a ajunge în culisele celor mai importante producții de la Hollywood. Cu acest prilej, aveți șansa unor interviuri extraordinare cu actorii filmului și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă despre care toată lumea vorbește.</desc>
-    <episode-num system="xmltv_ns">22.46.</episode-num>
-  </programme>
-  <programme start="20261218094000 +0000" stop="20261218113459 +0000" channel="HBO3.ro">
-    <title>Bun-venit în Marwen!</title>
-    <desc>Victimă a unui atac brutal, Mark Hogancamp (Steve Carell) găsește un mijloc terapeutic neobișnuit în dificilul lui proces de recuperare.</desc>
-  </programme>
-  <programme start="20261218113500 +0000" stop="20261218130959 +0000" channel="HBO3.ro">
-    <title>Magnifica Eleanor</title>
-    <desc>Devastată în urma unei pierderi, Eleanor Morgenstein, în vârstă de 94 de ani, încă ascuțită și foarte năzdrăvană, începe să spună o poveste care capătă o viață proprie periculoasă.</desc>
-  </programme>
-  <programme start="20261218131000 +0000" stop="20261218152459 +0000" channel="HBO3.ro">
-    <title>Furios și iute: Hobbs &amp; Shaw</title>
-    <desc>Când anarhistul Brixton (Elba) obține controlul asupra unei amenințări biologice, cei doi inamici declarați, Hobbs (Johnson) și Shaw (Statham), vor face echipă pentru a-l elimina pe singurul individ care poate fi mai periculos decât ei doi la un loc.</desc>
-  </programme>
-  <programme start="20261218152500 +0000" stop="20261218155459 +0000" channel="HBO3.ro">
-    <title>Oobah: Escrocherii pentru un viitor mai bun</title>
-    <sub-title>Oobah: Escrocherii pentru un viitor mai bun - Ep. 4: Muzică</sub-title>
-    <desc>Oobah speră să creeze un cântec viral și face echipă cu un compozitor, creând o vedetă pop falsă care să se infiltreze în industria muzicală.</desc>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261218155500 +0000" stop="20261218180459 +0000" channel="HBO3.ro">
-    <title>Agent provoKkKator</title>
-    <desc>Ron Stallworth (John David Washington), primul detectiv afro-american din departamentul de poliție din Colorado Springs, își asumă o misiune extrem de periculoasă: să se infiltreze într-o grupare Ku Klux Klan, pentru a o demasca.</desc>
-  </programme>
-  <programme start="20261218180500 +0000" stop="20261218182959 +0000" channel="HBO3.ro">
-    <title>Anturaj</title>
-    <episode-num system="xmltv_ns">5.0.</episode-num>
-  </programme>
-  <programme start="20261218183000 +0000" stop="20261218185959 +0000" channel="HBO3.ro">
-    <title>Anturaj</title>
-    <episode-num system="xmltv_ns">5.1.</episode-num>
-  </programme>
-  <programme start="20261218190000 +0000" stop="20261218195959 +0000" channel="HBO3.ro">
-    <title>Clanul Soprano</title>
-    <desc>Pentru Clanul Soprano elementele definitorii sunt: personajele cât se poate de credibile, umor de cea mai bună calitate și o poveste care reușește să ilustreze până la cel mai mic detaliu viața tumultoasă a șefului mafiei din New Jersey.</desc>
-    <episode-num system="xmltv_ns">3.3.</episode-num>
-  </programme>
-  <programme start="20261218200000 +0000" stop="20261218203959 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-  </programme>
-  <programme start="20261218204000 +0000" stop="20261218212459 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261218212500 +0000" stop="20261218220459 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-  </programme>
-  <programme start="20261218220500 +0000" stop="20261218224459 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-  </programme>
-  <programme start="20261218224500 +0000" stop="20261218231959 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
-  </programme>
-  <programme start="20261218232000 +0000" stop="20261218235959 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219002459 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
-  </programme>
-  <programme start="20261219002500 +0000" stop="20261219012459 +0000" channel="HBO3.ro">
-    <title>Peacemaker</title>
-    <desc>Aceasta este povestea lui Peacemaker - acel supererou care s-a dedicat păcii într-atât de mult încât va folosi orice armă îi pică în mână pentru a o vedea instalată în lume.</desc>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-  </programme>
-  <programme start="20261219012500 +0000" stop="20261219025459 +0000" channel="HBO3.ro">
-    <title>Fără zgomot!</title>
-    <desc>O familie cu doi copii duce o existență izolată, în liniște deplină, de teama că o amenințare nevăzută care atacă la cel mai mic sunet îi va nimici.</desc>
-  </programme>
-  <programme start="20261219025500 +0000" stop="20261219042959 +0000" channel="HBO3.ro">
-    <title>Fără zgomot 2</title>
-    <desc>După evenimentele nefericite de acasă, cei rămași din familia Abbot trebuie să înfrunte acum terorile din lumea exterioară în timp ce-și continuă lupta pentru supraviețuire având grijă să nu scoată niciun zgomot.</desc>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219045959 +0000" channel="HBO3.ro">
-    <title>Pe platourile de filmare</title>
-    <sub-title>Pe platourile de filmare - XXIII, Ep. 44</sub-title>
-    <desc>Interviuri cu actori importanți din industrie și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă cu încasări spectaculoase în box office. În fiecare săptămână, urmărind “Pe platourile de filmare”, aveți șansa de a ajunge în culisele celor mai importante producții de la Hollywood. Cu acest prilej, aveți șansa unor interviuri extraordinare cu actorii filmului și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă despre care toată lumea vorbește.</desc>
-    <episode-num system="xmltv_ns">22.43.</episode-num>
-  </programme>
-  <programme start="20261219050000 +0000" stop="20261219064959 +0000" channel="HBO3.ro">
-    <title>Familia Munster</title>
-    <desc>Filmul spune povestea întunecată și romantică a unei familii de monștri blânzi și buni, care se mută din Transilvania în suburbiile americane.</desc>
-  </programme>
-  <programme start="20261219065000 +0000" stop="20261219082459 +0000" channel="HBO3.ro">
-    <title>Pinguinii domnului Popper</title>
-    <desc>Povestea unui pictor care visează să exploreze Antarctica şi care devine fără voia lui proprietarul a 6 pinguini. După ce-i dresează pentru varii numere “acrobatice” şi coregrafice, pictorul porneşte într-un turneu.</desc>
-  </programme>
-  <programme start="20261219082500 +0000" stop="20261219083959 +0000" channel="HBO3.ro">
-    <title>Fantoma Lordului Farquaad</title>
-    <desc>Shrek, Fiona și Donkey se îndreaptă spre hotelul unde Shrek și Fiona o să-și petreacă luna de miere, când se întâlnesc cu fantoma lordului Farquaad. Acesta își trimite asasinul, pe Thelonious, să i-o aducă pe prințesa Fiona, ca să o forțeze să devină regina lumii fantomelor.</desc>
-  </programme>
-  <programme start="20261219084000 +0000" stop="20261219090459 +0000" channel="HBO3.ro">
-    <title>Divorț</title>
-    <desc>Sarah Jessica Parker o interpretează pe Frances, o femeie care dorește să-și reevalueze viața și căsnicia. Ea descoperă că nu este atât de ușor pe cât credea să o ia de la început.</desc>
-    <episode-num system="xmltv_ns">2.2.</episode-num>
-  </programme>
-  <programme start="20261219090500 +0000" stop="20261219093459 +0000" channel="HBO3.ro">
-    <title>Divorț</title>
-    <desc>Sarah Jessica Parker o interpretează pe Frances, o femeie care dorește să-și reevalueze viața și căsnicia. Ea descoperă că nu este atât de ușor pe cât credea să o ia de la început.</desc>
-    <episode-num system="xmltv_ns">2.3.</episode-num>
-  </programme>
-  <programme start="20261219093500 +0000" stop="20261219111959 +0000" channel="HBO3.ro">
-    <title>Agenții de rezervă</title>
-    <desc>Doi detectivi din New York sunt repartizaţi în departamentul de contabilitate, deci privaţi de „acţiune". Allen e fericit, nu la fel Terry. Când se va ivi ocazia ca ei să arate de ce sunt în stare, lucrurile iau o întorsătură neașteptată.</desc>
-  </programme>
-  <programme start="20261219112000 +0000" stop="20261219114459 +0000" channel="HBO3.ro">
-    <title>Pe platourile de filmare</title>
-    <sub-title>Pe platourile de filmare - XXIII, Ep. 46</sub-title>
-    <desc>Interviuri cu actori importanți din industrie și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă cu încasări spectaculoase în box office. În fiecare săptămână, urmărind “Pe platourile de filmare”, aveți șansa de a ajunge în culisele celor mai importante producții de la Hollywood. Cu acest prilej, aveți șansa unor interviuri extraordinare cu actorii filmului și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă despre care toată lumea vorbește.</desc>
-    <episode-num system="xmltv_ns">22.45.</episode-num>
-  </programme>
-  <programme start="20261219114500 +0000" stop="20261219131959 +0000" channel="HBO3.ro">
-    <title>Sufletul ideal</title>
-    <desc>Elsa, în vârstă de 40 de ani, și-a pierdut speranța în dragoste. Darul ei neobișnuit de a-i vedea și de a vorbi cu morții o izolează de ceilalți. Apoi îl întâlnește pe Oscar, un bărbat fermecător care îi reînvie credința în posibilități.</desc>
-  </programme>
-  <programme start="20261219132000 +0000" stop="20261219151959 +0000" channel="HBO3.ro">
-    <title>Jane Eyre</title>
-    <desc>Jane Eyre se refugiază la Casa Thornfield, unde se angajează ca guvernatoare pentru bogatul Edward Rochester. Izolata şi impunătoarea locuinţă a domnului Rochester, la un loc cu răceala acestuia, pun la grea încercare rezistenţa tinerei.</desc>
-  </programme>
-  <programme start="20261219152000 +0000" stop="20261219170459 +0000" channel="HBO3.ro">
-    <title>Monstrul tău</title>
-    <desc>După ce viața ei o ia pe arătură, actrița timidă Laura Franco (Melissa Barrera) începe să-și recapete glasul atunci când întâlnește un monstru înfricoșător - dar fermecător în felul lui - care trăiește în dulapul ei.</desc>
-  </programme>
-  <programme start="20261219170500 +0000" stop="20261219185959 +0000" channel="HBO3.ro">
-    <title>Neexplorat</title>
-    <desc>Un hoț descurcăreț, Nathan Drake (Tom Holland) este recrutat de către versatul vânător de comori Victor „Sully” Sullivan (Mark Wahlberg) pentru a recupera o avere pierdută cândva acum 500 de ani de către exploratorul Fernando Magellan.</desc>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219195959 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.0.</episode-num>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219204959 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.1.</episode-num>
-  </programme>
-  <programme start="20261219205000 +0000" stop="20261219214459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-  </programme>
-  <programme start="20261219214500 +0000" stop="20261219224459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.3.</episode-num>
-  </programme>
-  <programme start="20261219224500 +0000" stop="20261219233959 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.4.</episode-num>
-  </programme>
-  <programme start="20261219234000 +0000" stop="20261220003459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-  </programme>
-  <programme start="20261220003500 +0000" stop="20261220012959 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
-  </programme>
-  <programme start="20261220013000 +0000" stop="20261220022459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-  </programme>
-  <programme start="20261220022500 +0000" stop="20261220032459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.8.</episode-num>
-  </programme>
-  <programme start="20261220032500 +0000" stop="20261220043459 +0000" channel="HBO3.ro">
-    <title>Străina: Sânge din sângele meu</title>
-    <desc>Acest prequel la seria Outlander se concentrează pe viața și ritualul de curtare dintre cei ce aveau să devină părinții lui Jamie Fraser: Brian Fraser și Ellen Mackenzie, precum și părinții lui Claire Beauchamp, Henry Beauchamp și Julia Moriston.</desc>
-    <episode-num system="xmltv_ns">1.9.</episode-num>
-  </programme>
-  <programme start="20261220043500 +0000" stop="20261220045959 +0000" channel="HBO3.ro">
-    <title>Pe platourile de filmare</title>
-    <sub-title>Pe platourile de filmare - XXIII, Ep. 45</sub-title>
-    <desc>Interviuri cu actori importanți din industrie și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă cu încasări spectaculoase în box office. În fiecare săptămână, urmărind “Pe platourile de filmare”, aveți șansa de a ajunge în culisele celor mai importante producții de la Hollywood. Cu acest prilej, aveți șansa unor interviuri extraordinare cu actorii filmului și cu cei implicați în realizarea propriu-zisă a ceea ce fusese cândva un simplu proiect, iar acum a devenit o peliculă despre care toată lumea vorbește.</desc>
-    <episode-num system="xmltv_ns">22.44.</episode-num>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220061959 +0000" channel="HBO3.ro">
-    <title>Păpușa</title>
-    <desc>După ce a suferit o dezamăgire în dragoste, un vânzător de gazon sintetic trăiește alături de o păpușă în mărime naturală. Când o angajată temporară se alătură companiei sale, păpușa prinde viață, declanșând o serie de evenimente suprarealiste...</desc>
-  </programme>
-  <programme start="20261220062000 +0000" stop="20261220080959 +0000" channel="HBO3.ro">
-    <title>Ochiul lui Oscar</title>
-    <desc>Povestea îl are în centrul atenției pe Oscar, un băiat de nouă ani care nu vorbește și care se străduiește să se integreze. Cand îl întâlnește pe Eric, un proprietar de atelier de reparații, cei doi devin prieteni...</desc>
-  </programme>
   <programme start="20261217231519 +0000" stop="20261218005857 +0000" channel="KabelEins.de">
     <title>Morlock Motors - Big Deals im Westerwald</title>
     <sub-title>Zweiter Anlauf über die Alpen: Hält der</sub-title>
@@ -2350,6 +2125,390 @@
   <programme start="20261220082500 +0000" stop="20261220090500 +0000" channel="KabelEinsDoku.de">
     <title>Expedition Unknown – Mythen auf der Spur</title>
     <desc>Expedition Unknown – Mythen auf der Spur Der verschollene Atlantik-Flieger, Dokureihe, USA 2022</desc>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="MeTVToons.us">
+    <title>Cartoon All-Stars</title>
+    <desc>The biggest names in classic cartoons get the animation spotlight in these best-of collections.</desc>
+  </programme>
+  <programme start="20261218040000 +0000" stop="20261218050000 +0000" channel="MeTVToons.us">
+    <title>Toon in With Me</title>
+    <desc>Bill strives to work every seasonal holiday job he can, from tree salesman to bell ringer.</desc>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="MeTVToons.us">
+    <title>Wait Till Your Father Gets Home</title>
+    <desc>Harry tangles with the guru of a hippie commune when Alice announces she is joining the commune.</desc>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="MeTVToons.us">
+    <title>Taz-Mania</title>
+    <desc>Taz creates a blob monster with his new chemistry set; Taz and Dingo attempt to climb a mountain.</desc>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218063000 +0000" channel="MeTVToons.us">
+    <title>Speed Racer</title>
+    <desc>Speed helps foil an assassination in a small European country.</desc>
+  </programme>
+  <programme start="20261218063000 +0000" stop="20261218070000 +0000" channel="MeTVToons.us">
+    <title>Marine Boy</title>
+    <desc>Twinkle Fin the dolphin accidentally takes a miniature bomb that Squid Ink wants for himself.</desc>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="MeTVToons.us">
+    <title>Super Friends: The Legendary Super Powers Show</title>
+    <desc>Darkseid's crew makes a play for a hunk of gold kryptonite, hoping to expose Superman.</desc>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="MeTVToons.us">
+    <title>Super Friends: The Legendary Super Powers Show</title>
+    <desc>A science experiment goes awry; Superman is turned into a child.</desc>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="MeTVToons.us">
+    <title>SilverHawks</title>
+    <desc>Quicksilver and Hotwing try to sneak into the mob stronghold to arrest the boss.</desc>
+  </programme>
+  <programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="MeTVToons.us">
+    <title>Challenge of the GoBots</title>
+    <desc>The Renegades try to take over GoBotron by replacing the Guardian leaders with robotic ringers.</desc>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="MeTVToons.us">
+    <title>The Centurions</title>
+    <desc>The Centurions</desc>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="MeTVToons.us">
+    <title>The Super Mario Bros. Super Show!</title>
+    <desc>Mario, Luigi and Toad try to rescue the princess with a Koopa-shaped Trojan horse.</desc>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218103000 +0000" channel="MeTVToons.us">
+    <title>The Mask</title>
+    <desc>When Walter tries to get the Mask, it splits in half.</desc>
+  </programme>
+  <programme start="20261218103000 +0000" stop="20261218110000 +0000" channel="MeTVToons.us">
+    <title>Police Academy: The Animated Series</title>
+    <desc>The further adventures of the Police Academy gang.</desc>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="MeTVToons.us">
+    <title>Captain Planet and the Planeteers</title>
+    <desc>Linka visits her cousin Boris, however, Boris' actions cut the joy of the visit short.</desc>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="MeTVToons.us">
+    <title>Beetlejuice</title>
+    <desc>Beetlejuice's brother visits.</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218123000 +0000" channel="MeTVToons.us">
+    <title>The Real Ghostbusters</title>
+    <desc>When an ectoplasmic entity escapes containment unit it turns Slimer into a monster when he sleeps.</desc>
+  </programme>
+  <programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>Robotic cop Rex-1 helps the Turtles and April defeat a robot army.</desc>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="MeTVToons.us">
+    <title>Sonic the Hedgehog</title>
+    <desc>Sonic is lured into a trap when a frustrated Robotnik announces a race.</desc>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="MeTVToons.us">
+    <title>The Underdog Show</title>
+    <desc>Underdog is overcome by the Mighty Magnet Men; he and Polly Purebred are held prisoner.</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="MeTVToons.us">
+    <title>These Are the Days</title>
+    <desc>These Are the Days</desc>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="MeTVToons.us">
+    <title>These Are the Days</title>
+    <desc>These Are the Days</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="MeTVToons.us">
+    <title>House of Hanna-Barbera</title>
+    <desc>Back-to-back classic cartoons from the legendary Hanna-Barbera animation studios.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="MeTVToons.us">
+    <title>Popeye and Pals</title>
+    <desc>Popeye, Bluto, Olive Oyl and all his seafaring friends star in these original theatrical cartoons.</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="MeTVToons.us">
+    <title>The Woody Woodpecker and Casper Hour</title>
+    <desc>Cartoon shorts from the worlds of Woody Woodpecker and Casper the Friendly Ghost.</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="MeTVToons.us">
+    <title>The All-New Super Friends Hour</title>
+    <desc>Lesson in brotherhood; The world is endangered by a shrinking machine.</desc>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>A galactic outlaw named Shreeka is after the power ring that Krang took from her.</desc>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="MeTVToons.us">
+    <title>Heathcliff</title>
+    <desc>A trip to the Catenkoman exhibit gives Heathcliff the perfect place to celebrate Sonja's birthday.</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="MeTVToons.us">
+    <title>The Scooby-Doo Show</title>
+    <desc>While at a botanical garden, the gang discovers a strange creature that roams around the place.</desc>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="MeTVToons.us">
+    <title>Quick Draw McGraw</title>
+    <desc>El Kabong fights the Terrible Tabasco; a potion makes Daddy float; the detectives enter a car race.</desc>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="MeTVToons.us">
+    <title>The Jetsons</title>
+    <desc>Rosie the Robot pines for her deactivated boyfriend.</desc>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="MeTVToons.us">
+    <title>The Flintstones</title>
+    <desc>Leaving his job at the quarry, Fred becomes a school bus driver.</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="MeTVToons.us">
+    <title>The Tom and Jerry Show</title>
+    <desc>Tom, Jerry, Droopy Dog and many other classic MGM theatrical cartoon stars.</desc>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219030000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="MeTVToons.us">
+    <title>Cartoon All-Stars</title>
+    <desc>The biggest names in classic cartoons get the animation spotlight in these best-of collections.</desc>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="MeTVToons.us">
+    <title>Toon in With Me</title>
+    <desc>Bill tries his hand at holiday hacks.</desc>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="MeTVToons.us">
+    <title>Wait Till Your Father Gets Home</title>
+    <desc>Harry's theory is ruined when Chet becomes an overnight rock group manager.</desc>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="MeTVToons.us">
+    <title>Taz-Mania</title>
+    <desc>Taz's TV show is interrupted by a storm; Taz volunteers to get the autograph of a famous wrestler.</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="MeTVToons.us">
+    <title>Speed Racer</title>
+    <desc>Speed tries to defeat a coup in Avalonia, led by the vice president and a crime lord.</desc>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="MeTVToons.us">
+    <title>Marine Boy</title>
+    <desc>Scientists kidnap Professor Fumble to learn the formulas for the Ocean Patrol's many weapons.</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="MeTVToons.us">
+    <title>Super Friends: The Legendary Super Powers Show</title>
+    <desc>The Toyman creates dolls to control the Super Friends.</desc>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="MeTVToons.us">
+    <title>Super Friends: The Legendary Super Powers Show</title>
+    <desc>Brainiac creates a village of zombies; the Super Friends battle an intergalactic villain.</desc>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="MeTVToons.us">
+    <title>SilverHawks</title>
+    <desc>The alien mob boss seeks revenge on those who jailed him.</desc>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="MeTVToons.us">
+    <title>Challenge of the GoBots</title>
+    <desc>The Guardians launch an all-out effort to find and destroy Rogue-Star.</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="MeTVToons.us">
+    <title>The Centurions</title>
+    <desc>The Centurions</desc>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="MeTVToons.us">
+    <title>The Super Mario Bros. Super Show!</title>
+    <desc>Mario is bitten by a venomous snake.</desc>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="MeTVToons.us">
+    <title>The Mask</title>
+    <desc>An evil scientist sends Stanley back in time to the Salem witch trials.</desc>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="MeTVToons.us">
+    <title>Police Academy: The Animated Series</title>
+    <desc>The further adventures of the Police Academy gang.</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="MeTVToons.us">
+    <title>ALF: The Animated Series</title>
+    <desc>Gordon must go to driving school when his driver's license is revoked.</desc>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="MeTVToons.us">
+    <title>ALF Tales</title>
+    <desc>ALF and his friends portray an amusing fight against injustice in a jazzed-up Robin Hood.</desc>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="MeTVToons.us">
+    <title>Yo, Yogi!</title>
+    <desc>When Dastardly tries to help Mr. Jinks bully two cheese thieves, Yogi intervenes.</desc>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="MeTVToons.us">
+    <title>Yo, Yogi!</title>
+    <desc>Roxey tries to sabotage a contest to win a day with performer Magilla Ice, but Cindy wins instead.</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="MeTVToons.us">
+    <title>Captain Planet and the Planeteers</title>
+    <desc>Sly steals an untested microbe designed to render landfills obsolete.</desc>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="MeTVToons.us">
+    <title>Captain Planet and the Planeteers</title>
+    <desc>Looten Plunder schemes to steal the world's forests; he schemes to monopolize clean air.</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="MeTVToons.us">
+    <title>Histeria!</title>
+    <desc>It is off to Europe to witness the Renaissance and a scrap at the chapel.</desc>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="MeTVToons.us">
+    <title>Histeria!</title>
+    <desc>The episode takes a look at random moments in history through the eyes of Big Fat Baby.</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="MeTVToons.us">
+    <title>The New Scooby-Doo Movies</title>
+    <desc>Don Adams runs an exterminator service for celebrity homes.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="MeTVToons.us">
+    <title>Josie and the Pussycats in Outer Space</title>
+    <desc>Josie and the gang are tricked into becoming slaves.</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="MeTVToons.us">
+    <title>Pebbles And Bamm-Bamm</title>
+    <desc>Pebbles takes over a little league team when Fred loses his voice.</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="MeTVToons.us">
+    <title>Top Cat</title>
+    <desc>Top Cat pretends to be a penniless cat so he can appear on a television show.</desc>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="MeTVToons.us">
+    <title>Hong Kong Phooey</title>
+    <desc>The villainous Rotten Rhymer plans to steal the nation's book collection.</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="MeTVToons.us">
+    <title>Jonny Quest</title>
+    <desc>Foreign agents hijack Dr Quest's new Underwater Probe, taking Race, Jonny and Bandit prisoner.</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>Vernon's nephew, Foster, helps the Turtles prevent the Earth from crashing into the sun.</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="MeTVToons.us">
+    <title>The All-New Super Friends Hour</title>
+    <desc>Sculpin plans to transform the world into a giant icebox; a dangerous prank by thoughtless people.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="MeTVToons.us">
+    <title>Legion of Super Heroes</title>
+    <desc>Chameleon Boy, as Persuader, manages to infiltrate Imperiex's ranks.</desc>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="MeTVToons.us">
+    <title>The New Space Ghost and Herculoids Show</title>
+    <desc>The Toy Maker miniaturizes the planet on which the twins are vacationing, then threatens to destroy it in Microworld. The Herculoids combat a Firebird which is hampering efforts to stop a lava flow in The Firebird. Space Ghost enlists Electra's help when Uglor sets out to conquer the Milky Way in Planet Of The Space Monkeys.</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="MeTVToons.us">
+    <title>The Tom and Jerry Show</title>
+    <desc>Tom, Jerry, Droopy Dog and many other classic MGM theatrical cartoon stars.</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="MeTVToons.us">
+    <title>The Woody Woodpecker Show</title>
+    <desc>A collection of cartoon shorts, that span from 1934 to 1972, featuring the Woody Woodpecker.</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="MeTVToons.us">
+    <title>Scooby-Doo, Where Are You!</title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="MeTVToons.us">
+    <title>The New Scooby-Doo Mysteries</title>
+    <desc>The group decide to investigate the strange appearance of a ghost.</desc>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="MeTVToons.us">
+    <title>The New Scooby-Doo Mysteries</title>
+    <desc>The gang investigate a toy thief; the gang travels to a remote research camp that was sabotaged.</desc>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="MeTVToons.us">
+    <title>A Pup Named Scooby-Doo</title>
+    <desc>A monstrous creature ruins the gang's weekend at a snowy mountain resort.</desc>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="MeTVToons.us">
+    <title>Cartoon All-Stars</title>
+    <desc>The biggest names in classic cartoons get the animation spotlight in these best-of collections.</desc>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="MeTVToons.us">
+    <title>Star Trek: The Animated Series</title>
+    <desc>Space con artist Harry Mudd returns, selling a fake love potion.</desc>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="MeTVToons.us">
+    <title>Duck Dodgers</title>
+    <desc>The Martian Queen kidnaps Cadet in an all-out attempt to exact revenge on Dodgers.</desc>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="MeTVToons.us">
+    <title>2 Stupid Dogs</title>
+    <desc>The dogs go look for a bathroom.</desc>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="MeTVToons.us">
+    <title>Freakazoid</title>
+    <desc>Freak foils a plot to steal nuclear weapons using robotic cars; Huntsman goes in search of crime.</desc>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="MeTVToons.us">
+    <title>The Mask</title>
+    <desc>Businessman Colonel Clarkson plans to use the Edge Games to dump illegal radioactive material.</desc>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="MeTVToons.us">
+    <title>Beetlejuice</title>
+    <desc>Germs Pondscum frames Beetlejuice.</desc>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="MeTVToons.us">
+    <title>The Real Ghostbusters</title>
+    <desc>A vicious phantom escapes when the Ghostbusters release Marshmallow Man to do a commercial.</desc>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="MeTVToons.us">
+    <title>SilverHawks</title>
+    <desc>The mob boss gains new powers.</desc>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="MeTVToons.us">
+    <title>Pac-Man</title>
+    <desc>A Packiatrist convinces Pac-Man that he has chompitis; Pac-Baby's friendship causes trouble.</desc>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="MeTVToons.us">
+    <title>Plastic Man</title>
+    <desc>Count Graffiti plans to get revenge; Plastic Man must save Earth.</desc>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="MeTVToons.us">
+    <title>Challenge of the GoBots</title>
+    <desc>The Guardians try to help a planet whose elfin inhabitants have been conquered by the Renegades.</desc>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="MeTVToons.us">
+    <title>Challenge of the GoBots</title>
+    <desc>The Trindles recover their Tramulet with the Guardians' help, and turn Cy-Kill's plans against him.</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="MeTVToons.us">
+    <title>The Completely Mental Misadventures of Ed Grimley</title>
+    <desc>Ed checks into the hospital for a tonsillectomy, where his roommate is a werewolf.</desc>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="MeTVToons.us">
+    <title>Mister T</title>
+    <desc>Mr. T and his team travel to New York City's Chinatown to find a man dealing with rare goods.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="MeTVToons.us">
+    <title>Inspector Gadget</title>
+    <desc>Dr. Claw tries to kidnap Professor Von Glickstein.</desc>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="MeTVToons.us">
+    <title>Inspector Gadget</title>
+    <desc>Gadget vacations at a health spa.</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="MeTVToons.us">
+    <title>Baby Looney Tunes</title>
+    <desc>Sylvester's dancing and painting skills are criticized; Daffy perseveres through adversity.</desc>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="MeTVToons.us">
+    <title>Baby Looney Tunes</title>
+    <desc>Sylvester gets upset when the nursery is painted; the gang competes for Granny's attention.</desc>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="MeTVToons.us">
+    <title>Casper and Company</title>
+    <desc>Adventures of Casper, Little Audrey, Baby Huey, Herman and Katnip and many others.</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="MeTVToons.us">
+    <title>The Tom and Jerry Show</title>
+    <desc>Tom, Jerry, Droopy Dog and many other classic MGM theatrical cartoon stars.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="MeTVToons.us">
+    <title>The Woody Woodpecker Show</title>
+    <desc>A collection of cartoon shorts, that span from 1934 to 1972, featuring the Woody Woodpecker.</desc>
   </programme>
   <programme start="20261217221028 +0000" stop="20261218010419 +0000" channel="ProSieben.de">
     <title>Weihnachten mit Joko und Klaas</title>
