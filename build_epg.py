@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 SOURCES = sys.argv[1:] or [
     "https://www.open-epg.com/files/germany.xml",
     "https://www.open-epg.com/files/romania.xml",
+    "https://www.open-epg.com/files/unitedstates.xml",
 ]
 OUTPUT = "epg.xml"
 
@@ -19,6 +20,9 @@ WANT = {
     # Romania
     "Antena1.ro", "ProTV.ro", "ProTVInternational.ro", "ProTVNews.ro",
     "Digi4K.ro", "Eurosport4K.ro", "HBO.ro", "HBO2.ro", "HBO3.ro"
+
+    #USA
+    "CartoonCartoons.us", "MeTVToons.us",
 }
 
 def load(src):
