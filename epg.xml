@@ -949,6 +949,132 @@
     <desc>Stan kann Francine im Bett nicht mehr glücklich machen, weshalb sie Besuch vom Poltergasmus bekommt. Nun müssen sie den Geist wieder loswerden. Roger bittet das Medium Zelda Rubinstein um Hilfe. Hayley bringt unterdessen ihren Freund mit nach Hause.</desc>
     <episode-num system="xmltv_ns">8.1.</episode-num>
   </programme>
+  <programme start="20261222082651 +0000" stop="20261222085107 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Auf der Jagd</sub-title>
+    <desc>Steve möchte seinem Vater endlich beweisen, dass er kein kleiner Junge mehr ist, und begleitet ihn und seine CIA-Freunde zu ihrem jährlichen Jagdausflug. Roger und Klaus machen unterdessen einen Roadtrip.</desc>
+    <episode-num system="xmltv_ns">8.2.</episode-num>
+  </programme>
+  <programme start="20261222085107 +0000" stop="20261222091728 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>License to Till</sub-title>
+    <desc>Steve will der Gruppe der coolen Kids angehören. Roger will ihm helfen und schließt mit Klaus eine Wette ab. Stan und Francine spielen sich unterdessen Streiche, die so sehr ausarten, dass die Situation schließlich eskaliert.</desc>
+    <episode-num system="xmltv_ns">5.14.</episode-num>
+  </programme>
+  <programme start="20261222091728 +0000" stop="20261222093941 +0000" channel="ComedyCentral.de">
+    <title>Alle Hassen Chris</title>
+    <sub-title>Chris hasst das Schuljahrbuch</sub-title>
+    <desc>Chris erzählt allen von einem Serienmörder und es verursacht Panik in Bed-Stuy.</desc>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+  </programme>
+  <programme start="20261222093941 +0000" stop="20261222100231 +0000" channel="ComedyCentral.de">
+    <title>Alle Hassen Chris</title>
+    <sub-title>Chris hasst Schnee</sub-title>
+    <desc>Wegen starkem Schneegestöber ist Chris der einzige in der Schule mit Ausnahme des Direktors. Chris hätte gar nicht kommen müssen und nun bekommt er auch noch Einzelunterricht.</desc>
+    <episode-num system="xmltv_ns">1.12.</episode-num>
+  </programme>
+  <programme start="20261222100231 +0000" stop="20261222102654 +0000" channel="ComedyCentral.de">
+    <title>Last Man Standing</title>
+    <sub-title>Von Mann zu Mann</sub-title>
+    <desc>Weihnachten steht vor der Tür und die Baxters intensivieren ihre Gotteshausbesuche. Da treffen sie in der Kirche auf Ryan, den Vater von Kristins Sohn Boyd. Damals hat Ryan die beiden nach der Geburt sitzen gelassen. Mike kann seinen Zorn nur schwer bändigen. Und Kristins neuer Freund Kyle fürchtet, sie an ihren Ex zu verlieren.</desc>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261222102654 +0000" stop="20261222105036 +0000" channel="ComedyCentral.de">
+    <title>Last Man Standing</title>
+    <sub-title>Der kleine Trommler</sub-title>
+    <desc>Kaum ist der Thanksgiving-Stress vorbei, steht Weihnachten vor der Tür. Vanessa hätte am liebsten einmal eine Auszeit von der Familie. Auch Mike hält es für eine gute Idee, dass sie heuer Weihnachten zu zweit verbringen. Möglichst unauffällig versucht er, dass seine Töchter anderswo feiern. Inzwischen ist Ed hochgradig nervös: Statt eines Truthahns hat er irrtümlich einen streng geschützten Weißkopfseeadler abgeschossen.</desc>
+    <episode-num system="xmltv_ns">1.6.</episode-num>
+  </programme>
+  <programme start="20261222105036 +0000" stop="20261222111542 +0000" channel="ComedyCentral.de">
+    <title>Malcolm mittendrin</title>
+    <sub-title>Wenn Jungs Mädchen wären</sub-title>
+    <desc>Der Valentinstag steht an und die Eltern von Malcolm und seinen Brüdern haben eine Idee. Sie wollen den Tag nutzen, um ihren Jungs neue Kleidung einzukaufen. Doch dann gerät der Plan außer Kontrolle.</desc>
+    <episode-num system="xmltv_ns">3.9.</episode-num>
+  </programme>
+  <programme start="20261222111542 +0000" stop="20261222113907 +0000" channel="ComedyCentral.de">
+    <title>Malcolm mittendrin</title>
+    <sub-title>Eine lange Fahrt</sub-title>
+    <desc>Um dem häuslichen Stress zu entgehen, soll Lois ihr eigenes Heim für eine Zeit verlassen. Sie fährt zu ihrer Mutter. Auf der langen Fahrt dorthin kommt das Gespräch auf Malcolm und seine Freundin Nikki und dass die beiden sich noch heimlich treffen.</desc>
+    <episode-num system="xmltv_ns">3.10.</episode-num>
+  </programme>
+  <programme start="20261222113907 +0000" stop="20261222120246 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Die Meisterdiebin</sub-title>
+    <desc>Francine will Steve beweisen, dass sie eine lässige Mutter ist, und bringt ihm deshalb ein paar Tricks beim Ladendiebstahl bei. Allerdings wird Steve erwischt und zur Strafe in einen Sweatshop in Venezuela geschickt.</desc>
+    <episode-num system="xmltv_ns">8.3.</episode-num>
+  </programme>
+  <programme start="20261222120246 +0000" stop="20261222122517 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Truthahn Kung Pao</sub-title>
+    <desc>Francine lädt zu Thanksgiving ihre Adoptiveltern ein, was Stans Pläne durchkreuzt, gemütlich vor dem TV zu sitzen. Francines Mutter ermutigt Hayley prompt, wieder mit Jungs auszugehen, und stellt ihr gleich einen vor.</desc>
+    <episode-num system="xmltv_ns">8.4.</episode-num>
+  </programme>
+  <programme start="20261222122517 +0000" stop="20261222125045 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Ein Stück vom Kuchen</sub-title>
+    <desc>Snot verkraftet den Tod seines Vaters nicht gut, weshalb Steve und seine Freunde ihn zur Beerdigung begleiten. Allerdings verliebt sich Steve unterwegs. Stan und Roger streiten sich unterdessen um die Einnahmen einer gemeinsamen Erfindung.</desc>
+    <episode-num system="xmltv_ns">8.5.</episode-num>
+  </programme>
+  <programme start="20261222125045 +0000" stop="20261222131052 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Faking Bad</sub-title>
+    <desc>Diese Episode ist eine "Breaking Bad"-Parodie, in der Hayley Steve als Ausweisfälscher benutzt. Sie will mit dieser Geschäftsidee expandieren, kommt jedoch dem Fälscherkönig Kevin Remage in die Quere.</desc>
+    <episode-num system="xmltv_ns">8.6.</episode-num>
+  </programme>
+  <programme start="20261222131052 +0000" stop="20261222133527 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Liebe und Raketen</sub-title>
+    <desc>Als Bender sein Techtelmechtel mit dem weiblichen Bordcomputer beendet, dreht die Dame durch. Aus Eifersucht beschließt sie, Selbstmord zu begehen und die Crew in einem schrecklichen Absturz mit sich in den Tod zu reißen.</desc>
+    <episode-num system="xmltv_ns">3.3.</episode-num>
+  </programme>
+  <programme start="20261222133527 +0000" stop="20261222135908 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Die Waise des Jahres</sub-title>
+    <desc>Als Bender Abfall in die Kanalisation kippt, sorgt er dafür, dass Mutanten an die Oberfläche kommen. Das führt dazu, dass Leela interessante Menschen kennenlernt und einen Teil ihrer Vergangenheit aufarbeiten kann.</desc>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+  </programme>
+  <programme start="20261222135908 +0000" stop="20261222142350 +0000" channel="ComedyCentral.de">
+    <title>Bob's Burgers</title>
+    <sub-title>Tinarannosaurus Rex</sub-title>
+    <desc>Tina fährt das Auto zu Schrott und lockt damit einen nervigen Versicherungsagenten an, der die Familie belästigt. Tina glaubt nun, dass sie ein Unglücksrabe ist, bis sich das Blatt wieder wendet.</desc>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+  </programme>
+  <programme start="20261222142350 +0000" stop="20261222144840 +0000" channel="ComedyCentral.de">
+    <title>Bob's Burgers</title>
+    <sub-title>Geld oder Liebe</sub-title>
+    <desc>Gene schafft es, Courtney zu seiner festen Freundin zu machen. Was ihn begeistert, lässt den Rest der Familie eher unbeeindruckt. Allerdings kann er nicht mit ihr Schluss machen, weil er sich durch ihren Vater eine Musikkarriere verspricht.</desc>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
+  </programme>
+  <programme start="20261222144840 +0000" stop="20261222150847 +0000" channel="ComedyCentral.de">
+    <title>Bob's Burgers</title>
+    <sub-title>Mutter-Tochter-Laserrasierer</sub-title>
+    <desc>Linda glaubt, dass Louise sie nicht mag, und meldet sie und sich zu einem gemeinsamen Kurs an, in dem die beiden sich annähern sollen. Zwischenzeitlich will Tina von Bob wissen, wie man sich die Beine rasiert.</desc>
+    <episode-num system="xmltv_ns">2.9.</episode-num>
+  </programme>
+  <programme start="20261222150847 +0000" stop="20261222153234 +0000" channel="ComedyCentral.de">
+    <title>South Park</title>
+    <sub-title>Rohe Weihnachten, Charlie Manson!</sub-title>
+    <desc>Die vier Freunde fahren mit Cartmans Mutter nach Nebraska, um mit deren Verwandtschaft Weihnachten zu feiern. Doch Cartmans Onkel bricht aus dem Gefängnis aus und versteckt sich mit seinem Kumpel, Charlie Manson, im Keller, wo die Jungs schlafen.</desc>
+    <episode-num system="xmltv_ns">1.15.</episode-num>
+  </programme>
+  <programme start="20261222153234 +0000" stop="20261222155644 +0000" channel="ComedyCentral.de">
+    <title>South Park</title>
+    <sub-title>Halleluja! Mr. Hankeys klassische Weihnachten</sub-title>
+    <desc>Mr. Hankey der Weihnachtskot präsentiert und singt seine liebsten Weihnachtslieder. Darunter auch Acapella-Stück im Quartett von Mr. Mackey oder Cartmans eigene Version von "Stille Nacht". Außerdem sehen wir, wie Satan und Hitler in der Hölle feiern.</desc>
+    <episode-num system="xmltv_ns">2.14.</episode-num>
+  </programme>
+  <programme start="20261222155644 +0000" stop="20261222161645 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Vision: Impossible</sub-title>
+    <desc>Roger will ein "Unten-Ohne-Blitzerfoto" machen und hat dabei einen Autounfall. Nachdem er aus dem Koma erwacht, kann er plötzlich die Zukunft vorhersagen. Natürlich nutzt er diese Gabe nicht nur für Heldentaten.</desc>
+    <episode-num system="xmltv_ns">8.8.</episode-num>
+  </programme>
+  <programme start="20261222161645 +0000" stop="20261222164033 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Familyland</sub-title>
+    <desc>Francine möchte so wie in alten Zeiten mit der Familie in den Mittelalter-Freizeitpark "Familyland" fahren. Dort angekommen wird versehentlich der tiefgefrorene, böse Gründer des Parks, Roy Family, aufgetaut.</desc>
+    <episode-num system="xmltv_ns">8.9.</episode-num>
+  </programme>
   <programme start="20261220060000 +0000" stop="20261220074459 +0000" channel="Digi4K.ro">
     <title>Alaves vs Valencia</title>
   </programme>
@@ -1748,6 +1874,58 @@
     <desc>Die Rentnerin Gerlinde hat Schmuck aus ihren früheren Urlauben mitgebracht. Sie hofft, dass der tatsächliche Wert der Schmuckstücke auch so hoch ist wie der emotionale Wert. Außerdem hat der Schönheitschirurg Oliver einige Luxusklamotten zu bieten.</desc>
     <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
+  <programme start="20261222084925 +0000" stop="20261222094922 +0000" channel="KabelEins.de">
+    <title>Ramsch oder Rares - Die Antiquitätenprofis</title>
+    <sub-title>Folge 4</sub-title>
+    <desc>Bei einem Hausbesuch verliebt sich der Antiquitätenprofi José Martinez in eine Statue. Ein lohnendes Geschäft verspricht die Schmuck- und Antikmesse in Miami für die Epplis. Sie wollen mit ihren prächtigen Schmuckstücken das Publikum begeistern.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261222094922 +0000" stop="20261222105049 +0000" channel="KabelEins.de">
+    <title>Ramsch oder Rares - Die Antiquitätenprofis</title>
+    <sub-title>Eine spektakuläre Sportartikel - Sammlung und ein eindrucksvoller Stein</sub-title>
+    <desc>In der Sendung wird diesmal ein großer Stein präsentiert sowie eine große Sportsammlung.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261222105049 +0000" stop="20261222115257 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Kölsche Schnäppchenjäger und Alles auf Anfang</sub-title>
+    <desc>Dirk möchte seinen Sohn Marcel ins Geschäft einführen. Alwin aus Merzen steht unter Druck und benötigt dringend ein neues Lager. In Senden kommt es schließlich zum Showdown: Alwin und Sarah treffen beim Großhändler aufeinander.</desc>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261222115257 +0000" stop="20261222125314 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Zeit für dicke Deals</sub-title>
+    <desc>Dirk und Marcel feiern als Aussteller ihre Premiere auf der Kölner IAW-Messe. Daniel entdeckt derweil beim Auspacken von Paletten wertvolle Uhren. Beim Lagerumzug testet Alwin außerdem eine unkonventionelle und schnelle Logistiklösung.</desc>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261222125314 +0000" stop="20261222135435 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Dicker, wo ist der Gummibesen?</sub-title>
+    <desc>Marcel sorgt für Chaos im Kölner Lager. Ein Überraschungsbesuch eines Verlegers kommt. Die Retouren-Bros streben ein Millionen-Umsatz an, erwarten "Retouren-Prinz". Sarah bereitet sich auf eine Lagerbesichtigung und ihre erste Gabelstapler-Fahrt vor.</desc>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261222135435 +0000" stop="20261222145500 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Lagerkoller, Luftmatratzen und Liegestütze</sub-title>
+    <desc>Dirk und Marcel besuchen einen Großhändler und Sandra hilft bei den Renovierungen im Lager. Daniel kauft überstürzt 500 Betten, doch dann gibt es einen Wasserschaden. Bei Alwin sorgt Outdoor-Ausrüstung und eine Liegestütz-Challenge für Action.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261222145500 +0000" stop="20261222150733 +0000" channel="KabelEins.de">
+    <title>Kabel Eins :newstime</title>
+    <desc>Die Show berichtet über aktuelle Nachrichten und interessante Ereignisse aus aller Welt.</desc>
+  </programme>
+  <programme start="20261222150733 +0000" stop="20261222160750 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Dicke Deals und Online-Wahnsinn</sub-title>
+    <desc>Dirk und Marcel starten ihren ersten TikTok-Livestream, begleitet von Business-Kollege Dejan. Daniel bekommt Nachwuchs, deshalb übernehmen Sindy und Nicole am Hamburger Hafen - dort warten Videospielstühle aus China auf den Weiterverkauf.</desc>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261222160750 +0000" stop="20261222171025 +0000" channel="KabelEins.de">
+    <title>Die Restposten-Kings</title>
+    <sub-title>Süße Verführungen und fliegende Fäuste</sub-title>
+    <desc>Marcel schafft im Büro Ordnung und Kollege Dejan kommt wie gerufen, um das Lager zu entlasten. In Zeitz packt Daniel Gottwald mit seinem Team beim Frühjahrsputz an, damit das Dealer-Shopping-Center in neuem Glanz erstrahlt.</desc>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
   <programme start="20261220031500 +0000" stop="20261220035500 +0000" channel="KabelEinsDoku.de">
     <title>Expedition Unknown – Mythen auf der Spur</title>
     <desc>Expedition Unknown – Mythen auf der Spur Das Lösegeld des Luftpiraten, Dokureihe, USA 2021</desc>
@@ -2027,6 +2205,46 @@
   <programme start="20261222081000 +0000" stop="20261222090000 +0000" channel="KabelEinsDoku.de">
     <title>Unerklärliche Phänomene – Ancient Aliens</title>
     <desc>Unerklärliche Phänomene – Ancient Aliens Der UFO-Bericht, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222094500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Steinerne Mysterien, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222094500 +0000" stop="20261222103500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Unter den heiligen Tempeln, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222103500 +0000" stop="20261222111500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Die Geheimnisse der Bundeslade, Mysterydokureihe, USA 2022</desc>
+  </programme>
+  <programme start="20261222111500 +0000" stop="20261222120500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Geschichten der Urahnen, Mysterydokureihe, USA 2019</desc>
+  </programme>
+  <programme start="20261222120500 +0000" stop="20261222125000 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Alien Air Force, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222125000 +0000" stop="20261222134000 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Schattenhafte Besucher anderer Dimensionen, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222134000 +0000" stop="20261222142500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Drachengötter, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222142500 +0000" stop="20261222150500 +0000" channel="KabelEinsDoku.de">
+    <title>Unerklärliche Phänomene – Ancient Aliens</title>
+    <desc>Unerklärliche Phänomene – Ancient Aliens Das Spiel mit der Zeit, Mysterydokureihe, USA 2021</desc>
+  </programme>
+  <programme start="20261222150500 +0000" stop="20261222155500 +0000" channel="KabelEinsDoku.de">
+    <title>Wettkampf der Waffenschmiede</title>
+    <desc>Wettkampf der Waffenschmiede Der Degenbrecher, Wettbewerb, USA 2017</desc>
+  </programme>
+  <programme start="20261222155500 +0000" stop="20261222164000 +0000" channel="KabelEinsDoku.de">
+    <title>Wettkampf der Waffenschmiede</title>
+    <desc>Wettkampf der Waffenschmiede Meister und Lehrling, Wettbewerb, USA 2017</desc>
   </programme>
   <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="MeTVToons.us">
     <title>Bugs Bunny and Friends</title>
@@ -2710,6 +2928,106 @@
     <desc>Frankie hat das Datum verwechselt, darum verpassen Brick und Sue die erste Schulwoche. Da es aber Sues perfektes Jahr werden sollte, ist diese völlig außer sich. Axl besiegt Mike zum ersten Mal beim Basketball, was Mike in eine Alterskrise stürzt.</desc>
     <episode-num system="xmltv_ns">5.0.</episode-num>
   </programme>
+  <programme start="20261222084125 +0000" stop="20261222090832 +0000" channel="ProSieben.de">
+    <title>The Middle</title>
+    <sub-title>Die Zweitjobs</sub-title>
+    <desc>Um Sue ein gutes College finanzieren zu können, suchen Mike und Frankie nach Zweitjobs. Axl bedient sich währenddessen am Mobiliar seines Elternhauses, um die neue Wohnung einzurichten, in der er mit seinem Kumpel Hutch wohnt.</desc>
+    <episode-num system="xmltv_ns">5.1.</episode-num>
+  </programme>
+  <programme start="20261222090832 +0000" stop="20261222093229 +0000" channel="ProSieben.de">
+    <title>Young Sheldon</title>
+    <sub-title>Missy rasiert und George verliert</sub-title>
+    <desc>Missy entdeckt beim Shoppen einen kurzen Rock, der ihrer Mutter überhaupt nicht gefällt. Sie trägt ihn am nächsten Tag in der Schule, wo Heather M. und Heather B. über ihre behaarten Beine lachen. George Senior erfährt, dass sein Job in Gefahr ist.</desc>
+    <episode-num system="xmltv_ns">4.12.</episode-num>
+  </programme>
+  <programme start="20261222093229 +0000" stop="20261222100004 +0000" channel="ProSieben.de">
+    <title>2 Broke Girls</title>
+    <sub-title>Das Reality-Problem</sub-title>
+    <desc>Max und Caroline werden vom Produzenten einer bekannten Reality-Show angesprochen. Er will einige Szenen der kommenden Sendung vor dem Fenster des Cupcake-Ladens drehen. Caroline wittert die Chance, endlich groß herauszukommen.</desc>
+    <episode-num system="xmltv_ns">3.0.</episode-num>
+  </programme>
+  <programme start="20261222100004 +0000" stop="20261222102907 +0000" channel="ProSieben.de">
+    <title>Two and a Half Men</title>
+    <sub-title>Donuts im Stau</sub-title>
+    <desc>Alan muss zum Schulleiter wegen eines provokativen Bildes, das Jake von einer Mitschülerin gezeichnet hat.</desc>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+  </programme>
+  <programme start="20261222102907 +0000" stop="20261222105718 +0000" channel="ProSieben.de">
+    <title>Two and a Half Men</title>
+    <sub-title>Die tote Oma im Whirlpool</sub-title>
+    <desc>Alan trifft sich wieder mit seiner Ex-Frau - heimlich, um Jake die Enttäuschung zu ersparen, falls aus der neu entflammten Liebe doch nichts wird.</desc>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+  </programme>
+  <programme start="20261222105718 +0000" stop="20261222112325 +0000" channel="ProSieben.de">
+    <title>The Big Bang Theory</title>
+    <sub-title>Der Nobelpreis-Diebstahlsversuch</sub-title>
+    <desc>Sheldon und Amy sind ganz aufgeregt, als ihre Asymmetrie-Theorie von zwei Physikern bestätigt wird. Doch sie haben sich zu früh gefreut: Die beiden Wissenschaftler wollen Sheldon und Amy die Nominierung zum Nobelpreis streitig machen.</desc>
+    <episode-num system="xmltv_ns">11.12.</episode-num>
+  </programme>
+  <programme start="20261222112325 +0000" stop="20261222114830 +0000" channel="ProSieben.de">
+    <title>The Big Bang Theory</title>
+    <sub-title>Die Bewegungsmelder-Belästigung</sub-title>
+    <desc>Sheldon hilft Bernadette und Wolowitz in bürokratischen Angelegenheiten. Allerdings fällt ihm schon bald auf, dass die zwei das Gesetz brechen wollen. Derweil ist Leonard enttäuscht, weil seine Kollegen ihn aus einem Projekt ausschließen.</desc>
+    <episode-num system="xmltv_ns">11.13.</episode-num>
+  </programme>
+  <programme start="20261222114830 +0000" stop="20261222121542 +0000" channel="ProSieben.de">
+    <title>How I Met Your Mother</title>
+    <sub-title>Das Gelöbnis</sub-title>
+    <desc>Barney hat nur noch wenige Stunden bis zur Hochzeit und sein Ehegelübde ist noch immer nicht fertig. Marshall und Lily bieten ihre Hilfe an. Doch Barney ahnt bereits Schlimmes, denn die beiden hielten nie ein Versprechen.</desc>
+    <episode-num system="xmltv_ns">8.21.</episode-num>
+  </programme>
+  <programme start="20261222121542 +0000" stop="20261222124337 +0000" channel="ProSieben.de">
+    <title>The Middle</title>
+    <sub-title>Der Kaffee-Alarm</sub-title>
+    <desc>Zu Frankies und Mikes großer Überraschung möchte Brick den Herbstball seiner Schule besuchen. Axl muss sich für ein Hauptfach entscheiden, weiß aber nicht, was er wählen soll. Um erwachsener zu wirken, trinkt Sue massenhaft Kaffee.</desc>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
+  </programme>
+  <programme start="20261222124337 +0000" stop="20261222131122 +0000" channel="ProSieben.de">
+    <title>The Middle</title>
+    <sub-title>Der Tisch</sub-title>
+    <desc>Frankie ist anlässlich ihres Hochzeitstags auf der Suche nach Esszimmermöbeln und findet online ein Exemplar für nur 50 Dollar. Den alten Esstisch schenkt sie Axl, der gerade mit seinem Kumpel Hutch auf der Suche nach einem neuen Mitbewohner ist.</desc>
+    <episode-num system="xmltv_ns">5.3.</episode-num>
+  </programme>
+  <programme start="20261222131122 +0000" stop="20261222133741 +0000" channel="ProSieben.de">
+    <title>Young Sheldon</title>
+    <sub-title>Drei Kindsköpfe und das sündige Los</sub-title>
+    <desc>Sheldon gerät mit Dr. Lee, einem neuen Wissenschaftler im Labor, aneinander. Mary spielt Lotto.</desc>
+    <episode-num system="xmltv_ns">4.13.</episode-num>
+  </programme>
+  <programme start="20261222133741 +0000" stop="20261222140551 +0000" channel="ProSieben.de">
+    <title>2 Broke Girls</title>
+    <sub-title>Der Bio-Club</sub-title>
+    <desc>Max findet heraus, dass ihr aktueller Verehrer als DJ in einem Bio-Laden arbeitet. Sie ist entsetzt, dachte sie doch, dass er stattdessen in einem angesagten Club auflegt. Sophie und Oleg nähern sich mithilfe eines Ouija-Bretts langsam wieder an.</desc>
+    <episode-num system="xmltv_ns">3.1.</episode-num>
+  </programme>
+  <programme start="20261222140551 +0000" stop="20261222143501 +0000" channel="ProSieben.de">
+    <title>Two and a Half Men</title>
+    <sub-title>Fragen Sie einfach mich</sub-title>
+    <desc>Berta bittet Alan, eine Weile im Strandhaus wohnen zu dürfen. Alan ist damit einverstanden, doch als Charlie erfährt, dass Alan diese Entscheidung ohne Rücksprache mit ihm getroffen hat, kommt es zu einem heftigen Streit.</desc>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+  </programme>
+  <programme start="20261222143501 +0000" stop="20261222150349 +0000" channel="ProSieben.de">
+    <title>Two and a Half Men</title>
+    <sub-title>Mr. Pinky und Mr. Pipi</sub-title>
+    <desc>Alan versucht seinem Sohn Jake den richtigen Umgang mit Mädchen zu erklären. So bittet er Jake, Cremetörtchen nur von Mitschülerinnen anzunehmen, die er auch wirklich gern hat. Doch für Jake ist die Versuchung eines Cremetörtchens einfach zu stark.</desc>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+  </programme>
+  <programme start="20261222150349 +0000" stop="20261222153153 +0000" channel="ProSieben.de">
+    <title>The Big Bang Theory</title>
+    <sub-title>Das Zuchthengst-Dilemma</sub-title>
+    <desc>Penny bemüht sich, Leonards Plan, ein Samenspender für ihren Ex-Freund zu werden, zu vereiteln. Wolowitz, Bernadette, Anu und Koothrappali verwandeln dessen Junggesellenparty in eine Pärchenreise, als diese abgesagt wird.</desc>
+    <episode-num system="xmltv_ns">11.14.</episode-num>
+  </programme>
+  <programme start="20261222153153 +0000" stop="20261222155853 +0000" channel="ProSieben.de">
+    <title>The Big Bang Theory</title>
+    <sub-title>Die Prominenten-Peinlichkeit</sub-title>
+    <desc>Die Freunde kämpfen um den einen offenen Platz im berühmtem Dungeons and Dragons Game.</desc>
+    <episode-num system="xmltv_ns">11.15.</episode-num>
+  </programme>
+  <programme start="20261222155853 +0000" stop="20261222170004 +0000" channel="ProSieben.de">
+    <title>taff</title>
+    <desc>Gezeigt wird ein deutsches Boulevardmagazin mit den aktuellen Ereignissen des Tages, Klatsch und Tratsch aus der Welt der Stars und Sternchen, Kino-News und Internetneuheiten sowie Expertentalks und Reportagen, die bewegen.</desc>
+  </programme>
   <programme start="20261219080900 +0000" stop="20261219083000 +0000" channel="ProSiebenMAXX.de">
     <title>She-Ra: Prinzessin der Macht</title>
     <desc>S2 E3 — Out of the CocoonEs herrscht eine große Hungersnot. Deshalb brechen zwischen den Völkern von Baron Condore und Prinz Norb Streitigkeiten aus. She-Ra hat die womöglich rettende Idee, wie man den Zwist endlich aus der Welt schaffen könnte.</desc>
@@ -3214,6 +3532,62 @@
     <title>Gauner vs. Kaufhaus-Cops</title>
     <desc>S2 E24 — Raub und ChipstütenDie Doku-Soap zeigt das Sicherheitspersonal in britischen Kaufhäusern beim Ergreifen von Dieben.</desc>
   </programme>
+  <programme start="20261222083400 +0000" stop="20261222085500 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E17 — Keine GewinnerZurück auf dem Schlachtfeld von Fort Worth kämpfen Geschäftemacher aus ganz Texas um die wohlgehütetsten Schätze des Staates. Ricky und Bubba machen sich mit einer Sammlung wertvoller Raketen davon, während Matt und Kenny sich um Möbel streiten. Jenny hofft auf einen hohen Profit, während Matt trotz einer alten Landkarte mit leeren Händen dasteht.</desc>
+  </programme>
+  <programme start="20261222085500 +0000" stop="20261222092400 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E18 — Der Wille zähltDie Käufer besuchen eine Lagerhallen-Auktion in Plano und Mary versucht, sich einen Vorteil zu verschaffen. Ricky kommt allein und nimmt eine hübsche Puppe mit nach Hause, während Jenny sich auf verschlungene Pfade begibt. Ein Lagerabteil mit Mixed-Martial-Arts-Ausrüstung bringt Kenny unterdessen in eine Konfliktsituation.</desc>
+  </programme>
+  <programme start="20261222092400 +0000" stop="20261222094500 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E19 — Bubba 007Im 19. Jahrhundert war Fort Worth berüchtigt für seinen Rotlichtbezirk. Heute sorgt die texanische Stadt noch immer für hitzige Gemüter. Bubba ist alleine unterwegs und macht sich mit einer versteckten Kamera auf die Suche nach tollen Funden, während Mary bereits ein lukratives Objekt im Auge hat.</desc>
+  </programme>
+  <programme start="20261222094500 +0000" stop="20261222100600 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E20 — Glückliches HändchenDie Käufer reisen in die Kleinstadt Waxahachie. Ricky und Bubba nutzen ihren Gewinn für einen erneuten Kauf, während Jenny einen skandalösen Fund macht. Da ein Geschäft in dieser ländlichen Stadt eher die Ausnahme ist, wollen die Profi-Käufer die Einheimischen überbieten. Dabei laufen sie Gefahr, sich gegenseitig auszustechen.</desc>
+  </programme>
+  <programme start="20261222100600 +0000" stop="20261222103400 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E21 — Italienische KücheIn DeSoto sucht Jenny Material, aus dem sie für eine Kundin ein originelles Möbelstück bauen will. Kenny liefert sich mit Matt ein aggressives Bieterduell um einen Lagerraum voller Baumaterial und Werkzeug. Mary hingegen macht eine Entdeckung, die sie zum ältesten italienischen Restaurant in Texas führt.</desc>
+  </programme>
+  <programme start="20261222103400 +0000" stop="20261222105500 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars - Geschäfte in Texas</title>
+    <desc>S3 E22 — Sonnyges GemütVic führt in Waxahachie seinen Schützling Sonny ins Geschäft ein. Dabei setzen vor allem Jenny und Mary dem Neuen ganz schön zu. Ricky und Bubba machen sich mit einem Boot auf den Weg nach Houston. Vic und Sonny hingegen entdecken in ihrem Container das signierte Trikot eines bekannten Football-Spielers der Dallas Stars, und Jenny findet unter allerlei Gerümpel etwas Himmlisches.</desc>
+  </programme>
+  <programme start="20261222105500 +0000" stop="20261222114600 +0000" channel="ProSiebenMAXX.de">
+    <title>Gauner vs. Kaufhaus-Cops</title>
+    <desc>S2 — KI und Voodoo-ZauberDie Doku-Soap zeigt das Sicherheitspersonal in britischen Kaufhäusern beim Ergreifen von Dieben.</desc>
+  </programme>
+  <programme start="20261222114600 +0000" stop="20261222122900 +0000" channel="ProSiebenMAXX.de">
+    <title>Gauner vs. Kaufhaus-Cops</title>
+    <desc>S2 — Fälschung im großen StilDie Doku-Soap zeigt das Sicherheitspersonal in britischen Kaufhäusern beim Ergreifen von Dieben.</desc>
+  </programme>
+  <programme start="20261222122900 +0000" stop="20261222132000 +0000" channel="ProSiebenMAXX.de">
+    <title>Gauner vs. Kaufhaus-Cops</title>
+    <desc>S3 E20 — Mit KI gegen WiederholungstäterIn Großbritannien stehlen Ladendiebe täglich mehrere Milliarden Pfund. Doch das Sicherheitspersonal der Einkaufszentren ist den Verbrechern dicht auf den Fersen. Es geht um den Einsatz von Künstlicher Intelligenz gegen Wiederholungstäter.</desc>
+  </programme>
+  <programme start="20261222132000 +0000" stop="20261222141000 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars</title>
+    <desc>S17 E3 — Schlagkräftige GeschäfteBeim Auktionsmarathon in West Covina kämpfen die Bieter um die verborgenen Schätze hinter verschlossenen Lagereinheiten. Lisa sucht gezielt nach Möbelstücken zum Aufarbeiten.</desc>
+  </programme>
+  <programme start="20261222141000 +0000" stop="20261222145900 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars</title>
+    <desc>S17 E8 — Der Rubel rolltIn Riverside verbünden sich die anderen Käufer gegen Kenny. Dave ersteigert eine alte Lagerbox und begibt sich auf eine Zeitreise. Ivy ergattert einen Lagerraum, der ihn in Partystimmung versetzt. Und Emily setzt ein deutliches Zeichen, indem sie bei einer riesigen Lagerbox zuschlägt.</desc>
+  </programme>
+  <programme start="20261222145900 +0000" stop="20261222155000 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars</title>
+    <desc>S17 E9 — Schweigen bringt GoldBeim Auktionsmarathon in Montebello haben die Händler alle Hände voll zu tun. Während Dave gewohnt dominant auf begehrte Einheiten bietet, versuchen Dusty und Lupe ihr Glück mit einer ungewöhnlichen Taktik: Sie üben sich in Zurückhaltung.</desc>
+  </programme>
+  <programme start="20261222155000 +0000" stop="20261222161600 +0000" channel="ProSiebenMAXX.de">
+    <title>My Hero Academia</title>
+    <desc>S6 E24 — Erklärung eines MädchensIzuku ist ein kleiner Junge mit Superkräften, der davon träumt, ein Superheld zu werden. Er schreibt sich in eine Schule ein, um unter dem Mentor All Might, dem größten Superhelden der Welt, trainieren und seine Ziele erreichen zu können.</desc>
+  </programme>
+  <programme start="20261222161600 +0000" stop="20261222164000 +0000" channel="ProSiebenMAXX.de">
+    <title>Dragonball</title>
+    <desc>S1 E123 — Das Geheimnis des MönchsstabsSon-Goku fühlt sich bereits wieder topfit. Es lässt ihm keine Ruhe, dass er durch den Tod Shenlongs seine Freunde nicht wieder lebendig machen kann. Schließlich fällt Meister Quitte ein, dass es vielleicht einen Weg ohne die Dragonballs gibt.</desc>
+  </programme>
   <programme start="20261220050000 +0000" stop="20261220075959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
@@ -3705,6 +4079,34 @@
     <title>Ulrich Wetzel – Das Strafgericht</title>
     <desc>Ulrich Wetzel – Das Strafgericht Betrüger oder Superheld – Rettete Vater Frau vor dem Ertrinken?, Gerichtssoap, D</desc>
   </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Fuhr gestresste Busfahrerin Fahrgast an, weil sie durch ihr Handy abgelenkt war?, Gerichtssoap, D 2024</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222130000 +0000" channel="RTL.de">
+    <title>Punkt 12 – Das RTL-Mittagsjournal</title>
+    <desc>Punkt 12 – Das RTL-Mittagsjournal Magazin, D 2026</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222135500 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Attraktiver Handwerker in umgekipptem mobilen WC eingesperrt!, Gerichtssoap, D 2024</desc>
+  </programme>
+  <programme start="20261222135500 +0000" stop="20261222150000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Strafgericht</title>
+    <desc>Ulrich Wetzel – Das Strafgericht Hat alleinerziehende Mutter ehrenamtliche Leih-Oma bestohlen?, Gerichtssoap, D</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="RTL.de">
+    <title>Ulrich Wetzel – Das Jugendgericht</title>
+    <desc>Ulrich Wetzel – Das Jugendgericht Reißzwecken im Schuh – Wollte der Sohn den neuen Job der Mutter verhindern?, Gerichtssoap, D 2026</desc>
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222160000 +0000" channel="RTL.de">
+    <title>Unter uns</title>
+    <desc>Unter uns Flitterwochen zu Dritt, Daily Soap, D 2026</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="RTL.de">
+    <title>Explosiv – Das Magazin</title>
+    <desc>Explosiv – Das Magazin Boulevardmagazin, D 2026</desc>
+  </programme>
   <programme start="20261219224500 +0000" stop="20261220005000 +0000" channel="RTLZWEI.de">
     <title>The Last Witch Hunter</title>
     <desc>Kaulder, der letzte Hexenjäger der Gegenwart, muss New York vor der Zerstörung retten. Im Kampf gegen eine Gruppe von Hexen und Zauberern, verbündet er sich mit der magischen Traumwandlerin Chloe und einem scheuen Priester.</desc>
@@ -3946,6 +4348,41 @@
     <sub-title>Mauro, Sükrü und Otto bei Karin</sub-title>
     <desc>Karin lebt zusammen mit ihren sechs Kindern in einem großen Haus in der Nähe von Nürnberg. Nach einer unglücklichen Ehe möchte sie jetzt den Neuanfang in einer anderen Stadt wagen. Zuerst aber muss das Haus entrümpelt werden.</desc>
   </programme>
+  <programme start="20261222082500 +0000" stop="20261222092500 +0000" channel="RTLZWEI.de">
+    <title>Der Trödeltrupp - Das Geld liegt im Keller</title>
+    <sub-title>Mauro bei Norbert</sub-title>
+    <desc>Mit seinem Trödel blockiert Norbert jeden Zentimeter des Kellers, so dass kein Mieter die Räume nutzen kann. Seine Frau Kordula und seine Kinder Marcel und Janina wissen nicht mehr weiter und bitten Trödelprofi Mauro Corradino um Hilfe.</desc>
+    <episode-num system="xmltv_ns">.421.</episode-num>
+  </programme>
+  <programme start="20261222092500 +0000" stop="20261222102500 +0000" channel="RTLZWEI.de">
+    <title>Der Trödeltrupp - Das Geld liegt im Keller</title>
+    <sub-title>Otto bei Michael und Verena</sub-title>
+    <desc>Vor zehn Jahren hat Michael ein Restaurant mit aufgebaut – jetzt musste er es aufgeben und ist arbeitslos. Der 50-Jährige sitzt auf einem riesigen Schuldenberg und jeder Menge Gastro-Inventar, das er schnell loswerden muss.</desc>
+    <episode-num system="xmltv_ns">.422.</episode-num>
+  </programme>
+  <programme start="20261222102500 +0000" stop="20261222122500 +0000" channel="RTLZWEI.de">
+    <title>Der Trödeltrupp - Das Geld liegt im Keller</title>
+    <sub-title>Sükrü, Mauro und Otto bei Michael</sub-title>
+    <desc>Das Grundstück von Sandra (37) und Michael gleicht einem Schrottplatz. Der 41-Jährige sammelt alles, was ihm unter die Finger kommt. Sehr zum Leidwesen seiner Familie, denn die vollgestellte Lagerhalle kann nun nicht mehr vermietet werden.</desc>
+  </programme>
+  <programme start="20261222122500 +0000" stop="20261222132000 +0000" channel="RTLZWEI.de">
+    <title>Der Promi-Trödeltrupp</title>
+    <sub-title>Olivia Jones: Zu viel Glitzer, zu wenig Platz!</sub-title>
+    <desc>Olivia Jones kann sich von Kostümen, Perücken und Kuriositäten kaum trennen. Trödelprofi Otto muss kreativ werden: Weil Olivia ein Nachtmensch ist, organisiert er einen Barflohmarkt nach Sonnenuntergang. Der Erlös soll Obdachlosen helfen.</desc>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261222132000 +0000" stop="20261222152000 +0000" channel="RTLZWEI.de">
+    <title>Hartz und herzlich</title>
+    <sub-title>Rückkehr nach Krefeld (1)</sub-title>
+    <desc>Die alleinerziehende Conny lebt mit drei ihrer insgesamt fünf Kinder in Krefeld. Ihre 16-jährige Tochter Angelina erwartet nun ihr erstes Kind und muss sich mit Themen wie Kindergeld und Elterngeld auseinandersetzen.</desc>
+    <episode-num system="xmltv_ns">22.0.</episode-num>
+  </programme>
+  <programme start="20261222152000 +0000" stop="20261222171500 +0000" channel="RTLZWEI.de">
+    <title>Hartz und herzlich</title>
+    <sub-title>Rückkehr nach Krefeld (2)</sub-title>
+    <desc>Angelina ist hochschwanger. Mutter Conny macht sich Sorgen, dass ihre 16-jährige Tochter nach der Geburt in ein Mutter-Kind-Heim ziehen muss. Wenige Tage nach dem Besuch vom Jugendamt setzen die Wehen ein. Wird alles gut gehen?</desc>
+    <episode-num system="xmltv_ns">22.1.</episode-num>
+  </programme>
   <programme start="20261220032000 +0000" stop="20261220040500 +0000" channel="SAT1.de">
     <title>Auf Streife – Berlin</title>
     <desc>Auf Streife – Berlin Spannende Drohne, Dokusoap, D 2016</desc>
@@ -4113,6 +4550,50 @@
   <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="SAT1.de">
     <title>Richter Alexander Hold</title>
     <desc>Richter Alexander Hold Verrückte Tante?, Gerichtssoap, D 2009</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="SAT1.de">
+    <title>Richter Alexander Hold</title>
+    <desc>Richter Alexander Hold Bushaltestelle Neue Heide, Gerichtssoap, D 2009</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="SAT1.de">
+    <title>Richter Alexander Hold</title>
+    <desc>Richter Alexander Hold Ein Job – keine Chance, Gerichtssoap, D 2009</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="SAT1.de">
+    <title>Richter Alexander Hold</title>
+    <desc>Richter Alexander Hold Hitstop, Gerichtssoap, D 2009</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Trügerischer Rausch, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Vergiftet, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Aus Liebe geschwiegen, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Ein Sohn zu viel, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="SAT1.de">
+    <title>NOTRUF</title>
+    <desc>NOTRUF Daumen hoch, Rettungssoap, D 2024</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="SAT1.de">
+    <title>NOTRUF</title>
+    <desc>NOTRUF Schwerer Unfall beim Trampolinspringen, Rettungssoap, D 2025</desc>
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222160000 +0000" channel="SAT1.de">
+    <title>NOTRUF; oder SAT.1 Regional-Magazine</title>
+    <desc>NOTRUF; oder SAT.1 Regional-Magazine Ehefrau verschlimmert Verletzung ihres Mannes, Rettungssoap, D 2025</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="SAT1.de">
+    <title>Richter Alexander Hold – Seine neuen Fälle</title>
+    <desc>Richter Alexander Hold – Seine neuen Fälle Zum Sterben zurückgelassen, Gerichtssoap, D 2026</desc>
   </programme>
   <programme start="20261220033000 +0000" stop="20261220042500 +0000" channel="SAT1GOLD.de">
     <title>Richter Alexander Hold</title>
@@ -4386,6 +4867,42 @@
     <title>K 11 – Kommissare im Einsatz</title>
     <desc>K 11 – Kommissare im Einsatz Zweimal entführt, Ermittlersoap, D</desc>
   </programme>
+  <programme start="20261222082500 +0000" stop="20261222095500 +0000" channel="SAT1GOLD.de">
+    <title>Unsere kleine Farm</title>
+    <desc>Unsere kleine Farm Verletzt in der Wildnis, Serienspecial, USA 1976</desc>
+  </programme>
+  <programme start="20261222095500 +0000" stop="20261222105000 +0000" channel="SAT1GOLD.de">
+    <title>Dr. Quinn – Ärztin aus Leidenschaft</title>
+    <desc>Dr. Quinn – Ärztin aus Leidenschaft Colleens Abschied, Westernserie, USA 1996</desc>
+  </programme>
+  <programme start="20261222105000 +0000" stop="20261222114500 +0000" channel="SAT1GOLD.de">
+    <title>Die Waltons</title>
+    <desc>Die Waltons Die Bekehrung, Familienserie, USA 1976</desc>
+  </programme>
+  <programme start="20261222114500 +0000" stop="20261222124500 +0000" channel="SAT1GOLD.de">
+    <title>Unsere kleine Farm</title>
+    <desc>Unsere kleine Farm Die Theateraufführung, Familienserie, USA 1977</desc>
+  </programme>
+  <programme start="20261222124500 +0000" stop="20261222133000 +0000" channel="SAT1GOLD.de">
+    <title>Unsere kleine Farm</title>
+    <desc>Unsere kleine Farm Indianerfreunde, Familienserie, USA 1977</desc>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222142000 +0000" channel="SAT1GOLD.de">
+    <title>Mord ist ihr Hobby</title>
+    <desc>Mord ist ihr Hobby Die Taube auf dem Dach, Krimiserie, USA 1994</desc>
+  </programme>
+  <programme start="20261222142000 +0000" stop="20261222151500 +0000" channel="SAT1GOLD.de">
+    <title>Mord ist ihr Hobby</title>
+    <desc>Mord ist ihr Hobby Das Todesspiel, Krimiserie, USA 1994</desc>
+  </programme>
+  <programme start="20261222151500 +0000" stop="20261222160500 +0000" channel="SAT1GOLD.de">
+    <title>Cold Case – Kein Opfer ist je vergessen</title>
+    <desc>Cold Case – Kein Opfer ist je vergessen Verraten und verkauft, Krimiserie, USA 2005</desc>
+  </programme>
+  <programme start="20261222160500 +0000" stop="20261222165500 +0000" channel="SAT1GOLD.de">
+    <title>Cold Case – Kein Opfer ist je vergessen</title>
+    <desc>Cold Case – Kein Opfer ist je vergessen Die Rocky Horror Show, Krimiserie, USA 2005</desc>
+  </programme>
   <programme start="20261220034500 +0000" stop="20261220043000 +0000" channel="VOX.de">
     <title>CSI: New York</title>
     <desc>CSI: New York Schattenmord, Krimiserie, USA 2010</desc>
@@ -4593,6 +5110,38 @@
   <programme start="20261222073500 +0000" stop="20261222083000 +0000" channel="VOX.de">
     <title>CSI: Den Tätern auf der Spur</title>
     <desc>CSI: Den Tätern auf der Spur Kaltblütig, Krimiserie, USA/Kan. 2004</desc>
+  </programme>
+  <programme start="20261222083000 +0000" stop="20261222092500 +0000" channel="VOX.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Feuerteufel, Krimiserie, USA/Kan. 2004</desc>
+  </programme>
+  <programme start="20261222092500 +0000" stop="20261222102000 +0000" channel="VOX.de">
+    <title>CSI: Den Tätern auf der Spur</title>
+    <desc>CSI: Den Tätern auf der Spur Sport ist Mord, Krimiserie, USA/Kan. 2004</desc>
+  </programme>
+  <programme start="20261222102000 +0000" stop="20261222111000 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Das Leben der wartenden Toten, Krimiserie, USA 2012</desc>
+  </programme>
+  <programme start="20261222111000 +0000" stop="20261222120500 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Treibgut des Todes, Krimiserie, USA 2012</desc>
+  </programme>
+  <programme start="20261222120500 +0000" stop="20261222130000 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Klebt eine Leiche am Künstler..., Krimiserie, USA 2012</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222135500 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Nach dem Tod und vor dem Frieden, Krimiserie, USA 2012</desc>
+  </programme>
+  <programme start="20261222135500 +0000" stop="20261222160000 +0000" channel="VOX.de">
+    <title>Promi First Dates</title>
+    <desc>Promi First Dates U. a. mit: Lars und Tim, Kuppelshow, D 2023</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222181500 +0000" channel="VOX.de">
+    <title>Das perfekte Dinner</title>
+    <desc>Das perfekte Dinner Tag 2: Antonina And Piri, Erkelenz/Rothenbuch/Lübeck, Kochdokusoap, D 2026</desc>
   </programme>
   <programme start="20261220032500 +0000" stop="20261220034500 +0000" channel="sixx.de">
     <title>Die Super-Makler – Top oder Flop?</title>
@@ -4837,5 +5386,37 @@
   <programme start="20261222081500 +0000" stop="20261222091000 +0000" channel="sixx.de">
     <title>Grey's Anatomy – Die jungen Ärzte</title>
     <desc>Grey's Anatomy – Die jungen Ärzte Standpauke, Ärzteserie, USA 2014</desc>
+  </programme>
+  <programme start="20261222091000 +0000" stop="20261222100500 +0000" channel="sixx.de">
+    <title>Gilmore Girls</title>
+    <desc>Gilmore Girls Schwere Entscheidungen, Familienserie, USA 2002</desc>
+  </programme>
+  <programme start="20261222100500 +0000" stop="20261222110500 +0000" channel="sixx.de">
+    <title>Gilmore Girls</title>
+    <desc>Gilmore Girls Gebrochene Herzen, Familienserie, USA 2002</desc>
+  </programme>
+  <programme start="20261222110500 +0000" stop="20261222120000 +0000" channel="sixx.de">
+    <title>Gilmore Girls</title>
+    <desc>Gilmore Girls College Fieber, Familienserie, USA 2002</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222125500 +0000" channel="sixx.de">
+    <title>Gilmore Girls</title>
+    <desc>Gilmore Girls Jugendsünden, Familienserie, USA 2002</desc>
+  </programme>
+  <programme start="20261222125500 +0000" stop="20261222135000 +0000" channel="sixx.de">
+    <title>Grey's Anatomy – Die jungen Ärzte</title>
+    <desc>Grey's Anatomy – Die jungen Ärzte Weißt du, wer du bist?, Ärzteserie, USA 2014</desc>
+  </programme>
+  <programme start="20261222135000 +0000" stop="20261222144500 +0000" channel="sixx.de">
+    <title>Grey's Anatomy – Die jungen Ärzte</title>
+    <desc>Grey's Anatomy – Die jungen Ärzte Knockout, Ärzteserie, USA 2014</desc>
+  </programme>
+  <programme start="20261222144500 +0000" stop="20261222153500 +0000" channel="sixx.de">
+    <title>Ghost Whisperer – Stimmen aus dem Jenseits</title>
+    <desc>Ghost Whisperer – Stimmen aus dem Jenseits Schattenboxer, Mysteryserie, USA 2005</desc>
+  </programme>
+  <programme start="20261222153500 +0000" stop="20261222163000 +0000" channel="sixx.de">
+    <title>Ghost Whisperer – Stimmen aus dem Jenseits</title>
+    <desc>Ghost Whisperer – Stimmen aus dem Jenseits Der letzte Vorhang, Mysteryserie, USA 2005</desc>
   </programme>
 </tv>
