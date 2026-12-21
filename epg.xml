@@ -1006,6 +1006,42 @@
     <desc>Hal ist mit seinem Einkommen nicht zufrieden und nimmt daher einen zweiten Job an. Seine Söhne sind darüber zunächst froh, doch dann bestellt ihr Vater einen Babysitter für sie.</desc>
     <episode-num system="xmltv_ns">3.12.</episode-num>
   </programme>
+  <programme start="20261223113436 +0000" stop="20261223115815 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Überlebenstraining</sub-title>
+    <desc>Stan glaubt, dass Hayley alleine nicht lebensfähig wäre und lässt sie in Rogers Kneipe arbeiten, um praktische Erfahrungen für das Leben zu sammeln. Bei ihrem Job freundet sie sich mit Bullock an. Stan will diese Freundschaft für sich nutzen.</desc>
+    <episode-num system="xmltv_ns">8.15.</episode-num>
+  </programme>
+  <programme start="20261223115815 +0000" stop="20261223122009 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Rubberneckers</sub-title>
+    <desc>Stans Kollegen beim CIA bringen ihm die sogenannte "Rubbernecking"-Technik bei, mit welcher man in Gesellschaft der Ehefrau unbemerkt auch anderen interessanten Damen hinterherschauen kann.</desc>
+    <episode-num system="xmltv_ns">8.16.</episode-num>
+  </programme>
+  <programme start="20261223122009 +0000" stop="20261223124743 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Auf Jobsuche</sub-title>
+    <desc>Stan verliert seinen Job und muss sich etwas Neues suchen. Allerdings darf er seine 20 Jahre Berufserfahrung beim CIA nicht in seinen Lebenslauf schreiben und bekommt deshalb nur einen Job in einem Lebensmittelladen. Sein neuer Boss ist Steve.</desc>
+    <episode-num system="xmltv_ns">8.17.</episode-num>
+  </programme>
+  <programme start="20261223124743 +0000" stop="20261223131034 +0000" channel="ComedyCentral.de">
+    <title>American Dad!</title>
+    <sub-title>Nachrichten mit Genevieve Vavance</sub-title>
+    <desc>Hayley hat einen Praktikumsplatz beim örtlichen Nachrichtensender ergattert und arbeitet dort für eine Reporterin. Diese Reporterin ist allerdings auf gewisse Weise außergewöhnlich. Es handelt sich bei ihr nämlich um den verkleideten Roger.</desc>
+    <episode-num system="xmltv_ns">8.18.</episode-num>
+  </programme>
+  <programme start="20261223131034 +0000" stop="20261223133417 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Der göttliche Bender</sub-title>
+    <desc>Als Bender bei einem Überfall ins All geschleudert wird, siedelt sich ein Zwergenvolk auf ihm an. Zunächst genießt er seinen Status als Gottheit, doch langsam wird ihm klar, dass es nicht einfach ist, für ein ganzes Volk verantwortlich zu sein.</desc>
+    <episode-num system="xmltv_ns">3.7.</episode-num>
+  </programme>
+  <programme start="20261223133417 +0000" stop="20261223135518 +0000" channel="ComedyCentral.de">
+    <title>Futurama</title>
+    <sub-title>Wer wird Millionär?</sub-title>
+    <desc>Fry bringt einen Achtziger-Jahre-Yuppie zur Firma, der Professor Farnsworths Chefsessel übernimmt. Anfangs sind die Mitarbeiter empört, doch der Wert der Firma steigt so hoch, dass das Team zu potenziellen Millionären wird.</desc>
+    <episode-num system="xmltv_ns">3.8.</episode-num>
+  </programme>
   <programme start="20261221060000 +0000" stop="20261221075959 +0000" channel="Digi4K.ro">
     <title>Deportivo vs Levante</title>
   </programme>
@@ -1800,6 +1836,12 @@
     <desc>Michael Manousakis plant eine US-Bergungstour mit 18 Schraubern. In Peterslahr gibt es jedoch Probleme mit seinem Flugzeug und den Behörden. Während Günther mit seinem Twingo strandet, versucht Neuzugang Mika, das Schrottplatz-Chaos zu ordnen.</desc>
     <episode-num system="xmltv_ns">4.4.</episode-num>
   </programme>
+  <programme start="20261223130410 +0000" stop="20261223150400 +0000" channel="KabelEins.de">
+    <title>Morlock Motors - Big Deals im Westerwald</title>
+    <sub-title>Kein Prüfer, wenig Zeit: Können die Morlocks den USA-Trip retten?</sub-title>
+    <desc>Der USA-Trip droht zu platzen: Die Beech ist fast repariert, doch ein Prüfer ist nicht in Sicht. Die Morlocks improvisieren und fliegen die Verstärkung ein. In Alabama wartet ein blind gekaufter Oshkosh-Knicklenker mit 450 PS, der seit fast zwei Jahrzehnten ungeschützt auf einem alten Militärgelände steht. Kann das Team den Koloss rechtzeitig fahrtüchtig machen und zum Hafen in Georgia bringen? Die Schiffspassage ist bereits gebucht.</desc>
+    <episode-num system="xmltv_ns">4.5.</episode-num>
+  </programme>
   <programme start="20261221031000 +0000" stop="20261221033500 +0000" channel="KabelEinsDoku.de">
     <title>Special Ops True</title>
     <desc>Special Ops True Operation Noble Lance, Militärdokureihe, USA 2025</desc>
@@ -2088,137 +2130,17 @@
     <title>Verfluchtes Gold – Schatzsuche in Kanada</title>
     <desc>Verfluchtes Gold – Schatzsuche in Kanada Dokumentationsreihe, Kan. 2022</desc>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="MeTVToons.us">
-    <title>Bugs Bunny and Friends</title>
-    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  <programme start="20261223115000 +0000" stop="20261223124000 +0000" channel="KabelEinsDoku.de">
+    <title>Verfluchtes Gold – Schatzsuche in Kanada</title>
+    <desc>Verfluchtes Gold – Schatzsuche in Kanada Dokumentationsreihe, Kan. 2022</desc>
   </programme>
-  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="MeTVToons.us">
-    <title>Cartoon All-Stars</title>
-    <desc>The biggest names in classic cartoons get the animation spotlight in these best-of collections.</desc>
+  <programme start="20261223124000 +0000" stop="20261223133000 +0000" channel="KabelEinsDoku.de">
+    <title>Expedition Südpol mit Ben Fogle</title>
+    <desc>Expedition Südpol mit Ben Fogle The Discovery Expedition, Dokumentationsreihe, GB 2023</desc>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="MeTVToons.us">
-    <title>Star Trek: The Animated Series</title>
-    <desc>Space con artist Harry Mudd returns, selling a fake love potion.</desc>
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="MeTVToons.us">
-    <title>Duck Dodgers</title>
-    <desc>The Martian Queen kidnaps Cadet in an all-out attempt to exact revenge on Dodgers.</desc>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="MeTVToons.us">
-    <title>2 Stupid Dogs</title>
-    <desc>The dogs go look for a bathroom.</desc>
-  </programme>
-  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="MeTVToons.us">
-    <title>Freakazoid</title>
-    <desc>Freak foils a plot to steal nuclear weapons using robotic cars; Huntsman goes in search of crime.</desc>
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="MeTVToons.us">
-    <title>The Mask</title>
-    <desc>Businessman Colonel Clarkson plans to use the Edge Games to dump illegal radioactive material.</desc>
-  </programme>
-  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="MeTVToons.us">
-    <title>Beetlejuice</title>
-    <desc>Germs Pondscum frames Beetlejuice.</desc>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="MeTVToons.us">
-    <title>The Real Ghostbusters</title>
-    <desc>A vicious phantom escapes when the Ghostbusters release Marshmallow Man to do a commercial.</desc>
-  </programme>
-  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="MeTVToons.us">
-    <title>SilverHawks</title>
-    <desc>The mob boss gains new powers.</desc>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="MeTVToons.us">
-    <title>Pac-Man</title>
-    <desc>A Packiatrist convinces Pac-Man that he has chompitis; Pac-Baby's friendship causes trouble.</desc>
-  </programme>
-  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="MeTVToons.us">
-    <title>Plastic Man</title>
-    <desc>Count Graffiti plans to get revenge; Plastic Man must save Earth.</desc>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="MeTVToons.us">
-    <title>Challenge of the GoBots</title>
-    <desc>The Guardians try to help a planet whose elfin inhabitants have been conquered by the Renegades.</desc>
-  </programme>
-  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="MeTVToons.us">
-    <title>Challenge of the GoBots</title>
-    <desc>The Trindles recover their Tramulet with the Guardians' help, and turn Cy-Kill's plans against him.</desc>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="MeTVToons.us">
-    <title>The Completely Mental Misadventures of Ed Grimley</title>
-    <desc>Ed checks into the hospital for a tonsillectomy, where his roommate is a werewolf.</desc>
-  </programme>
-  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="MeTVToons.us">
-    <title>Mister T</title>
-    <desc>Mr. T and his team travel to New York City's Chinatown to find a man dealing with rare goods.</desc>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="MeTVToons.us">
-    <title>Inspector Gadget</title>
-    <desc>Dr. Claw tries to kidnap Professor Von Glickstein.</desc>
-  </programme>
-  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="MeTVToons.us">
-    <title>Inspector Gadget</title>
-    <desc>Gadget vacations at a health spa.</desc>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="MeTVToons.us">
-    <title>Baby Looney Tunes</title>
-    <desc>Sylvester's dancing and painting skills are criticized; Daffy perseveres through adversity.</desc>
-  </programme>
-  <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="MeTVToons.us">
-    <title>Baby Looney Tunes</title>
-    <desc>Sylvester gets upset when the nursery is painted; the gang competes for Granny's attention.</desc>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="MeTVToons.us">
-    <title>Casper and Company</title>
-    <desc>Adventures of Casper, Little Audrey, Baby Huey, Herman and Katnip and many others.</desc>
-  </programme>
-  <programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="MeTVToons.us">
-    <title>The Tom and Jerry Show</title>
-    <desc>Tom, Jerry, Droopy Dog and many other classic MGM theatrical cartoon stars.</desc>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="MeTVToons.us">
-    <title>The Woody Woodpecker Show</title>
-    <desc>A collection of cartoon shorts, that span from 1934 to 1972, featuring the Woody Woodpecker.</desc>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="MeTVToons.us">
-    <title>Popeye and Pals</title>
-    <desc>Popeye, Bluto, Olive Oyl and all his seafaring friends star in these original theatrical cartoons.</desc>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="MeTVToons.us">
-    <title>Bugs Bunny and Friends</title>
-    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="MeTVToons.us">
-    <title>House of Hanna-Barbera</title>
-    <desc>Back-to-back classic cartoons from the legendary Hanna-Barbera animation studios.</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="MeTVToons.us">
-    <title>Mighty Mouse and Friends</title>
-    <desc>Welcome to the House of Hanna-Barbera, where dozens of the animation duos' beloved cartoons dwell.</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="MeTVToons.us">
-    <title>Speed Buggy</title>
-    <desc>The villains try to freeze the world and kidnap Tinker to build a remote control.</desc>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="MeTVToons.us">
-    <title>Help! It’s the Hair Bear Bunch!</title>
-    <desc>The Hair Bears try to help a lovesick gorilla by concocting a love potion.</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="MeTVToons.us">
-    <title>Stingiest Man in Town</title>
-    <desc>A re-telling of Charles Dickens' A Christmas Carol.</desc>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261221003000 +0000" channel="MeTVToons.us">
-    <title>Oliver and the Artful Dodger</title>
-    <desc>Based on the Charles Dickens classic about a boy in line to inherit a fortune.</desc>
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="MeTVToons.us">
-    <title>A Christmas Carol</title>
-    <desc>A Christmas Carol</desc>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221040000 +0000" channel="MeTVToons.us">
-    <title>Sunday Night Cartoon All-Stars</title>
-    <desc>Featuring all-time favorite cartoons and lost treasures from the golden age of Hollywood animation.</desc>
+  <programme start="20261223133000 +0000" stop="20261223141500 +0000" channel="KabelEinsDoku.de">
+    <title>Expedition Südpol mit Ben Fogle</title>
+    <desc>Expedition Südpol mit Ben Fogle The Nimrod Expedition, Dokumentationsreihe, GB 2023</desc>
   </programme>
   <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="MeTVToons.us">
     <title>The Fonz and the Happy Days Gang</title>
@@ -2399,6 +2321,186 @@
   <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="MeTVToons.us">
     <title>The Centurions</title>
     <desc>The Centurions</desc>
+  </programme>
+  <programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="MeTVToons.us">
+    <title>The Super Mario Bros. Super Show!</title>
+    <desc>Koopa finds out about a cave full of gold coins.</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222103000 +0000" channel="MeTVToons.us">
+    <title>The Mask</title>
+    <desc>The Mask loses his lucky fedora just before a Swedish karaoke contest.</desc>
+  </programme>
+  <programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="MeTVToons.us">
+    <title>Police Academy: The Animated Series</title>
+    <desc>The further adventures of the Police Academy gang.</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="MeTVToons.us">
+    <title>Captain Planet and the Planeteers</title>
+    <desc>Ma-Ti has a run-in with a shark, which sets off a wave of panic throughout the town.</desc>
+  </programme>
+  <programme start="20261222113000 +0000" stop="20261222120000 +0000" channel="MeTVToons.us">
+    <title>Beetlejuice</title>
+    <desc>Caesar sets out to conquer the Netherworld.</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="MeTVToons.us">
+    <title>The Real Ghostbusters</title>
+    <desc>Egon realizes that Grundel is responsible for a young boy's misbehaving.</desc>
+  </programme>
+  <programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>After accidentally creating four mutant frogs, Shredder decides to send them after the Turtles.</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="MeTVToons.us">
+    <title>Sonic the Hedgehog</title>
+    <desc>The Freedom Fighters, with new addition Dulcy, develop a Deroboticizer.</desc>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="MeTVToons.us">
+    <title>The Underdog Show</title>
+    <desc>Simon Barsinister invents a machine to make people laugh so hard they can't vote.</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="MeTVToons.us">
+    <title>Timeless Tales</title>
+    <desc>A king demands a peasant girl spin straw into gold. Animated.</desc>
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222160000 +0000" channel="MeTVToons.us">
+    <title>Timeless Tales</title>
+    <desc>A vain emperor endangers his kingdom. Animated.</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222180000 +0000" channel="MeTVToons.us">
+    <title>House of Hanna-Barbera</title>
+    <desc>Back-to-back classic cartoons from the legendary Hanna-Barbera animation studios.</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="MeTVToons.us">
+    <title>Popeye and Pals</title>
+    <desc>Popeye, Bluto, Olive Oyl and all his seafaring friends star in these original theatrical cartoons.</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="MeTVToons.us">
+    <title>The Woody Woodpecker and Casper Hour</title>
+    <desc>Cartoon shorts from the worlds of Woody Woodpecker and Casper the Friendly Ghost.</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="MeTVToons.us">
+    <title>The All-New Super Friends Hour</title>
+    <desc>The Friends attempt to end the pirating and pillaging of Captain Shark; An ill-advised adventure.</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>A mysterious figure known only as the phantom, makes an appearance, terrifying alarmed patrons.</desc>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="MeTVToons.us">
+    <title>Heathcliff</title>
+    <desc>Heathcliff and Sonja get leading roles in a movie that is being filmed in her town.</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="MeTVToons.us">
+    <title>The Scooby-Doo Show</title>
+    <desc>While in China, the gang encounters the Moon Monster.</desc>
+  </programme>
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="MeTVToons.us">
+    <title>Quick Draw McGraw</title>
+    <desc>Quick Draw must retrieve a golden spike; annoying crows ruin a backyard respite; a zoo lion escapes.</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="MeTVToons.us">
+    <title>The Jetsons</title>
+    <desc>Spacely appoints a tyrannical robot computer as supervisor.</desc>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="MeTVToons.us">
+    <title>The Flintstones</title>
+    <desc>Problems plague Fred and Wilma's second honeymoon.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="MeTVToons.us">
+    <title>The Tom and Jerry Show</title>
+    <desc>Tom, Jerry, Droopy Dog and many other classic MGM theatrical cartoon stars.</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223030000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="MeTVToons.us">
+    <title>Cartoon All-Stars</title>
+    <desc>The biggest names in classic cartoons get the animation spotlight in these best-of collections.</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="MeTVToons.us">
+    <title>Toon in With Me</title>
+    <desc>Bill and Toony make their very own made-for-MeTV holiday movie.</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="MeTVToons.us">
+    <title>Wait Till Your Father Gets Home</title>
+    <desc>Harry's overnight business trip to New York becomes a disaster.</desc>
+  </programme>
+  <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="MeTVToons.us">
+    <title>Taz-Mania</title>
+    <desc>Dingo thinks Taz wants to get rid of him; Taz loses his patience while waiting for an order.</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="MeTVToons.us">
+    <title>Speed Racer</title>
+    <desc>A man uses small cars which allow him to control real cars that he then melts down.</desc>
+  </programme>
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="MeTVToons.us">
+    <title>Marine Boy</title>
+    <desc>A gangster group is holding a secret convention in an underwater strait.</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="MeTVToons.us">
+    <title>The Super Powers Team: Galactic Guardians</title>
+    <desc>Darkseid teams up with the Joker to turn the Super Friends into a deck of the Wild Cards.</desc>
+  </programme>
+  <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="MeTVToons.us">
+    <title>The Super Powers Team: Galactic Guardians</title>
+    <desc>Cyborg is captured by Brainiac's minions; Felix Faust devises a way to steal Superman's powers.</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="MeTVToons.us">
+    <title>SilverHawks</title>
+    <desc>Zero filches professor Power's memory, takes over the artificial sun and roasts HawkHaven.</desc>
+  </programme>
+  <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="MeTVToons.us">
+    <title>Challenge of the GoBots</title>
+    <desc>A giant robot designed to protect humanity from the Renegades turns against its creators.</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="MeTVToons.us">
+    <title>The Centurions</title>
+    <desc>The Centurions</desc>
+  </programme>
+  <programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="MeTVToons.us">
+    <title>The Super Mario Bros. Super Show!</title>
+    <desc>Mario, Luigi, Toad, and Princess Toadstool travel to Sockhop Land searching for Elvin Parsley.</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="MeTVToons.us">
+    <title>The Mask</title>
+    <desc>The Terrible Two break free from their secure prison, only to run into Stanley at the airport.</desc>
+  </programme>
+  <programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="MeTVToons.us">
+    <title>Police Academy: The Animated Series</title>
+    <desc>The comedic crew is tasked with taking down a notorious group of thieves.</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223113000 +0000" channel="MeTVToons.us">
+    <title>Captain Planet and the Planeteers</title>
+    <desc>The Planeteers get abducted by an alien while saving tigers.</desc>
+  </programme>
+  <programme start="20261223113000 +0000" stop="20261223120000 +0000" channel="MeTVToons.us">
+    <title>Beetlejuice</title>
+    <desc>Beetlejuice poses as a teacher.</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="MeTVToons.us">
+    <title>The Real Ghostbusters</title>
+    <desc>An old enemy is back and determined to shut down the Ghostbusters for good.</desc>
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="MeTVToons.us">
+    <title>Teenage Mutant Ninja Turtles</title>
+    <desc>The Neutrinos return to Earth to warn the Turtles about a potential new plot against them.</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="MeTVToons.us">
+    <title>Sonic the Hedgehog</title>
+    <desc>After a disastrous mission, Sonic regrets that they can't go back and prevent Robotnik's takeover.</desc>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="MeTVToons.us">
+    <title>The Underdog Show</title>
+    <desc>Underdog saves the famous Excalibur Sword Collection from Riff Raff.</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="MeTVToons.us">
+    <title>Bugs Bunny and Friends</title>
+    <desc>The greatest animated characters and cartoons produced at Warner Bros. legendary Termite Terrace.</desc>
   </programme>
   <programme start="20261220223910 +0000" stop="20261221003957 +0000" channel="ProSieben.de">
     <title>Mr. No Pain</title>
@@ -2899,6 +3001,36 @@
     <sub-title>Die Prominenten-Peinlichkeit</sub-title>
     <desc>Die Freunde kämpfen um den einen offenen Platz im berühmtem Dungeons and Dragons Game.</desc>
     <episode-num system="xmltv_ns">11.15.</episode-num>
+  </programme>
+  <programme start="20261223114349 +0000" stop="20261223121155 +0000" channel="ProSieben.de">
+    <title>How I Met Your Mother</title>
+    <sub-title>Die Liebe meines Lebens</sub-title>
+    <desc>Am Hochzeitswochenende von Robin und Barney ist es für Ted endlich so weit: Er trifft seine Traumfrau. Sie ist die Bassgitarristin in der Hochzeitsband. Doch am nächsten Morgen steht sein Umzug an, weshalb er die Feier eher verlassen muss.</desc>
+    <episode-num system="xmltv_ns">8.22.</episode-num>
+  </programme>
+  <programme start="20261223121155 +0000" stop="20261223124030 +0000" channel="ProSieben.de">
+    <title>The Middle</title>
+    <sub-title>Die etwas andere Nacht</sub-title>
+    <desc>Brick hat ein Mädchen zu sich nach Hause eingeladen und versetzt Mike und Frankie damit einen Schock. Währenddessen versucht Sue, anlässlich des Halloweenfestes eine Filmvorführung auf einer Kürbisplantage zu organisieren.</desc>
+    <episode-num system="xmltv_ns">5.4.</episode-num>
+  </programme>
+  <programme start="20261223124030 +0000" stop="20261223130827 +0000" channel="ProSieben.de">
+    <title>The Middle</title>
+    <sub-title>Die Spüle</sub-title>
+    <desc>Die Hecks müssen improvisieren, weil der Abfluss seit einiger Zeit verstopft ist. Das betrifft nicht nur den Abwasch, sondern auch die Hygiene. Um sich auf eine wichtige Sportprüfung vorzubereiten, studiert Sue Tanzeinlagen ein.</desc>
+    <episode-num system="xmltv_ns">5.5.</episode-num>
+  </programme>
+  <programme start="20261223130827 +0000" stop="20261223133507 +0000" channel="ProSieben.de">
+    <title>Young Sheldon</title>
+    <sub-title>Das Gürteltier und der kleine Unterschied</sub-title>
+    <desc>Sheldon geht mit Dr. Linkletter und Dr. Sturgis auf eine Exkursion in die Wildnis.</desc>
+    <episode-num system="xmltv_ns">4.14.</episode-num>
+  </programme>
+  <programme start="20261223133507 +0000" stop="20261223140408 +0000" channel="ProSieben.de">
+    <title>2 Broke Girls</title>
+    <sub-title>Von Fischen und Bären</sub-title>
+    <desc>Beim Reinigen des Aquariums kommt Caroline Franks wertvollster Fisch abhanden. Um den Verlust wieder gutzumachen, denkt Max darüber nach, ein Geschenk von ihrer Mutter zu verkaufen. Aber wird sie es übers Herz bringen?</desc>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
   </programme>
   <programme start="20261220081600 +0000" stop="20261220090600 +0000" channel="ProSiebenMAXX.de">
     <title>In Teufels Küche mit Gordon Ramsay</title>
@@ -3420,6 +3552,18 @@
     <title>Border Patrol USA - Einsatz an Mexikos Grenze</title>
     <desc>S8 E1 — Mit roher GewaltAm Grenzübergang in Laredo kontrollieren die Beamten einen Mann, der bedenkliche Ware einführen will. Er hat gefrorenes Schlangen- und Rattenfleisch im Gepäck - angeblich für den eigenen Verzehr.</desc>
   </programme>
+  <programme start="20261223115500 +0000" stop="20261223123300 +0000" channel="ProSiebenMAXX.de">
+    <title>Border Patrol USA - Einsatz an Mexikos Grenze</title>
+    <desc>S8 E2 — Drohnen-AlarmIn Laredo entdecken die Beamten eine Drohne, die über der Juarez Lincoln Brücke schwebt. Die Flugobjekte werden oft benutzt, um Betäubungsmittel über die Grenze zu schmuggeln.</desc>
+  </programme>
+  <programme start="20261223123300 +0000" stop="20261223132000 +0000" channel="ProSiebenMAXX.de">
+    <title>Border Patrol USA - Einsatz an Mexikos Grenze</title>
+    <desc>S8 E3 — Nickerchen mit FolgenIn Progreso, Texas, werden die Beamten auf einen Fahrer aufmerksam, der am Steuer seines Wagens eingeschlafen ist. Der Mann beteuert, nach einer langen Arbeitswoche lediglich übermüdet zu sein, doch die Kontrolleure vermuten Alkohol im Spiel.</desc>
+  </programme>
+  <programme start="20261223132000 +0000" stop="20261223140900 +0000" channel="ProSiebenMAXX.de">
+    <title>Storage Wars</title>
+    <desc>S6 E8 — Bescherung mal andersIn dieser Weihnachts-Sondersendung werden die Bieter zu Schenkern, denn sie treffen sich bei Dan und Laura zum Geschenkaustausch. Auch wenn die Erlöse einem guten Zweck zukommen, werden die Käufer extrem ehrgeizig.</desc>
+  </programme>
   <programme start="20261221050000 +0000" stop="20261221082959 +0000" channel="ProTV.ro">
     <title>Ştirile Pro Tv</title>
     <desc>Știri de ultimă oră din țară și externe. Urmărește transmisiuni live, breaking news, reportaje și anchete.</desc>
@@ -3939,6 +4083,10 @@
     <title>Punkt 12 – Das RTL-Mittagsjournal</title>
     <desc>Punkt 12 – Das RTL-Mittagsjournal Magazin, D 2026</desc>
   </programme>
+  <programme start="20261223130000 +0000" stop="20261223135500 +0000" channel="RTL.de">
+    <title>Barbara Salesch – Das Strafgericht</title>
+    <desc>Barbara Salesch – Das Strafgericht Fashion Week oder Knast: Hat Vorzeigeangestellter Entwürfe gestohlen, um sich an Verkauf zu bereichern?, Gerichtssoap, D 2025</desc>
+  </programme>
   <programme start="20261220232500 +0000" stop="20261221011000 +0000" channel="RTLZWEI.de">
     <title>The One: Die einzige Überlebende</title>
     <desc>Am 24. August 1981 überlebt Larisa als Einzige einen Flugzeugabsturz aus über fünf Kilometern Höhe. Völlig allein muss sie nun in der unendlichen Taiga ums Überleben kämpfen.</desc>
@@ -4186,6 +4334,16 @@
     <sub-title>Sükrü bei Sascha</sub-title>
     <desc>Saschas Golf steht seit längerer Zeit, zerlegt in seine Einzelteile, in der Garage – zusammen mit einigen weiteren Schätzen aus seiner Jugend. Seine Frau Hanna hat genug und will, dass er sich endlich von seinem Trödel trennt.</desc>
   </programme>
+  <programme start="20261223122000 +0000" stop="20261223131500 +0000" channel="RTLZWEI.de">
+    <title>Der Promi-Trödeltrupp</title>
+    <desc>Joey Kelly hat jede Menge Trödel angehäuft und braucht nun den Promi-Trödeltrupp, um Hilfe beim Entrümpeln und Verkaufen seiner gesammelten Schätze zu bekommen. Doch kann sich Joey auch emotional von seinen Erinnerungsstücken trennen?</desc>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+  </programme>
+  <programme start="20261223131500 +0000" stop="20261223151500 +0000" channel="RTLZWEI.de">
+    <title>Hartz und herzlich</title>
+    <sub-title>Das Wiedersehen (1)</sub-title>
+    <desc>In Pirmasens hat sich der damals 52-jährige Jens durch den harten Alltag mit seinem Leben am Existenzminimum durchgeschlagen. Heute hat der ehemalige LKW-Fahrer und Lagerist einen komplett anderen Weg eingeschlagen.</desc>
+  </programme>
   <programme start="20261221033000 +0000" stop="20261221080000 +0000" channel="SAT1.de">
     <title>SAT.1-Frühstücksfernsehen</title>
     <desc>SAT.1-Frühstücksfernsehen Magazin, D 2026</desc>
@@ -4401,6 +4559,22 @@
   <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="SAT1.de">
     <title>Richter Alexander Hold</title>
     <desc>Richter Alexander Hold Das Nazi-Mädchen, Gerichtssoap, D 2012</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Erinner dich!, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Geisterschiff, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln 1000 Gesichter, Ermittlersoap, D 2012</desc>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="SAT1.de">
+    <title>Niedrig und Kuhnt – Kommissare ermitteln</title>
+    <desc>Niedrig und Kuhnt – Kommissare ermitteln Erlöst, Ermittlersoap, D 2012</desc>
   </programme>
   <programme start="20261221033500 +0000" stop="20261221042000 +0000" channel="SAT1GOLD.de">
     <title>Richterin Barbara Salesch</title>
@@ -4686,6 +4860,18 @@
     <title>Die Waltons</title>
     <desc>Die Waltons Der erste Stein, Familienserie, USA 1976</desc>
   </programme>
+  <programme start="20261223114500 +0000" stop="20261223124000 +0000" channel="SAT1GOLD.de">
+    <title>Unsere kleine Farm</title>
+    <desc>Unsere kleine Farm Die Bedrohung (1), Familienserie, USA 1977</desc>
+  </programme>
+  <programme start="20261223124000 +0000" stop="20261223133000 +0000" channel="SAT1GOLD.de">
+    <title>Unsere kleine Farm</title>
+    <desc>Unsere kleine Farm Die Bedrohung (2), Familienserie, USA 1977</desc>
+  </programme>
+  <programme start="20261223133000 +0000" stop="20261223142000 +0000" channel="SAT1GOLD.de">
+    <title>Mord ist ihr Hobby</title>
+    <desc>Mord ist ihr Hobby Der geheimnisvolle Fremde, Krimiserie, USA 1994</desc>
+  </programme>
   <programme start="20261221034500 +0000" stop="20261221042500 +0000" channel="VOX.de">
     <title>CSI: New York</title>
     <desc>CSI: New York Der Anschlag, Krimiserie, USA 2008</desc>
@@ -4913,6 +5099,14 @@
   <programme start="20261223111500 +0000" stop="20261223121000 +0000" channel="VOX.de">
     <title>Bones – Die Knochenjägerin</title>
     <desc>Bones – Die Knochenjägerin Die Jahrtausende und die Gewalt, Krimiserie, USA 2013</desc>
+  </programme>
+  <programme start="20261223121000 +0000" stop="20261223130500 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Booth und Bones und das gebrochene Herz, Krimiserie, USA 2013</desc>
+  </programme>
+  <programme start="20261223130500 +0000" stop="20261223140000 +0000" channel="VOX.de">
+    <title>Bones – Die Knochenjägerin</title>
+    <desc>Bones – Die Knochenjägerin Luchs isst Lügner, Krimiserie, USA 2013</desc>
   </programme>
   <programme start="20261221031000 +0000" stop="20261221035000 +0000" channel="sixx.de">
     <title>Hometown Makeover – Wir renovieren unsere Stadt</title>
@@ -5161,5 +5355,9 @@
   <programme start="20261223111500 +0000" stop="20261223130000 +0000" channel="sixx.de">
     <title>Maggies Weihnachtswunder</title>
     <desc>Maggies Weihnachtswunder Romanze, USA 2017</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223144500 +0000" channel="sixx.de">
+    <title>A Sugar And Spice Holiday – Süße Weihnachten</title>
+    <desc>A Sugar And Spice Holiday – Süße Weihnachten Romantikkomödie, Kan./USA 2021</desc>
   </programme>
 </tv>
